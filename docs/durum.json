@@ -153,16 +153,12 @@
   "e7068aa9aa": "2026-11-27",
   "d9406804b0": "2026-11-27",
   "10b63996e0": "2026-11-27",
-  "717e8bc1ca": "2026-11-27"
+  "717e8bc1ca": "2026-11-27",
+  "17eb7e9dec": "2026-11-29"
  },
- "son_tarama": "28.11.2026 20:00",
+ "son_tarama": "29.11.2026 08:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "24.11.2026 08:00",
-   "toplam": 347,
-   "uyan": 9
-  },
   {
    "zaman": "24.11.2026 14:00",
    "toplam": 358,
@@ -231,6 +227,11 @@
   {
    "zaman": "28.11.2026 20:00",
    "toplam": 392,
+   "uyan": 13
+  },
+  {
+   "zaman": "29.11.2026 08:00",
+   "toplam": 382,
    "uyan": 13
   }
  ],
@@ -4194,6 +4195,87 @@
    "v": 6,
    "bit": "",
    "t": "2026-11-28"
+  },
+  "c67c126bca": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-29"
+  },
+  "03bb6b67ac": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-29"
+  },
+  "bb181855be": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-29"
+  },
+  "6b60e2abb5": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-29"
+  },
+  "17b5b33bf8": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-29"
+  },
+  "17eb7e9dec": {
+   "kat": "elenen",
+   "gerekce": "Bölüm şartı olmayan önlisans / lise kadrosu var ama B ehliyet istiyor, sadece erkek alıyor.",
+   "ayrinti": " kadrolara açıktan atama yoluyla zabıta memuru alınacaktır. Sıra No Kadro Ünvanı Hizmet Sınıfı Kadro Derecesi Kadro Adedi Niteliği Cinsiyeti KPSS Puan Türü KPSS Taban Puanı 1 Zabıta Memuru GİH 10 45 -Herhangi bir ön lisans programlarının birinden mezun olmak. -En az (B) sınıfı sürücü belgesine sahip olmak. Erkek P93 70",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-29"
+  },
+  "85c3586d19": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-29"
+  },
+  "437336fa97": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-29"
+  },
+  "12d27bc1d3": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-29"
   }
  },
  "kaynaklar": {
@@ -4203,7 +4285,7 @@
   },
   "iskur": {
    "ok": true,
-   "sayi": 12
+   "sayi": 11
   },
   "yerel": {
    "ok": true,
@@ -4211,7 +4293,7 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 119
+   "sayi": 115
   },
   "kariyer": {
    "ok": true,
@@ -4219,7 +4301,7 @@
   },
   "resmi": {
    "ok": true,
-   "sayi": 129
+   "sayi": 124
   }
  }
 }
