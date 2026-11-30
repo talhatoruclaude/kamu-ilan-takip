@@ -157,16 +157,20 @@
   "17eb7e9dec": "2026-11-29",
   "ee0f2bffef": "2026-11-30",
   "08673064f0": "2026-11-30",
-  "da4063e732": "2026-11-30"
+  "da4063e732": "2026-11-30",
+  "f5142ed716": "2026-11-30",
+  "3f0ff7de94": "2026-11-30",
+  "1cd50edd45": "2026-11-30",
+  "ff73dea5d7": "2026-11-30",
+  "b0aba25a04": "2026-11-30",
+  "fbf5ffde0d": "2026-11-30",
+  "d4c80d09db": "2026-11-30",
+  "30b6177861": "2026-11-30",
+  "6c69405ea9": "2026-11-30"
  },
- "son_tarama": "30.11.2026 08:00",
+ "son_tarama": "30.11.2026 14:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "25.11.2026 14:00",
-   "toplam": 368,
-   "uyan": 9
-  },
   {
    "zaman": "25.11.2026 20:00",
    "toplam": 370,
@@ -236,6 +240,11 @@
    "zaman": "30.11.2026 08:00",
    "toplam": 380,
    "uyan": 14
+  },
+  {
+   "zaman": "30.11.2026 14:00",
+   "toplam": 427,
+   "uyan": 17
   }
  ],
  "onbellek": {
@@ -4405,24 +4414,132 @@
    "v": 6,
    "bit": "",
    "t": "2026-11-30"
+  },
+  "f5142ed716": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "Lise ve Dengi Okul Mezunu 3 Proses İşçisi (Eski Hükümlü) Lise ve Dengi Okul Mezunu B",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-11T23:59:00+03:00",
+   "t": "2026-11-30"
+  },
+  "3f0ff7de94": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "ortaöğretim (lise ve dengi) düzeyinde ve ilan metninde belirtilen bölümden mezun olmak şart",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-04T23:59:00+03:00",
+   "t": "2026-11-30"
+  },
+  "1cd50edd45": {
+   "kat": "elenen",
+   "gerekce": "Bölüm şartı olmayan önlisans / lise kadrosu var ama B ehliyet istiyor, sadece erkek alıyor.",
+   "ayrinti": " kadrolara açıktan atama yoluyla zabıta memuru alınacaktır. Sıra No Kadro Ünvanı Hizmet Sınıfı Kadro Derecesi Kadro Adedi Niteliği Cinsiyeti KPSS Puan Türü KPSS Taban Puanı 1 Zabıta Memuru GİH 10 45 -Herhangi bir ön lisans programlarının birinden mezun olmak. -En az (B) sınıfı sürücü belgesine sahip olmak. Erkek P93 70",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-08T23:59:00+03:00",
+   "t": "2026-11-30"
+  },
+  "a19e03fee0": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-08T23:59:00+03:00",
+   "t": "2026-11-30"
+  },
+  "ff73dea5d7": {
+   "kat": "uyan",
+   "gerekce": "Lise mezunu kadrosu, bölüm şartı yok, ehliyet istemiyor. KPSS P94 (ortaöğretim) puanı isteyebilir, ilana bak. Ek şart var (yaş / sertifika / tecrübe gibi), ilandaki ilgili kısmı oku.",
+   "ayrinti": "diya sistemi uygulanmaktadır. S2026-03 Destek Personeli 2 1- Ortaöğretim (Lise) mezunu olmak. 2- Cinsiyeti kadın olmak. 3- Temizlik alanında en az 3 (üç) ay mesleki tecrübeye sahip olmak ve bu durumu e-Devlet üzerinden alınacak barkodlu SGK Tescil ve Hizmet Dökümü ile belgelendirmek. 4- 2026 yılı KPSS (B), KPSSP94 puan",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-30"
+  },
+  "b0aba25a04": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor. Ek şart var (yaş / sertifika / tecrübe gibi), ilandaki ilgili kısmı oku.",
+   "ayrinti": "ş olmak (01.01.1991 tarih ve sonraki doğumlular başvurabilecektir.), - Üniversitelerin Otobüs Şoförlüğü (Kaptanlık), Otobüs Şoförlüğü, Otobüs Kaptanlığı ön lisans programlarının herhangi birinden mezun olmak, - ÖSYM tarafından 2026 yılında yapılan Kamu Personeli Seçme Sınavına (KPSS Ön Lisans) katılmış ve KPSS P93 puan",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-30"
+  },
+  "fbf5ffde0d": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "in (A) bendinde yer alan genel şartları taşımak, - 01.01.2026 tarihi itibarıyla 35 (otuz beş) yaşını doldurmamış olmak (01.01.1991 tarih ve sonraki doğumlular başvurabilecektir.), - Ortaöğretim kurumlarının herhangi bir alanından mezun olmak, - ÖSYM taraf",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-30"
+  },
+  "d4c80d09db": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "puan almış olmak, - Süresi içinde başvuru yapmış olmak. Özel Şartlar - Tekniker (Elektrik) pozisyonu için; Elektrik, Elektrik-Elektronik Teknolojisi, Endüstriyel Otomasyon Teknolojileri, Endüstriyel Elektronik ön lisans programlarının birinden mezun olmak, - Tekn",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-30"
+  },
+  "30b6177861": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor. Ek şart var (yaş / sertifika / tecrübe gibi), ilandaki ilgili kısmı oku.",
+   "ayrinti": "doldurmamış olmak (01.01.1991 tarih ve sonraki doğumlular başvurabilecektir.), - Üniversitelerin; Özel Güvenlik ve Koruma, Savunma ve Güvenlik, Güvenlik ön lisans programlarının herhangi birinden mezun olmak, - ÖSYM tarafından 2026 yılında yapılan Kamu Personeli Seçme Sınavına (KPSS Ön Lisans) katılmış ve KPSS P93 puan",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-30"
+  },
+  "6c69405ea9": {
+   "kat": "elenen",
+   "gerekce": "Bölüm şartı olmayan önlisans / lise kadrosu var ama B ehliyet istiyor, sadece erkek alıyor.",
+   "ayrinti": " kadrolara açıktan atama yoluyla zabıta memuru alınacaktır. Sıra No Kadro Ünvanı Hizmet Sınıfı Kadro Derecesi Kadro Adedi Niteliği Cinsiyeti KPSS Puan Türü KPSS Taban Puanı 1 Zabıta Memuru GİH 10 45 -Herhangi bir ön lisans programlarının birinden mezun olmak. -En az (B) sınıfı sürücü belgesine sahip olmak. Erkek P93 70",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-30"
+  },
+  "87e7e1632f": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-30"
+  },
+  "2bde4cd5f1": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-15T13:00:00+03:00",
+   "t": "2026-11-30"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 112
+   "sayi": 125
   },
   "iskur": {
    "ok": true,
-   "sayi": 9
+   "sayi": 10
   },
   "yerel": {
    "ok": true,
-   "sayi": 1
+   "sayi": 0
   },
   "ilangov": {
    "ok": true,
-   "sayi": 113
+   "sayi": 147
   },
   "kariyer": {
    "ok": true,
