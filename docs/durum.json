@@ -166,16 +166,13 @@
   "fbf5ffde0d": "2026-11-30",
   "d4c80d09db": "2026-11-30",
   "30b6177861": "2026-11-30",
-  "6c69405ea9": "2026-11-30"
+  "6c69405ea9": "2026-11-30",
+  "b8cb22c4ae": "2026-11-30",
+  "695484f510": "2026-11-30"
  },
- "son_tarama": "30.11.2026 14:00",
+ "son_tarama": "30.11.2026 20:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "25.11.2026 20:00",
-   "toplam": 370,
-   "uyan": 9
-  },
   {
    "zaman": "26.11.2026 08:00",
    "toplam": 366,
@@ -244,6 +241,11 @@
   {
    "zaman": "30.11.2026 14:00",
    "toplam": 427,
+   "uyan": 17
+  },
+  {
+   "zaman": "30.11.2026 20:00",
+   "toplam": 430,
    "uyan": 17
   }
  ],
@@ -4522,6 +4524,51 @@
    "v": 6,
    "bit": "2026-12-15T13:00:00+03:00",
    "t": "2026-11-30"
+  },
+  "b8cb22c4ae": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "lise mezunu, En az D sınıfı bir sürücü belgesine sahip, 3+ yıllık otobüs kullanma te",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2026-12-11T23:59:00+03:00",
+   "t": "2026-11-30"
+  },
+  "24082c735b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2026-12-11T23:59:00+03:00",
+   "t": "2026-11-30"
+  },
+  "f684e05ab7": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "2026-12-05T23:59:00+03:00",
+   "t": "2026-11-30"
+  },
+  "695484f510": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "ortaöğretim (lise ve dengi) düzeyinde ve ilan metninde belirtilen bölümden mezun olmak şart",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-30"
+  },
+  "66e3661345": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-05-14T23:59:00+03:00",
+   "t": "2026-11-30"
   }
  },
  "kaynaklar": {
@@ -4531,7 +4578,7 @@
   },
   "iskur": {
    "ok": true,
-   "sayi": 10
+   "sayi": 11
   },
   "yerel": {
    "ok": true,
@@ -4539,7 +4586,7 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 147
+   "sayi": 149
   },
   "kariyer": {
    "ok": true,
