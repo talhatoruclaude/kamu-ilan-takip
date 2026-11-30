@@ -154,16 +154,14 @@
   "d9406804b0": "2026-11-27",
   "10b63996e0": "2026-11-27",
   "717e8bc1ca": "2026-11-27",
-  "17eb7e9dec": "2026-11-29"
+  "17eb7e9dec": "2026-11-29",
+  "ee0f2bffef": "2026-11-30",
+  "08673064f0": "2026-11-30",
+  "da4063e732": "2026-11-30"
  },
- "son_tarama": "29.11.2026 20:00",
+ "son_tarama": "30.11.2026 08:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "25.11.2026 11:58",
-   "toplam": 368,
-   "uyan": 9
-  },
   {
    "zaman": "25.11.2026 14:00",
    "toplam": 368,
@@ -233,6 +231,11 @@
    "zaman": "29.11.2026 20:00",
    "toplam": 382,
    "uyan": 13
+  },
+  {
+   "zaman": "30.11.2026 08:00",
+   "toplam": 380,
+   "uyan": 14
   }
  ],
  "onbellek": {
@@ -4276,16 +4279,142 @@
    "v": 6,
    "bit": "",
    "t": "2026-11-29"
+  },
+  "ee0f2bffef": {
+   "kat": "uyan",
+   "gerekce": "Lise mezunu kadrosu, bölüm şartı yok, ehliyet istemiyor. KPSS P94 (ortaöğretim) puanı isteyebilir, ilana bak. Ek şart var (yaş / sertifika / tecrübe gibi), ilandaki ilgili kısmı oku.",
+   "ayrinti": "diya sistemi uygulanmaktadır. S2026-03 Destek Personeli 2 1- Ortaöğretim (Lise) mezunu olmak. 2- Cinsiyeti kadın olmak. 3- Temizlik alanında en az 3 (üç) ay mesleki tecrübeye sahip olmak ve bu durumu e-Devlet üzerinden alınacak barkodlu SGK Tescil ve Hizmet Dökümü ile belgelendirmek. 4- 2026 yılı KPSS (B), KPSSP94 puan",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-15T23:59:00+03:00",
+   "t": "2026-11-30"
+  },
+  "67f08f0376": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-30"
+  },
+  "60c9fbe93a": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-30"
+  },
+  "9ae13a55fc": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-30"
+  },
+  "af0edc989b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-30"
+  },
+  "8f0e4c0761": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-30"
+  },
+  "08673064f0": {
+   "kat": "uyan",
+   "gerekce": "Lise mezunu kadrosu, bölüm şartı yok, ehliyet istemiyor. KPSS P94 (ortaöğretim) puanı isteyebilir, ilana bak. Ek şart var (yaş / sertifika / tecrübe gibi), ilandaki ilgili kısmı oku.",
+   "ayrinti": "ya sistemi uygulanmaktadır. S2026-03 Destek Personeli 2 1- Ortaöğretim (Lise) mezunu olmak. 2- Cinsiyeti kadın olmak. 3- Temizlik alanında e n az 3 (üç) ay mesleki tecrübeye sahip olmak ve bu durumu e -Devlet üzerinden alınacak barkodlu SGK Tescil ve Hizmet Dökümü ile belgelendirmek. 4- 2026 yılı KPSS (B), KPSSP94 puan",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-30"
+  },
+  "6931681607": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-30"
+  },
+  "da4063e732": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "önlisans mezunu olup herhangi bir alanda lisans mezunu olmak ve herhangi bir alanda tezl",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-30"
+  },
+  "a08eea3af9": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-30"
+  },
+  "07345a1584": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-30"
+  },
+  "50346d7300": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-30"
+  },
+  "65625e1c17": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-30"
+  },
+  "a70542cd67": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-11-30"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 103
+   "sayi": 112
   },
   "iskur": {
    "ok": true,
-   "sayi": 10
+   "sayi": 9
   },
   "yerel": {
    "ok": true,
@@ -4293,7 +4422,7 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 115
+   "sayi": 113
   },
   "kariyer": {
    "ok": true,
@@ -4301,7 +4430,7 @@
   },
   "resmi": {
    "ok": true,
-   "sayi": 124
+   "sayi": 116
   }
  }
 }
