@@ -169,16 +169,13 @@
   "6c69405ea9": "2026-11-30",
   "b8cb22c4ae": "2026-11-30",
   "695484f510": "2026-11-30",
-  "6804299607": "2026-12-01"
+  "6804299607": "2026-12-01",
+  "3208c16b32": "2026-12-02",
+  "e7869a1227": "2026-12-02"
  },
- "son_tarama": "01.12.2026 20:00",
+ "son_tarama": "02.12.2026 08:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "27.11.2026 08:00",
-   "toplam": 391,
-   "uyan": 9
-  },
   {
    "zaman": "27.11.2026 14:00",
    "toplam": 400,
@@ -247,6 +244,11 @@
   {
    "zaman": "01.12.2026 20:00",
    "toplam": 422,
+   "uyan": 17
+  },
+  {
+   "zaman": "02.12.2026 08:00",
+   "toplam": 436,
    "uyan": 17
   }
  ],
@@ -4750,16 +4752,214 @@
    "v": 6,
    "bit": "2026-12-05T23:59:00+03:00",
    "t": "2026-12-01"
+  },
+  "97bd0dfe99": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2026-12-07T23:59:00+03:00",
+   "t": "2026-12-02"
+  },
+  "3208c16b32": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "Ortaöğretim Mezunu (Üst öğrenimleri bitirenler de başvurabilir) Engel durumuna göre tüm vüc",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-07T23:59:00+03:00",
+   "t": "2026-12-02"
+  },
+  "e7869a1227": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "Ortaöğretim Mezunu (Üst öğrenimleri bitirenler de başvurabilir) 18-35 2 VAN VAN Erciş Yolu ",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-07T23:59:00+03:00",
+   "t": "2026-12-02"
+  },
+  "019ccd26c3": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-02"
+  },
+  "af6c39c4c0": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-02"
+  },
+  "3cd72ba1c8": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-02"
+  },
+  "37240d4a00": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-02"
+  },
+  "e503c6d809": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-02"
+  },
+  "e21bd89544": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-02"
+  },
+  "a9c265d55d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-02"
+  },
+  "1480ae3f7b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-02"
+  },
+  "3a5755a453": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-02"
+  },
+  "040a680e2f": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-02"
+  },
+  "b7fa4592ea": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-02"
+  },
+  "fcb461592d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-02"
+  },
+  "632746c454": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-02"
+  },
+  "8fc1bdf19d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-02"
+  },
+  "6a3699b90f": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-02"
+  },
+  "e81084e848": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-02"
+  },
+  "a582eca87a": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-02"
+  },
+  "8f13cec886": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-02"
+  },
+  "2bff4588ac": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-02"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 115
+   "sayi": 120
   },
   "iskur": {
    "ok": true,
-   "sayi": 14
+   "sayi": 12
   },
   "yerel": {
    "ok": true,
@@ -4767,15 +4967,15 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 145
+   "sayi": 141
   },
   "kariyer": {
    "ok": true,
-   "sayi": 30
+   "sayi": 29
   },
   "resmi": {
    "ok": true,
-   "sayi": 118
+   "sayi": 134
   }
  }
 }
