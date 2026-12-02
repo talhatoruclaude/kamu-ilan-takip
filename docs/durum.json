@@ -171,16 +171,13 @@
   "695484f510": "2026-11-30",
   "6804299607": "2026-12-01",
   "3208c16b32": "2026-12-02",
-  "e7869a1227": "2026-12-02"
+  "e7869a1227": "2026-12-02",
+  "1d28d6dc55": "2026-12-02",
+  "1851140113": "2026-12-02"
  },
- "son_tarama": "02.12.2026 14:00",
+ "son_tarama": "02.12.2026 20:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "27.11.2026 20:00",
-   "toplam": 411,
-   "uyan": 13
-  },
   {
    "zaman": "28.11.2026 08:00",
    "toplam": 392,
@@ -249,6 +246,11 @@
   {
    "zaman": "02.12.2026 14:00",
    "toplam": 449,
+   "uyan": 17
+  },
+  {
+   "zaman": "02.12.2026 20:00",
+   "toplam": 453,
    "uyan": 17
   }
  ],
@@ -4950,6 +4952,33 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-02"
+  },
+  "ce101edf3b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-02"
+  },
+  "1d28d6dc55": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "Ortaöğretim Mezunu (Üst öğrenimleri bitirenler de başvurabilir) 18-35 Engel durumuna göre t",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-02"
+  },
+  "1851140113": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "Ortaöğretim Mezunu (Üst öğrenimleri bitirenler de başvurabilir) 18-35 Tehlikeli sınıfa tabi",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-02"
   }
  },
  "kaynaklar": {
@@ -4967,11 +4996,11 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 150
+   "sayi": 153
   },
   "kariyer": {
    "ok": true,
-   "sayi": 30
+   "sayi": 31
   },
   "resmi": {
    "ok": true,
