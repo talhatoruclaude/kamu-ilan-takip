@@ -173,14 +173,9 @@
   "3208c16b32": "2026-12-02",
   "e7869a1227": "2026-12-02"
  },
- "son_tarama": "02.12.2026 08:00",
+ "son_tarama": "02.12.2026 14:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "27.11.2026 14:00",
-   "toplam": 400,
-   "uyan": 9
-  },
   {
    "zaman": "27.11.2026 20:00",
    "toplam": 411,
@@ -249,6 +244,11 @@
   {
    "zaman": "02.12.2026 08:00",
    "toplam": 436,
+   "uyan": 17
+  },
+  {
+   "zaman": "02.12.2026 14:00",
+   "toplam": 449,
    "uyan": 17
   }
  ],
@@ -4955,7 +4955,7 @@
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 120
+   "sayi": 123
   },
   "iskur": {
    "ok": true,
@@ -4967,11 +4967,11 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 141
+   "sayi": 150
   },
   "kariyer": {
    "ok": true,
-   "sayi": 29
+   "sayi": 30
   },
   "resmi": {
    "ok": true,
