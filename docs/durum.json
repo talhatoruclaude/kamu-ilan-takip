@@ -178,16 +178,13 @@
   "c2e3441090": "2026-12-03",
   "39086fbae6": "2026-12-03",
   "3dc3bccec7": "2026-12-03",
-  "7146fad218": "2026-12-03"
+  "7146fad218": "2026-12-03",
+  "1cdef4cfa3": "2026-12-03",
+  "e880a9f01d": "2026-12-03"
  },
- "son_tarama": "03.12.2026 08:00",
+ "son_tarama": "03.12.2026 14:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "28.11.2026 14:00",
-   "toplam": 392,
-   "uyan": 13
-  },
   {
    "zaman": "28.11.2026 20:00",
    "toplam": 392,
@@ -257,6 +254,11 @@
    "zaman": "03.12.2026 08:00",
    "toplam": 448,
    "uyan": 18
+  },
+  {
+   "zaman": "03.12.2026 14:00",
+   "toplam": 477,
+   "uyan": 19
   }
  ],
  "onbellek": {
@@ -5173,24 +5175,79 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-03"
+  },
+  "1cdef4cfa3": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-08T23:59:00+03:00",
+   "t": "2026-12-03"
+  },
+  "e880a9f01d": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "zide çalışmaya elverişli olmak. Birimi: Kişi Karayolları 15. Bölge Müdürlüğü (Kastamonu) 1 İNŞAAT TEKNİKERİ Nitelik ve Özel Şartlar: İnşaat, İnşaat Teknikerliği, İnşaat Teknolojisi, Beton Teknolojisi veya Hazır Beton Teknolojisi ön lisans programlarının herhangi birinden mezun olmak. 2026 KPSS (B) grubunun KPSSP93 puan",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-03"
+  },
+  "3c6fd38f23": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-31T23:59:00+03:00",
+   "t": "2026-12-03"
+  },
+  "22a8f686bf": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-03"
+  },
+  "a726988302": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-03"
+  },
+  "e46b4006dd": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-03"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 120
+   "sayi": 129
   },
   "iskur": {
    "ok": true,
-   "sayi": 11
+   "sayi": 13
   },
   "yerel": {
-   "ok": true,
-   "sayi": 0
+   "ok": false,
+   "sayi": 0,
+   "hata": "HTTP Error 500: Internal Server Error"
   },
   "ilangov": {
    "ok": true,
-   "sayi": 145
+   "sayi": 163
   },
   "kariyer": {
    "ok": true,
