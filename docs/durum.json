@@ -173,16 +173,16 @@
   "3208c16b32": "2026-12-02",
   "e7869a1227": "2026-12-02",
   "1d28d6dc55": "2026-12-02",
-  "1851140113": "2026-12-02"
+  "1851140113": "2026-12-02",
+  "292a1a824d": "2026-12-03",
+  "c2e3441090": "2026-12-03",
+  "39086fbae6": "2026-12-03",
+  "3dc3bccec7": "2026-12-03",
+  "7146fad218": "2026-12-03"
  },
- "son_tarama": "02.12.2026 20:00",
+ "son_tarama": "03.12.2026 08:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "28.11.2026 08:00",
-   "toplam": 392,
-   "uyan": 13
-  },
   {
    "zaman": "28.11.2026 14:00",
    "toplam": 392,
@@ -252,6 +252,11 @@
    "zaman": "02.12.2026 20:00",
    "toplam": 453,
    "uyan": 17
+  },
+  {
+   "zaman": "03.12.2026 08:00",
+   "toplam": 448,
+   "uyan": 18
   }
  ],
  "onbellek": {
@@ -4979,16 +4984,205 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-02"
+  },
+  "2476919a6d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-17T23:59:00+03:00",
+   "t": "2026-12-03"
+  },
+  "292a1a824d": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-17T23:59:00+03:00",
+   "t": "2026-12-03"
+  },
+  "3a4ad40475": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-03"
+  },
+  "b8f3ebc95b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-03"
+  },
+  "471c372130": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-03"
+  },
+  "1a2a859940": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-03"
+  },
+  "afb2d119d0": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-03"
+  },
+  "b7e96b282d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-03"
+  },
+  "c2e3441090": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "zide çalışmaya elverişli olmak. Birimi: Kişi Karayolları 15. Bölge Müdürlüğü (Kastamonu) 1 İNŞAAT TEKNİKERİ Nitelik ve Özel Şartlar: İnşaat, İnşaat Teknikerliği, İnşaat Teknolojisi, Beton Teknolojisi veya Hazır Beton Teknolojisi ön lisans programlarının herhangi birinden mezun olmak. 2026 KPSS (B) grubunun KPSSP93 puan",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-03"
+  },
+  "3270ef9f7c": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-03"
+  },
+  "e79b2f0540": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-03"
+  },
+  "9f52e45258": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-03"
+  },
+  "b7df3307b2": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-03"
+  },
+  "39086fbae6": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "ön lisans mezunu olup, herhangi bir sağlık programında lisans mezunu olmak ve sağlık prog",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-03"
+  },
+  "937f0bec8b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-03"
+  },
+  "2b2288011d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-03"
+  },
+  "3dc3bccec7": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-03"
+  },
+  "33afa6e32e": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-03"
+  },
+  "513a61e528": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-03"
+  },
+  "e743e5547f": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-03"
+  },
+  "7146fad218": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-03"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 123
+   "sayi": 120
   },
   "iskur": {
    "ok": true,
-   "sayi": 12
+   "sayi": 11
   },
   "yerel": {
    "ok": true,
@@ -4996,15 +5190,15 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 153
+   "sayi": 145
   },
   "kariyer": {
    "ok": true,
-   "sayi": 31
+   "sayi": 32
   },
   "resmi": {
    "ok": true,
-   "sayi": 134
+   "sayi": 140
   }
  }
 }
