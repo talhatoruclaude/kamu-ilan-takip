@@ -180,16 +180,12 @@
   "3dc3bccec7": "2026-12-03",
   "7146fad218": "2026-12-03",
   "1cdef4cfa3": "2026-12-03",
-  "e880a9f01d": "2026-12-03"
+  "e880a9f01d": "2026-12-03",
+  "c01148c922": "2026-12-03"
  },
- "son_tarama": "03.12.2026 14:00",
+ "son_tarama": "03.12.2026 20:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "28.11.2026 20:00",
-   "toplam": 392,
-   "uyan": 13
-  },
   {
    "zaman": "29.11.2026 08:00",
    "toplam": 382,
@@ -258,6 +254,11 @@
   {
    "zaman": "03.12.2026 14:00",
    "toplam": 477,
+   "uyan": 19
+  },
+  {
+   "zaman": "03.12.2026 20:00",
+   "toplam": 481,
    "uyan": 19
   }
  ],
@@ -5229,6 +5230,33 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-03"
+  },
+  "3300bf517e": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2026-12-07T23:59:00+03:00",
+   "t": "2026-12-03"
+  },
+  "7ad5ceb4b3": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2026-12-08T23:59:00+03:00",
+   "t": "2026-12-03"
+  },
+  "c01148c922": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "lise mezunu olmak, En az B sınıfı ehliyeti olmak ve aktif araç kullanması, Şehirlera",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2026-12-09T23:59:00+03:00",
+   "t": "2026-12-03"
   }
  },
  "kaynaklar": {
@@ -5238,12 +5266,11 @@
   },
   "iskur": {
    "ok": true,
-   "sayi": 13
+   "sayi": 16
   },
   "yerel": {
-   "ok": false,
-   "sayi": 0,
-   "hata": "HTTP Error 500: Internal Server Error"
+   "ok": true,
+   "sayi": 1
   },
   "ilangov": {
    "ok": true,
