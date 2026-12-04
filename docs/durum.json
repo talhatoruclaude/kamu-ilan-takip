@@ -190,16 +190,12 @@
   "3ee0801879": "2026-12-04",
   "12fed1f81d": "2026-12-04",
   "5b86c680eb": "2026-12-04",
-  "f0a117537e": "2026-12-04"
+  "f0a117537e": "2026-12-04",
+  "8075049da4": "2026-12-04"
  },
- "son_tarama": "04.12.2026 14:00",
+ "son_tarama": "04.12.2026 20:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "29.11.2026 20:00",
-   "toplam": 382,
-   "uyan": 13
-  },
   {
    "zaman": "30.11.2026 08:00",
    "toplam": 380,
@@ -269,6 +265,11 @@
    "zaman": "04.12.2026 14:00",
    "toplam": 505,
    "uyan": 19
+  },
+  {
+   "zaman": "04.12.2026 20:00",
+   "toplam": 509,
+   "uyan": 20
   }
  ],
  "onbellek": {
@@ -5563,16 +5564,52 @@
    "v": 6,
    "bit": "2026-12-21T13:00:00+03:00",
    "t": "2026-12-04"
+  },
+  "458f11b54a": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-18T23:59:00+03:00",
+   "t": "2026-12-04"
+  },
+  "8075049da4": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "2 Zabıta Memuru GİH 8 3 -Herhangi bir önlisans programından mezun olmak. Kadın P93 70",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2027-01-13T23:59:00+03:00",
+   "t": "2026-12-04"
+  },
+  "4306bf49d5": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "2026-12-09T23:59:00+03:00",
+   "t": "2026-12-04"
+  },
+  "0c039e35fd": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-18T23:59:00+03:00",
+   "t": "2026-12-04"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 130
+   "sayi": 132
   },
   "iskur": {
    "ok": true,
-   "sayi": 15
+   "sayi": 16
   },
   "yerel": {
    "ok": true,
@@ -5584,7 +5621,7 @@
   },
   "kariyer": {
    "ok": true,
-   "sayi": 34
+   "sayi": 35
   },
   "resmi": {
    "ok": true,
