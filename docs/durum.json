@@ -186,16 +186,15 @@
   "aa586e64e7": "2026-12-04",
   "a62c981617": "2026-12-04",
   "e7c1a73783": "2026-12-04",
-  "454058b98d": "2026-12-04"
+  "454058b98d": "2026-12-04",
+  "3ee0801879": "2026-12-04",
+  "12fed1f81d": "2026-12-04",
+  "5b86c680eb": "2026-12-04",
+  "f0a117537e": "2026-12-04"
  },
- "son_tarama": "04.12.2026 08:00",
+ "son_tarama": "04.12.2026 14:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "29.11.2026 14:00",
-   "toplam": 383,
-   "uyan": 13
-  },
   {
    "zaman": "29.11.2026 20:00",
    "toplam": 382,
@@ -264,6 +263,11 @@
   {
    "zaman": "04.12.2026 08:00",
    "toplam": 489,
+   "uyan": 19
+  },
+  {
+   "zaman": "04.12.2026 14:00",
+   "toplam": 505,
    "uyan": 19
   }
  ],
@@ -5514,6 +5518,51 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-04"
+  },
+  "b6b09684f3": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2026-12-09T23:59:00+03:00",
+   "t": "2026-12-04"
+  },
+  "3ee0801879": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "Üniversitemiz Tıp Fakültesi Hastanesinde görev yapacaktır. 3 Sağlık Teknikeri (Diş Protez Teknikeri) Yükseköğretim Kurumlarının Önlisans düzeyinde eğitim veren Diş Protez, Diş Protez Teknikerliği, Diş Protez Teknolojisi programlarının birinden mezun olmak. 2026 K",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "12fed1f81d": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "başvuruları geçersiz sayılacaktır. B. ÖZEL ŞARTLAR: GENEL MÜDÜRLÜK MERKEZ (ANKARA) TEŞKİLATINDA İSTIHDAM EDİLECEK POZİSYONLAR: Destek Personeli (Temizlik) Pozisyonu İçin: a) Ortaöğretim (lise) kurumlarının herhangi bir alanından mezun olmak. b) 2026 yılı",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "5b86c680eb": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "başvuruları geçersiz sayılacaktır. B. ÖZEL ŞARTLAR: GENEL MÜDÜRLÜK MERKEZ (ANKARA) TEŞKİLATINDA İSTIHDAM EDİLECEK POZİSYONLAR: Destek Personeli (Temizlik) Pozisyonu İçin: a) Ortaöğretim (lise) kurumlarının herhangi bir alanından mezun olmak. b) 2026 yılı",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-13T23:59:00+03:00",
+   "t": "2026-12-04"
+  },
+  "f0a117537e": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-21T13:00:00+03:00",
+   "t": "2026-12-04"
   }
  },
  "kaynaklar": {
@@ -5523,7 +5572,7 @@
   },
   "iskur": {
    "ok": true,
-   "sayi": 14
+   "sayi": 15
   },
   "yerel": {
    "ok": true,
@@ -5531,11 +5580,11 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 156
+   "sayi": 168
   },
   "kariyer": {
    "ok": true,
-   "sayi": 31
+   "sayi": 34
   },
   "resmi": {
    "ok": true,
