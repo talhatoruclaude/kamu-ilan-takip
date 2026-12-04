@@ -181,16 +181,16 @@
   "7146fad218": "2026-12-03",
   "1cdef4cfa3": "2026-12-03",
   "e880a9f01d": "2026-12-03",
-  "c01148c922": "2026-12-03"
+  "c01148c922": "2026-12-03",
+  "ed39a3394f": "2026-12-04",
+  "aa586e64e7": "2026-12-04",
+  "a62c981617": "2026-12-04",
+  "e7c1a73783": "2026-12-04",
+  "454058b98d": "2026-12-04"
  },
- "son_tarama": "03.12.2026 20:00",
+ "son_tarama": "04.12.2026 08:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "29.11.2026 08:00",
-   "toplam": 382,
-   "uyan": 13
-  },
   {
    "zaman": "29.11.2026 14:00",
    "toplam": 383,
@@ -259,6 +259,11 @@
   {
    "zaman": "03.12.2026 20:00",
    "toplam": 481,
+   "uyan": 19
+  },
+  {
+   "zaman": "04.12.2026 08:00",
+   "toplam": 489,
    "uyan": 19
   }
  ],
@@ -5257,16 +5262,268 @@
    "v": 6,
    "bit": "2026-12-09T23:59:00+03:00",
    "t": "2026-12-03"
+  },
+  "ed39a3394f": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "Üniversitemiz Tıp Fakültesi Hastanesinde görev yapacaktır. 3 Sağlık Teknikeri (Diş Protez Teknikeri) Yükseköğretim Kurumlarının Önlisans düzeyinde eğitim veren Diş Protez, Diş Protez Teknikerliği, Diş Protez Teknolojisi programlarının birinden mezun olmak. 2026 K",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-21T23:59:00+03:00",
+   "t": "2026-12-04"
+  },
+  "aa586e64e7": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "başvuruları geçersiz sayılacaktır. B. ÖZEL ŞARTLAR: GENEL MÜDÜRLÜK MERKEZ (ANKARA) TEŞKİLATINDA İSTIHDAM EDİLECEK POZİSYONLAR: Destek Personeli (Temizlik) Pozisyonu İçin: a) Ortaöğretim (lise) kurumlarının herhangi bir alanından mezun olmak. b) 2026 yılı",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-13T23:59:00+03:00",
+   "t": "2026-12-04"
+  },
+  "6646675b48": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "86a29a174d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "421f8c71ff": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "0f9bd5d015": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "3943e68c05": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "6b1062672c": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "567962db60": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "b48f605f3f": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "5124c59129": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "9fa0bc01ac": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "0f3b3830b6": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "523028f2ee": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "148c2f3b89": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "4b6cc71f2d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "b2abe1a9c3": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "a62c981617": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "başvuruları geçersiz sayılacaktır. B. ÖZEL ŞARTLAR: GENEL MÜDÜRLÜK MERKEZ (ANKARA) TEŞKİLATINDA İSTİHDAM EDİLECEK POZİSYONLAR: Destek Personeli (Temizlik) Pozişyçnq İçip: a) Ortaöğretim (lise) kurumlarının herhangi bir alanından mezun olmak. b) 2026 yılı",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "8c1719e9c5": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "5b20709e93": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "e7c1a73783": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "MU Yükseköğretim Kurumlarının Lisans düzeyinde eğitim veren ilgili bölümlerinden mezun olmak. Lisans Yükseköğretim Kurumlarının Önlisans düzeyinde eğilim veren Diş Protez, Diş Protez Teknikerliği, Diş Protez Teknolojisi programlarının birinden mezun olmak. Oftaöğ",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "b32b979e5e": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "ea282c456e": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "93973eed88": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "d15803db75": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "851d3e1636": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "454058b98d": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
+  },
+  "4e190de117": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-04"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 129
+   "sayi": 130
   },
   "iskur": {
    "ok": true,
-   "sayi": 16
+   "sayi": 14
   },
   "yerel": {
    "ok": true,
@@ -5274,15 +5531,15 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 163
+   "sayi": 156
   },
   "kariyer": {
    "ok": true,
-   "sayi": 32
+   "sayi": 31
   },
   "resmi": {
    "ok": true,
-   "sayi": 140
+   "sayi": 157
   }
  }
 }
