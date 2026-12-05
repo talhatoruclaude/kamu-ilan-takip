@@ -194,16 +194,12 @@
   "8075049da4": "2026-12-04",
   "683c4780ae": "2026-12-05",
   "eb17f19a17": "2026-12-05",
-  "8ea34dbf6b": "2026-12-05"
+  "8ea34dbf6b": "2026-12-05",
+  "b1a4b35036": "2026-12-05"
  },
- "son_tarama": "05.12.2026 08:00",
+ "son_tarama": "05.12.2026 14:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "30.11.2026 14:00",
-   "toplam": 427,
-   "uyan": 17
-  },
   {
    "zaman": "30.11.2026 20:00",
    "toplam": 430,
@@ -271,6 +267,11 @@
   },
   {
    "zaman": "05.12.2026 08:00",
+   "toplam": 471,
+   "uyan": 21
+  },
+  {
+   "zaman": "05.12.2026 14:00",
    "toplam": 471,
    "uyan": 21
   }
@@ -5764,6 +5765,15 @@
    "sehir": "",
    "v": 6,
    "bit": "",
+   "t": "2026-12-05"
+  },
+  "b1a4b35036": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor. Ek şart var (yaş / sertifika / tecrübe gibi), ilandaki ilgili kısmı oku.",
+   "ayrinti": "Sağlık Birimleri/Hastane bünyesinde görev yapmak üzere başvuru yapacak adayların görevini devamlı yapmasına engel olabilecek sağlık sorunu, kan-yara fobisi ve benzeri engelleri bulunmamak. 14- Başvuru yapacak adayların son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak. 15- Destek Personeli ve Teknisyen kadrolar",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2026-12-22T13:00:00+03:00",
    "t": "2026-12-05"
   }
  },
