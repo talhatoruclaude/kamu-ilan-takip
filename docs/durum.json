@@ -191,16 +191,14 @@
   "12fed1f81d": "2026-12-04",
   "5b86c680eb": "2026-12-04",
   "f0a117537e": "2026-12-04",
-  "8075049da4": "2026-12-04"
+  "8075049da4": "2026-12-04",
+  "683c4780ae": "2026-12-05",
+  "eb17f19a17": "2026-12-05",
+  "8ea34dbf6b": "2026-12-05"
  },
- "son_tarama": "04.12.2026 20:00",
+ "son_tarama": "05.12.2026 08:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "30.11.2026 08:00",
-   "toplam": 380,
-   "uyan": 14
-  },
   {
    "zaman": "30.11.2026 14:00",
    "toplam": 427,
@@ -270,6 +268,11 @@
    "zaman": "04.12.2026 20:00",
    "toplam": 509,
    "uyan": 20
+  },
+  {
+   "zaman": "05.12.2026 08:00",
+   "toplam": 471,
+   "uyan": 21
   }
  ],
  "onbellek": {
@@ -5600,16 +5603,178 @@
    "v": 6,
    "bit": "2026-12-18T23:59:00+03:00",
    "t": "2026-12-04"
+  },
+  "683c4780ae": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor. Ek şart var (yaş / sertifika / tecrübe gibi), ilandaki ilgili kısmı oku.",
+   "ayrinti": "Sağlık Birimleri/Hastane bünyesinde görev yapmak üzere başvuru yapacak adayların görevini devamlı yapmasına engel olabilecek sağlık sorunu, kan-yara fobisi ve benzeri engelleri bulunmamak. 14- Başvuru yapacak adayların son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak. 15- Destek Personeli ve Teknisyen kadrolar",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2026-12-22T23:59:00+03:00",
+   "t": "2026-12-05"
+  },
+  "7b1531e8a6": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-05"
+  },
+  "f6bfd96fc1": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-05"
+  },
+  "fcc4330c37": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-05"
+  },
+  "fdbe800925": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-05"
+  },
+  "5595645946": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-05"
+  },
+  "8e7589179b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-05"
+  },
+  "a920ff3048": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-05"
+  },
+  "67e08d209c": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-05"
+  },
+  "847ed59cb1": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-05"
+  },
+  "3ace15d938": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-05"
+  },
+  "392b52d9bf": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-05"
+  },
+  "fae9adcba5": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-05"
+  },
+  "58913c6e8e": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-05"
+  },
+  "1ff42e0548": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-05"
+  },
+  "eb17f19a17": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-05"
+  },
+  "8ea34dbf6b": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-05"
+  },
+  "1e9c7b1636": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-05"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 132
+   "sayi": 115
   },
   "iskur": {
    "ok": true,
-   "sayi": 16
+   "sayi": 15
   },
   "yerel": {
    "ok": true,
@@ -5617,15 +5782,15 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 168
+   "sayi": 143
   },
   "kariyer": {
    "ok": true,
-   "sayi": 35
+   "sayi": 33
   },
   "resmi": {
    "ok": true,
-   "sayi": 157
+   "sayi": 164
   }
  }
 }
