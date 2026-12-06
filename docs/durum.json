@@ -195,16 +195,12 @@
   "683c4780ae": "2026-12-05",
   "eb17f19a17": "2026-12-05",
   "8ea34dbf6b": "2026-12-05",
-  "b1a4b35036": "2026-12-05"
+  "b1a4b35036": "2026-12-05",
+  "0ccfd5f542": "2026-12-06"
  },
- "son_tarama": "05.12.2026 20:00",
+ "son_tarama": "06.12.2026 08:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "01.12.2026 08:00",
-   "toplam": 409,
-   "uyan": 17
-  },
   {
    "zaman": "01.12.2026 14:00",
    "toplam": 422,
@@ -274,6 +270,11 @@
    "zaman": "05.12.2026 20:00",
    "toplam": 470,
    "uyan": 21
+  },
+  {
+   "zaman": "06.12.2026 08:00",
+   "toplam": 451,
+   "uyan": 19
   }
  ],
  "onbellek": {
@@ -5775,6 +5776,42 @@
    "v": 6,
    "bit": "2026-12-22T13:00:00+03:00",
    "t": "2026-12-05"
+  },
+  "50161d5eb0": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-06"
+  },
+  "7deafca455": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-06"
+  },
+  "0ccfd5f542": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-06"
+  },
+  "db7b391f06": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-06"
   }
  },
  "kaynaklar": {
@@ -5784,7 +5821,7 @@
   },
   "iskur": {
    "ok": true,
-   "sayi": 14
+   "sayi": 11
   },
   "yerel": {
    "ok": true,
@@ -5792,7 +5829,7 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 143
+   "sayi": 141
   },
   "kariyer": {
    "ok": true,
@@ -5800,7 +5837,7 @@
   },
   "resmi": {
    "ok": true,
-   "sayi": 164
+   "sayi": 150
   }
  }
 }
