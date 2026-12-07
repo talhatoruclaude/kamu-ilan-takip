@@ -198,14 +198,9 @@
   "b1a4b35036": "2026-12-05",
   "0ccfd5f542": "2026-12-06"
  },
- "son_tarama": "06.12.2026 20:00",
+ "son_tarama": "07.12.2026 08:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "02.12.2026 08:00",
-   "toplam": 436,
-   "uyan": 17
-  },
   {
    "zaman": "02.12.2026 14:00",
    "toplam": 449,
@@ -275,6 +270,11 @@
    "zaman": "06.12.2026 20:00",
    "toplam": 451,
    "uyan": 19
+  },
+  {
+   "zaman": "07.12.2026 08:00",
+   "toplam": 441,
+   "uyan": 17
   }
  ],
  "onbellek": {
@@ -5812,12 +5812,75 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-06"
+  },
+  "abdfa32f1d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-07"
+  },
+  "6e4c6988af": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-07"
+  },
+  "d4ed885f14": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-07"
+  },
+  "97cf937a3b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-07"
+  },
+  "76beb98bbf": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-07"
+  },
+  "94c6505d2e": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-07"
+  },
+  "d3129a769d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-07"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 115
+   "sayi": 117
   },
   "iskur": {
    "ok": true,
@@ -5829,15 +5892,15 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 141
+   "sayi": 139
   },
   "kariyer": {
    "ok": true,
-   "sayi": 33
+   "sayi": 31
   },
   "resmi": {
    "ok": true,
-   "sayi": 150
+   "sayi": 142
   }
  }
 }
