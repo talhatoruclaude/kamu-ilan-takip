@@ -196,16 +196,14 @@
   "eb17f19a17": "2026-12-05",
   "8ea34dbf6b": "2026-12-05",
   "b1a4b35036": "2026-12-05",
-  "0ccfd5f542": "2026-12-06"
+  "0ccfd5f542": "2026-12-06",
+  "3a61575bd2": "2026-12-07",
+  "67da27a49e": "2026-12-07",
+  "cd57dc9edf": "2026-12-07"
  },
- "son_tarama": "07.12.2026 08:00",
+ "son_tarama": "07.12.2026 14:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "02.12.2026 14:00",
-   "toplam": 449,
-   "uyan": 17
-  },
   {
    "zaman": "02.12.2026 20:00",
    "toplam": 453,
@@ -275,6 +273,11 @@
    "zaman": "07.12.2026 08:00",
    "toplam": 441,
    "uyan": 17
+  },
+  {
+   "zaman": "07.12.2026 14:00",
+   "toplam": 463,
+   "uyan": 18
   }
  ],
  "onbellek": {
@@ -5875,16 +5878,52 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-07"
+  },
+  "4a366c78ad": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-27T23:59:00+03:00",
+   "t": "2026-12-07"
+  },
+  "3a61575bd2": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "Ön Lisans mezunu olmak şarttır. BAŞVURU içlN GEREKLİ BELGELER Başvurular yukarıda belirti",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2026-12-11T23:59:00+03:00",
+   "t": "2026-12-07"
+  },
+  "67da27a49e": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor. Ek şart var (yaş / sertifika / tecrübe gibi), ilandaki ilgili kısmı oku.",
+   "ayrinti": "Sağlık Birimleri/Hastane bünyesinde görev yapmak üzere başvuru yapacak adayların görevini devamlı yapmasına engel olabilecek sağlık sorunu, kan-yara fobisi ve benzeri engelleri bulunmamak. 14- Başvuru yapacak adayların son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak. 15- Destek Personeli ve Teknisyen kadrolar",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-07"
+  },
+  "cd57dc9edf": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-07"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 117
+   "sayi": 120
   },
   "iskur": {
    "ok": true,
-   "sayi": 11
+   "sayi": 12
   },
   "yerel": {
    "ok": true,
@@ -5892,11 +5931,11 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 139
+   "sayi": 154
   },
   "kariyer": {
    "ok": true,
-   "sayi": 31
+   "sayi": 34
   },
   "resmi": {
    "ok": true,
