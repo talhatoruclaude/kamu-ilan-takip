@@ -204,16 +204,16 @@
   "a20fae6894": "2026-12-08",
   "aa06c3390d": "2026-12-08",
   "7ca695a00a": "2026-12-08",
-  "df07348cf7": "2026-12-08"
+  "df07348cf7": "2026-12-08",
+  "997f61895b": "2026-12-08",
+  "b45608e44e": "2026-12-08",
+  "8846b0554b": "2026-12-08",
+  "89beb0d428": "2026-12-08",
+  "b0627fe6ab": "2026-12-08"
  },
- "son_tarama": "08.12.2026 08:00",
+ "son_tarama": "08.12.2026 14:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "03.12.2026 14:00",
-   "toplam": 477,
-   "uyan": 19
-  },
   {
    "zaman": "03.12.2026 20:00",
    "toplam": 481,
@@ -282,6 +282,11 @@
   {
    "zaman": "08.12.2026 08:00",
    "toplam": 438,
+   "uyan": 18
+  },
+  {
+   "zaman": "08.12.2026 14:00",
+   "toplam": 458,
    "uyan": 18
   }
  ],
@@ -6108,16 +6113,106 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-08"
+  },
+  "8301aa728e": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-30T23:59:00+03:00",
+   "t": "2026-12-08"
+  },
+  "637d1b2486": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-20T23:59:00+03:00",
+   "t": "2026-12-08"
+  },
+  "997f61895b": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "Ön Lisans) Elektrik/Elektronik/Mekatronik vb. ilgili bölümlerden mezun, Teknisyen : En az",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2026-12-14T23:59:00+03:00",
+   "t": "2026-12-08"
+  },
+  "b54b834d55": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-08"
+  },
+  "cf13ceaa5c": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-08"
+  },
+  "b45608e44e": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "sözleşmeli personel alınacaktır. İLAN KODU POZİSYON ADET ÖĞRENİM DURUMU CİNSİYET NİTELİK AÇIKLAMASI* TS1 Teknisyen 1 Ortaöğretim Erkek - Ortaöğretim kurumlarının “Makine Teknolojisi” veya “Makine ve Tasarım Teknolojisi” alanlarının birinden mezun olmak. - 2026",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-08"
+  },
+  "fe9f8b1f49": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-20T23:59:00+03:00",
+   "t": "2026-12-08"
+  },
+  "8846b0554b": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "70) Puan Almış Olmak, - Görevini Devamlı Yapmasına Engel Teşkil Edecek Sağlık Problemi Bulunmamak. TK01 Tekniker 2026 KPSS P93 1 - Yükseköğretim Kurumlarının Biyomedikal Cihaz Teknolojisi, Biyomedikal Bilimler Ön Lisans Programından Mezun Olmak, - Son Başvur",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-08"
+  },
+  "89beb0d428": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-22T13:00:00+03:00",
+   "t": "2026-12-08"
+  },
+  "b0627fe6ab": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-22T13:00:00+03:00",
+   "t": "2026-12-08"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 109
+   "sayi": 112
   },
   "iskur": {
    "ok": true,
-   "sayi": 8
+   "sayi": 9
   },
   "yerel": {
    "ok": true,
@@ -6125,11 +6220,11 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 140
+   "sayi": 154
   },
   "kariyer": {
    "ok": true,
-   "sayi": 32
+   "sayi": 34
   },
   "resmi": {
    "ok": true,
