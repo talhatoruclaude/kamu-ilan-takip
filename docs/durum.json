@@ -199,16 +199,16 @@
   "0ccfd5f542": "2026-12-06",
   "3a61575bd2": "2026-12-07",
   "67da27a49e": "2026-12-07",
-  "cd57dc9edf": "2026-12-07"
+  "cd57dc9edf": "2026-12-07",
+  "770ecbe209": "2026-12-08",
+  "a20fae6894": "2026-12-08",
+  "aa06c3390d": "2026-12-08",
+  "7ca695a00a": "2026-12-08",
+  "df07348cf7": "2026-12-08"
  },
- "son_tarama": "07.12.2026 20:00",
+ "son_tarama": "08.12.2026 08:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "03.12.2026 08:00",
-   "toplam": 448,
-   "uyan": 18
-  },
   {
    "zaman": "03.12.2026 14:00",
    "toplam": 477,
@@ -277,6 +277,11 @@
   {
    "zaman": "07.12.2026 20:00",
    "toplam": 462,
+   "uyan": 18
+  },
+  {
+   "zaman": "08.12.2026 08:00",
+   "toplam": 438,
    "uyan": 18
   }
  ],
@@ -5914,16 +5919,205 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-07"
+  },
+  "770ecbe209": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "70) Puan Almış Olmak, - Görevini Devamlı Yapmasına Engel Teşkil Edecek Sağlık Problemi Bulunmamak. TK01 Tekniker 2026 KPSS P93 1 - Yükseköğretim Kurumlarının Biyomedikal Cihaz Teknolojisi, Biyomedikal Bilimler Ön Lisans Programından Mezun Olmak, - Son Başvur",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-22T23:59:00+03:00",
+   "t": "2026-12-08"
+  },
+  "a20fae6894": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "sözleşmeli personel alınacaktır. İLAN KODU POZİSYON ADET ÖĞRENİM DURUMU CİNSİYET NİTELİK AÇIKLAMASI* TS1 Teknisyen 1 Ortaöğretim Erkek - Ortaöğretim kurumlarının “Makine Teknolojisi” veya “Makine ve Tasarım Teknolojisi” alanlarının birinden mezun olmak. - 2026",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-22T23:59:00+03:00",
+   "t": "2026-12-08"
+  },
+  "fcc52dc458": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-22T23:59:00+03:00",
+   "t": "2026-12-08"
+  },
+  "51b1d0f824": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-08"
+  },
+  "23e743ffbe": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-08"
+  },
+  "d19cc01e6b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-08"
+  },
+  "52669c9aad": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-08"
+  },
+  "5942c8c89d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-08"
+  },
+  "aa06c3390d": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-08"
+  },
+  "82ccd43690": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-08"
+  },
+  "2af4716144": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-08"
+  },
+  "7ca695a00a": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "70) Puan Almış Olmak, - Görevini Devamlı Yapmasına Engel Teşkil Edecek Sağlık Problemi Bulunmamak. TK01 Tekniker 2026 KPSS P93 1 - Yükseköğretim Kurumlarının Biyomedikal Cihaz Teknolojisi, Biyomedikal Bilimler Ön Lisans Programından Mezun Olmak, - Son Başvur",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-08"
+  },
+  "e9b3a7c7c1": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-08"
+  },
+  "18baa2cc57": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-08"
+  },
+  "697e9d0003": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-08"
+  },
+  "3f29e2d08e": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-08"
+  },
+  "5df8ad7aaf": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-08"
+  },
+  "df07348cf7": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-08"
+  },
+  "b862c68ee0": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-08"
+  },
+  "7c391c9ede": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-08"
+  },
+  "e310059ae4": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-08"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 120
+   "sayi": 109
   },
   "iskur": {
    "ok": true,
-   "sayi": 11
+   "sayi": 8
   },
   "yerel": {
    "ok": true,
@@ -5931,15 +6125,15 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 154
+   "sayi": 140
   },
   "kariyer": {
    "ok": true,
-   "sayi": 34
+   "sayi": 32
   },
   "resmi": {
    "ok": true,
-   "sayi": 142
+   "sayi": 148
   }
  }
 }
