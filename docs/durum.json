@@ -211,14 +211,9 @@
   "89beb0d428": "2026-12-08",
   "b0627fe6ab": "2026-12-08"
  },
- "son_tarama": "08.12.2026 14:00",
+ "son_tarama": "08.12.2026 20:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "03.12.2026 20:00",
-   "toplam": 481,
-   "uyan": 19
-  },
   {
    "zaman": "04.12.2026 08:00",
    "toplam": 489,
@@ -288,6 +283,11 @@
    "zaman": "08.12.2026 14:00",
    "toplam": 458,
    "uyan": 18
+  },
+  {
+   "zaman": "08.12.2026 20:00",
+   "toplam": 338,
+   "uyan": 12
   }
  ],
  "onbellek": {
@@ -6207,12 +6207,14 @@
  },
  "kaynaklar": {
   "kamuilan": {
-   "ok": true,
-   "sayi": 112
+   "ok": false,
+   "sayi": 0,
+   "hata": "The read operation timed out"
   },
   "iskur": {
-   "ok": true,
-   "sayi": 9
+   "ok": false,
+   "sayi": 0,
+   "hata": "HTTP Error 404: Not Found"
   },
   "yerel": {
    "ok": true,
@@ -6224,7 +6226,7 @@
   },
   "kariyer": {
    "ok": true,
-   "sayi": 34
+   "sayi": 35
   },
   "resmi": {
    "ok": true,
