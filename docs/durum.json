@@ -216,14 +216,9 @@
   "459d343afc": "2026-12-09",
   "007eb6b6fc": "2026-12-09"
  },
- "son_tarama": "09.12.2026 14:00",
+ "son_tarama": "09.12.2026 20:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "04.12.2026 14:00",
-   "toplam": 505,
-   "uyan": 19
-  },
   {
    "zaman": "04.12.2026 20:00",
    "toplam": 509,
@@ -293,6 +288,11 @@
    "zaman": "09.12.2026 14:00",
    "toplam": 461,
    "uyan": 21
+  },
+  {
+   "zaman": "09.12.2026 20:00",
+   "toplam": 456,
+   "uyan": 19
   }
  ],
  "onbellek": {
@@ -6382,7 +6382,7 @@
   },
   "kariyer": {
    "ok": true,
-   "sayi": 36
+   "sayi": 31
   },
   "resmi": {
    "ok": true,
