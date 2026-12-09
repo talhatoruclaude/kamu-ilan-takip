@@ -209,16 +209,16 @@
   "b45608e44e": "2026-12-08",
   "8846b0554b": "2026-12-08",
   "89beb0d428": "2026-12-08",
-  "b0627fe6ab": "2026-12-08"
+  "b0627fe6ab": "2026-12-08",
+  "c9ea70b439": "2026-12-09",
+  "91ca56d8ba": "2026-12-09",
+  "44b3545e37": "2026-12-09",
+  "459d343afc": "2026-12-09",
+  "007eb6b6fc": "2026-12-09"
  },
- "son_tarama": "08.12.2026 20:00",
+ "son_tarama": "09.12.2026 14:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "04.12.2026 08:00",
-   "toplam": 489,
-   "uyan": 19
-  },
   {
    "zaman": "04.12.2026 14:00",
    "toplam": 505,
@@ -288,6 +288,11 @@
    "zaman": "08.12.2026 20:00",
    "toplam": 338,
    "uyan": 12
+  },
+  {
+   "zaman": "09.12.2026 14:00",
+   "toplam": 461,
+   "uyan": 21
   }
  ],
  "onbellek": {
@@ -6203,18 +6208,169 @@
    "v": 6,
    "bit": "2026-12-22T13:00:00+03:00",
    "t": "2026-12-08"
+  },
+  "b2f0918ead": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-23T23:59:00+03:00",
+   "t": "2026-12-09"
+  },
+  "c9ea70b439": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "2 Zabıta Memuru GİH 8 3 -Herhangi bir önlisans programından mezun olmak. Kadın P93 70",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2027-01-13T23:59:00+03:00",
+   "t": "2026-12-09"
+  },
+  "0ac007b08b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2026-12-14T23:59:00+03:00",
+   "t": "2026-12-09"
+  },
+  "91ca56d8ba": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "örgün eğitim öğrencisi olarak kaydı bulunmamak. MÜ-7- TEKNİKER (Makine Teknikeri ) -(Erkek) - (1 Kişi) a- Makine, Makine Teknikerliği, Makine Teknolojisi, Makine Resim ve Konstrüksiyon, Mekatronik veya ilgili ön lisans programlarının birinden mezun olmak. b- 202",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-09"
+  },
+  "44b3545e37": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "2 Zabıta Memuru GİH 8 3 -Herhangi bir önlisans programından mezun olmak. Kadın P93 70",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-09"
+  },
+  "459d343afc": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "örgün eğitim öğrencisi olarak kaydı bulunmamak. MÜ-7- TEKNİKER (Makine Teknikeri ) -(Erkek) - (1 Kişi) a- Makine, Makine Teknikerliği, Makine Teknolojisi, Makine Resim ve Konstrüksiyon, Mekatronik veya ilgili ön lisans programlarının birinden mezun olmak. b- 202",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-23T13:00:00+03:00",
+   "t": "2026-12-09"
+  },
+  "3b1a682800": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-09"
+  },
+  "fc0e32a603": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-09"
+  },
+  "70939c5377": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-09"
+  },
+  "0eaea2e5a2": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-09"
+  },
+  "bcfb450f45": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-09"
+  },
+  "007eb6b6fc": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "2 Zabıta Memuru GİH 8 3 -Herhangi bir önlisans programından mezun olmak. Kadın P93 70",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-09"
+  },
+  "aeeebfe2e4": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-09"
+  },
+  "7677d3ca14": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-09"
+  },
+  "3967fd4ed6": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-09"
+  },
+  "b171f309d7": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-09"
+  },
+  "0904910ed1": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-09"
   }
  },
  "kaynaklar": {
   "kamuilan": {
-   "ok": false,
-   "sayi": 0,
-   "hata": "The read operation timed out"
+   "ok": true,
+   "sayi": 112
   },
   "iskur": {
-   "ok": false,
-   "sayi": 0,
-   "hata": "HTTP Error 404: Not Found"
+   "ok": true,
+   "sayi": 9
   },
   "yerel": {
    "ok": true,
@@ -6222,15 +6378,15 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 154
+   "sayi": 153
   },
   "kariyer": {
    "ok": true,
-   "sayi": 35
+   "sayi": 36
   },
   "resmi": {
    "ok": true,
-   "sayi": 148
+   "sayi": 150
   }
  }
 }
