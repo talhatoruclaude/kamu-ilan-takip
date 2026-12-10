@@ -214,16 +214,14 @@
   "91ca56d8ba": "2026-12-09",
   "44b3545e37": "2026-12-09",
   "459d343afc": "2026-12-09",
-  "007eb6b6fc": "2026-12-09"
+  "007eb6b6fc": "2026-12-09",
+  "9a38624566": "2026-12-10",
+  "9546f6409e": "2026-12-10",
+  "47d5396457": "2026-12-10"
  },
- "son_tarama": "09.12.2026 20:00",
+ "son_tarama": "10.12.2026 08:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "04.12.2026 20:00",
-   "toplam": 509,
-   "uyan": 20
-  },
   {
    "zaman": "05.12.2026 08:00",
    "toplam": 471,
@@ -293,6 +291,11 @@
    "zaman": "09.12.2026 20:00",
    "toplam": 456,
    "uyan": 19
+  },
+  {
+   "zaman": "10.12.2026 08:00",
+   "toplam": 458,
+   "uyan": 16
   }
  ],
  "onbellek": {
@@ -6361,6 +6364,222 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-09"
+  },
+  "9a38624566": {
+   "kat": "uyan",
+   "gerekce": "Lise mezunu kadrosu, bölüm şartı yok, ehliyet istemiyor. KPSS P94 (ortaöğretim) puanı isteyebilir, ilana bak.",
+   "ayrinti": "* 2 Ortaöğretim Kadın - Ortaöğretim (Lise ve dengi) mezunu olmak. - Görevini devamlı yapmasına engel teşkil edecek sağlık problemi bulunmadığını tam teşekküllü bir sağlık kuruluşundan alınacak sağlık kurulu raporu ile belgelendirmek. (Atanmaya hak kazanma durumunda istenecektir.) - 2026 yılı KPSS(P94)’ten en az 70 puan",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-28T23:59:00+03:00",
+   "t": "2026-12-10"
+  },
+  "9546f6409e": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "Ortaöğretim (Lise ve dengi) mezunu olmak. CİNSİYET : Kadın BAŞVURACAK ADAYLARDA ARANACAK ŞA",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-28T13:00:00+03:00",
+   "t": "2026-12-10"
+  },
+  "60a12c50aa": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
+  },
+  "d7ad4daccd": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
+  },
+  "3436daba41": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
+  },
+  "f6e5597816": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
+  },
+  "9cd514b565": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
+  },
+  "b47ada746b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
+  },
+  "eeb6c315aa": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
+  },
+  "62347c78e7": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
+  },
+  "d6ad599d18": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
+  },
+  "35590b44a8": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
+  },
+  "17049158f8": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
+  },
+  "4b23327d17": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
+  },
+  "47d5396457": {
+   "kat": "uyan",
+   "gerekce": "Lise mezunu kadrosu, bölüm şartı yok, ehliyet istemiyor. KPSS P94 (ortaöğretim) puanı isteyebilir, ilana bak.",
+   "ayrinti": "* 2 Ortaöğretim Kadın - Ortaöğretim (Lise ve dengi) mezunu olmak. - Görevini devamlı yapmasına engel teşkil edecek sağlık problemi bulunmadığını tam teşekküllü bir sağlık kuruluşundan alınacak sağlık kurulu raporu ile belgelendirmek. (Atanmaya hak kazanma durumunda istenecektir.) - 2026 yılı KPSS(P94)’ten en az 70 puan",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
+  },
+  "349b4851b7": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
+  },
+  "9807d40564": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
+  },
+  "b5e583909e": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
+  },
+  "d2154a29eb": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
+  },
+  "456669820f": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
+  },
+  "c42acaf1d5": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
+  },
+  "6b626bcfa2": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
+  },
+  "c60d048981": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
+  },
+  "1659fc7fb3": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
   }
  },
  "kaynaklar": {
@@ -6378,15 +6597,15 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 153
+   "sayi": 145
   },
   "kariyer": {
    "ok": true,
-   "sayi": 31
+   "sayi": 32
   },
   "resmi": {
    "ok": true,
-   "sayi": 150
+   "sayi": 159
   }
  }
 }
