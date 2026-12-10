@@ -217,16 +217,15 @@
   "007eb6b6fc": "2026-12-09",
   "9a38624566": "2026-12-10",
   "9546f6409e": "2026-12-10",
-  "47d5396457": "2026-12-10"
+  "47d5396457": "2026-12-10",
+  "71d7a8255d": "2026-12-10",
+  "3762846dfd": "2026-12-10",
+  "0798a7d945": "2026-12-10",
+  "be8b86f5f8": "2026-12-10"
  },
- "son_tarama": "10.12.2026 08:00",
+ "son_tarama": "10.12.2026 14:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "05.12.2026 08:00",
-   "toplam": 471,
-   "uyan": 21
-  },
   {
    "zaman": "05.12.2026 14:00",
    "toplam": 471,
@@ -296,6 +295,11 @@
    "zaman": "10.12.2026 08:00",
    "toplam": 458,
    "uyan": 16
+  },
+  {
+   "zaman": "10.12.2026 14:00",
+   "toplam": 479,
+   "uyan": 17
   }
  ],
  "onbellek": {
@@ -6580,16 +6584,88 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-10"
+  },
+  "c521fb6abb": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-31T23:59:00+03:00",
+   "t": "2026-12-10"
+  },
+  "71d7a8255d": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "lise mezunu adaylar hariç olmak ü zere ilk altı aylık askerlik hizmetini tamamlayıp ",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-29T23:59:00+03:00",
+   "t": "2026-12-10"
+  },
+  "3762846dfd": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "ön lisans bölümlerinden mezun, insan Kaynakları ve iş Sağlığı ve Güvenliği alanlarında ka",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2026-12-18T23:59:00+03:00",
+   "t": "2026-12-10"
+  },
+  "51abf304c3": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
+  },
+  "1b8b0602f6": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
+  },
+  "dd283a8bc1": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
+  },
+  "0798a7d945": {
+   "kat": "uyan",
+   "gerekce": "Lise mezunu kadrosu, bölüm şartı yok, ehliyet istemiyor. KPSS P94 (ortaöğretim) puanı isteyebilir, ilana bak.",
+   "ayrinti": "* 2 Ortaöğretim Kadın - Ortaöğretim (Lise ve dengi) mezunu olmak. - Görevini devamlı yapmasına engel teşkil edecek sağlık problemi bulunmadığını tam teşekküllü bir sağlık kuruluşundan alınacak sağlık kurulu raporu ile belgelendirmek. (Atanmaya hak kazanma durumunda istenecektir.) - 2026 yılı KPSS(P94)’ten en az 70 puan",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-10"
+  },
+  "be8b86f5f8": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-29T23:30:00+03:00",
+   "t": "2026-12-10"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 112
+   "sayi": 116
   },
   "iskur": {
    "ok": true,
-   "sayi": 9
+   "sayi": 10
   },
   "yerel": {
    "ok": true,
@@ -6597,11 +6673,11 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 145
+   "sayi": 159
   },
   "kariyer": {
    "ok": true,
-   "sayi": 32
+   "sayi": 34
   },
   "resmi": {
    "ok": true,
