@@ -222,16 +222,13 @@
   "3762846dfd": "2026-12-10",
   "0798a7d945": "2026-12-10",
   "be8b86f5f8": "2026-12-10",
-  "e37b2ad88d": "2026-12-11"
+  "e37b2ad88d": "2026-12-11",
+  "c23e121c79": "2026-12-11",
+  "7faadc75f0": "2026-12-11"
  },
- "son_tarama": "11.12.2026 08:00",
+ "son_tarama": "11.12.2026 14:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "06.12.2026 08:00",
-   "toplam": 451,
-   "uyan": 19
-  },
   {
    "zaman": "06.12.2026 14:00",
    "toplam": 451,
@@ -300,6 +297,11 @@
   {
    "zaman": "11.12.2026 08:00",
    "toplam": 471,
+   "uyan": 17
+  },
+  {
+   "zaman": "11.12.2026 14:00",
+   "toplam": 489,
    "uyan": 17
   }
  ],
@@ -6855,12 +6857,84 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-11"
+  },
+  "008ea88d72": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-08T23:59:00+03:00",
+   "t": "2026-12-11"
+  },
+  "dece5cfb8d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-25T23:59:00+03:00",
+   "t": "2026-12-11"
+  },
+  "8ef7636509": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
+  },
+  "c23e121c79": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "şağıda belirtilen pozisyonda sözleşmeli personel alınacaktır. KOD POZİSYON ADET KPSS PUAN TÜRÜ CİNSİYET ARANILAN NİTELİKLER D01 DESTEK PERSONELİ (Şoför) 3 ORTAÖĞRETİM (P94) ERKEK 1- Ortaöğretim kurumlarının herhangi bir alanından mezun olmak. 2- B veya E",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
+  },
+  "053e68c2d6": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
+  },
+  "4b380311a5": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
+  },
+  "69dabb672e": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-25T13:00:00+03:00",
+   "t": "2026-12-11"
+  },
+  "7faadc75f0": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2026-12-25T13:00:00+03:00",
+   "t": "2026-12-11"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 110
+   "sayi": 116
   },
   "iskur": {
    "ok": true,
@@ -6872,11 +6946,11 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 150
+   "sayi": 160
   },
   "kariyer": {
    "ok": true,
-   "sayi": 34
+   "sayi": 36
   },
   "resmi": {
    "ok": true,
