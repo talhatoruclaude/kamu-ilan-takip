@@ -221,16 +221,12 @@
   "71d7a8255d": "2026-12-10",
   "3762846dfd": "2026-12-10",
   "0798a7d945": "2026-12-10",
-  "be8b86f5f8": "2026-12-10"
+  "be8b86f5f8": "2026-12-10",
+  "e37b2ad88d": "2026-12-11"
  },
- "son_tarama": "10.12.2026 20:00",
+ "son_tarama": "11.12.2026 08:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "05.12.2026 20:00",
-   "toplam": 470,
-   "uyan": 21
-  },
   {
    "zaman": "06.12.2026 08:00",
    "toplam": 451,
@@ -299,6 +295,11 @@
   {
    "zaman": "10.12.2026 20:00",
    "toplam": 479,
+   "uyan": 17
+  },
+  {
+   "zaman": "11.12.2026 08:00",
+   "toplam": 471,
    "uyan": 17
   }
  ],
@@ -6656,24 +6657,222 @@
    "v": 6,
    "bit": "2026-12-29T23:30:00+03:00",
    "t": "2026-12-10"
+  },
+  "c5944603a2": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
+  },
+  "9601b379e7": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
+  },
+  "d5ce3943dd": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
+  },
+  "33942f9de7": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
+  },
+  "0017f8206d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
+  },
+  "dfd358b7c4": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
+  },
+  "290519e79a": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
+  },
+  "ae0a9d24d0": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
+  },
+  "0ebd6e6018": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
+  },
+  "004c908956": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
+  },
+  "aa847a0d24": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
+  },
+  "1b1ba2a34e": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
+  },
+  "073ce7d0f2": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
+  },
+  "ee6f0e0e64": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
+  },
+  "e37b2ad88d": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "şağıda belirtilen pozisyonda sözleşmeli personel alınacaktır. KPSS PUAN KOD POZİSYON ADET DESTEK DOI PERSONELİ (Şoför) 3 TÜRÜ ORTAÖĞRETİM (P94) CİNSİYET ERKEK ARANILAN NİTELİKLER I- Ortaöğretim kurumlarının herhangi bir alanından mezun olmak. 2- B veya E",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
+  },
+  "18e22f7079": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
+  },
+  "56390a9b72": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
+  },
+  "cc768fb802": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
+  },
+  "49865808ae": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
+  },
+  "a67dc92fa9": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
+  },
+  "1ffb2cc18a": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
+  },
+  "18d711469f": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-11"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 116
+   "sayi": 110
   },
   "iskur": {
    "ok": true,
-   "sayi": 10
+   "sayi": 8
   },
   "yerel": {
    "ok": true,
-   "sayi": 1
+   "sayi": 0
   },
   "ilangov": {
    "ok": true,
-   "sayi": 159
+   "sayi": 150
   },
   "kariyer": {
    "ok": true,
@@ -6681,7 +6880,7 @@
   },
   "resmi": {
    "ok": true,
-   "sayi": 159
+   "sayi": 169
   }
  }
 }
