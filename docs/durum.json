@@ -227,16 +227,12 @@
   "7faadc75f0": "2026-12-11",
   "2d304f175b": "2026-12-11",
   "b8b6df2743": "2026-12-11",
-  "91c5c601d9": "2026-12-11"
+  "91c5c601d9": "2026-12-11",
+  "c320cf1de3": "2026-12-12"
  },
- "son_tarama": "11.12.2026 20:00",
+ "son_tarama": "12.12.2026 11:19",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "06.12.2026 20:00",
-   "toplam": 451,
-   "uyan": 19
-  },
   {
    "zaman": "07.12.2026 08:00",
    "toplam": 441,
@@ -306,6 +302,11 @@
    "zaman": "11.12.2026 20:00",
    "toplam": 494,
    "uyan": 16
+  },
+  {
+   "zaman": "12.12.2026 11:19",
+   "toplam": 469,
+   "uyan": 14
   }
  ],
  "onbellek": {
@@ -6986,12 +6987,93 @@
    "v": 6,
    "bit": "2027-01-08T23:59:00+03:00",
    "t": "2026-12-11"
+  },
+  "638420b18d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-12"
+  },
+  "8c740aabef": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-12"
+  },
+  "af45ace10c": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-12"
+  },
+  "66bb58e0d5": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-12"
+  },
+  "66c9b8d33d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-12"
+  },
+  "0fe1160394": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-12"
+  },
+  "f5a96361b8": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-12"
+  },
+  "65afa45cc2": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-12"
+  },
+  "c320cf1de3": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-12"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 117
+   "sayi": 109
   },
   "iskur": {
    "ok": true,
@@ -7003,7 +7085,7 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 160
+   "sayi": 153
   },
   "kariyer": {
    "ok": true,
@@ -7011,7 +7093,7 @@
   },
   "resmi": {
    "ok": true,
-   "sayi": 169
+   "sayi": 159
   }
  }
 }
