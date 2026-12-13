@@ -230,14 +230,9 @@
   "91c5c601d9": "2026-12-11",
   "c320cf1de3": "2026-12-12"
  },
- "son_tarama": "12.12.2026 20:00",
+ "son_tarama": "13.12.2026 08:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "07.12.2026 20:00",
-   "toplam": 462,
-   "uyan": 18
-  },
   {
    "zaman": "08.12.2026 08:00",
    "toplam": 438,
@@ -307,6 +302,11 @@
    "zaman": "12.12.2026 20:00",
    "toplam": 469,
    "uyan": 14
+  },
+  {
+   "zaman": "13.12.2026 08:00",
+   "toplam": 450,
+   "uyan": 13
   }
  ],
  "onbellek": {
@@ -7068,6 +7068,42 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-12"
+  },
+  "3bb941a44f": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-13"
+  },
+  "a49e4cddcc": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-13"
+  },
+  "49009ebe67": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-13"
+  },
+  "206f2817cb": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-13"
   }
  },
  "kaynaklar": {
@@ -7085,7 +7121,7 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 153
+   "sayi": 150
   },
   "kariyer": {
    "ok": true,
@@ -7093,7 +7129,7 @@
   },
   "resmi": {
    "ok": true,
-   "sayi": 159
+   "sayi": 143
   }
  }
 }
