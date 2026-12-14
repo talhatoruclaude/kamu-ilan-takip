@@ -228,16 +228,20 @@
   "2d304f175b": "2026-12-11",
   "b8b6df2743": "2026-12-11",
   "91c5c601d9": "2026-12-11",
-  "c320cf1de3": "2026-12-12"
+  "c320cf1de3": "2026-12-12",
+  "6c9a71b959": "2026-12-14",
+  "6fea5cd633": "2026-12-14",
+  "4aa394af20": "2026-12-14",
+  "3cecca1fe1": "2026-12-14",
+  "da1d8a0064": "2026-12-14",
+  "199894550f": "2026-12-14",
+  "670aed8d94": "2026-12-14",
+  "dcfad96757": "2026-12-14",
+  "f435b538e1": "2026-12-14"
  },
- "son_tarama": "13.12.2026 20:00",
+ "son_tarama": "14.12.2026 08:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "08.12.2026 20:00",
-   "toplam": 338,
-   "uyan": 12
-  },
   {
    "zaman": "09.12.2026 14:00",
    "toplam": 461,
@@ -306,6 +310,11 @@
   {
    "zaman": "13.12.2026 20:00",
    "toplam": 450,
+   "uyan": 13
+  },
+  {
+   "zaman": "14.12.2026 08:00",
+   "toplam": 438,
    "uyan": 13
   }
  ],
@@ -7104,12 +7113,156 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-13"
+  },
+  "6c9a71b959": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "ortaöğretim bölümleri veya meslek yüksekokulu programlarının herhangi birinden mezun olması",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2026-12-18T23:59:00+03:00",
+   "t": "2026-12-14"
+  },
+  "6fea5cd633": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": ") pozisyonu için: a) Üniversitelerin ön lisans düzeyinde eğitim veren İnsan Kaynakları, Personel Yönetimi veya İnsan Kaynakları Yönetimi bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından ka bul edilmiş bölümlerden mezun olmak. b) 2026 yılı",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2026-12-25T23:59:00+03:00",
+   "t": "2026-12-14"
+  },
+  "4aa394af20": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "navından (P3) en az 60 puan almış olmak. 1 4 5 Koruma ve Güvenlik Görevlisi Erkek KPSS/P93 - Özel Güvenlik ve Koruma, Savunma ve Güvenlik, Güvenlik, Kamu Güvenlik ve Asayişin Sağlanması veya Güvenlik ve Koruma ön lisans programlarının birinden mezun olmak. - 2026",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "2026-12-29T23:59:00+03:00",
+   "t": "2026-12-14"
+  },
+  "3cecca1fe1": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-18T23:59:00+03:00",
+   "t": "2026-12-14"
+  },
+  "da1d8a0064": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "ı) pozisyonu için: a) Üniversitelerin ön lisans düzeyinde eğitim veren İnsan Kaynakları, Personel Yönetimi veya İnsan Kaynakları Yönetimi bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak. b) 2026 yılı",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2026-12-25T00:00:00+03:00",
+   "t": "2026-12-14"
+  },
+  "362ff49c88": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-14"
+  },
+  "59ca5dff6b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-14"
+  },
+  "199894550f": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "ı gerçekleştirilmeyecektir. 6. İlgili mevzuat uyarınca yapıla cak güvenlik soruşturması ve arşiv araştırmasının olumlu sonuçlanması gerekmektedir. B. ÖZEL ŞARTLAR 1. Ortaöğretim kurumlarının (lise ve dengi) herhangi bir alanından mezun olmak. 2. Son başvu",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-14"
+  },
+  "670aed8d94": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "ortaöğretim bölümleri veya meslek yüksekokulu programlarının herhangi birinden mezun olması",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-14"
+  },
+  "631b5729b2": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-14"
+  },
+  "dcfad96757": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-14"
+  },
+  "f435b538e1": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "sınavından (P3) en az 60 puan almış olmak. 1 5 Koruma ve Güvenlik Görevlisi Erkek KPSS/P93 - Özel Güvenlik ve Koruma, Savunma ve Güvenlik, Güvenlik, Kamu Güvenlik ve Asayişin Sağlanması veya Güvenlik ve Koruma ön lisans programlarının birinden mezun olmak. - 2026",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-14"
+  },
+  "105c70c96d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-14"
+  },
+  "56919d7172": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-14"
+  },
+  "f6e926610a": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-14"
+  },
+  "064c7447bf": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-14"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 109
+   "sayi": 113
   },
   "iskur": {
    "ok": true,
@@ -7121,15 +7274,15 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 150
+   "sayi": 148
   },
   "kariyer": {
    "ok": true,
-   "sayi": 39
+   "sayi": 40
   },
   "resmi": {
    "ok": true,
-   "sayi": 143
+   "sayi": 128
   }
  }
 }
