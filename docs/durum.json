@@ -246,16 +246,12 @@
   "2fae87d245": "2026-12-14",
   "3e2638f26e": "2026-12-14",
   "69ee8a9549": "2026-12-14",
-  "cb85a1861f": "2026-12-14"
+  "cb85a1861f": "2026-12-14",
+  "91beccc90f": "2026-12-14"
  },
- "son_tarama": "14.12.2026 14:00",
+ "son_tarama": "14.12.2026 20:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "09.12.2026 20:00",
-   "toplam": 456,
-   "uyan": 19
-  },
   {
    "zaman": "10.12.2026 08:00",
    "toplam": 458,
@@ -324,6 +320,11 @@
   {
    "zaman": "14.12.2026 14:00",
    "toplam": 468,
+   "uyan": 13
+  },
+  {
+   "zaman": "14.12.2026 20:00",
+   "toplam": 470,
    "uyan": 13
   }
  ],
@@ -7410,12 +7411,30 @@
    "v": 6,
    "bit": "2026-12-30T23:59:00+03:00",
    "t": "2026-12-14"
+  },
+  "33d3c052cd": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-28T23:59:00+03:00",
+   "t": "2026-12-14"
+  },
+  "91beccc90f": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-28T23:30:00+03:00",
+   "t": "2026-12-14"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 119
+   "sayi": 120
   },
   "iskur": {
    "ok": true,
@@ -7431,7 +7450,7 @@
   },
   "kariyer": {
    "ok": true,
-   "sayi": 44
+   "sayi": 45
   },
   "resmi": {
    "ok": true,
