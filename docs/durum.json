@@ -247,16 +247,15 @@
   "3e2638f26e": "2026-12-14",
   "69ee8a9549": "2026-12-14",
   "cb85a1861f": "2026-12-14",
-  "91beccc90f": "2026-12-14"
+  "91beccc90f": "2026-12-14",
+  "f21932f5c3": "2026-12-15",
+  "b9f137b589": "2026-12-15",
+  "a48a81c976": "2026-12-15",
+  "ffbb47e2c6": "2026-12-15"
  },
- "son_tarama": "14.12.2026 20:00",
+ "son_tarama": "15.12.2026 10:02",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "10.12.2026 08:00",
-   "toplam": 458,
-   "uyan": 16
-  },
   {
    "zaman": "10.12.2026 14:00",
    "toplam": 479,
@@ -325,6 +324,11 @@
   {
    "zaman": "14.12.2026 20:00",
    "toplam": 470,
+   "uyan": 13
+  },
+  {
+   "zaman": "15.12.2026 10:02",
+   "toplam": 434,
    "uyan": 13
   }
  ],
@@ -7429,16 +7433,205 @@
    "v": 6,
    "bit": "2026-12-28T23:30:00+03:00",
    "t": "2026-12-14"
+  },
+  "f21932f5c3": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-29T23:59:00+03:00",
+   "t": "2026-12-15"
+  },
+  "b9f137b589": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-15"
+  },
+  "a48a81c976": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-29T13:00:00+03:00",
+   "t": "2026-12-15"
+  },
+  "89791ca015": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-15"
+  },
+  "fc44ea3cb9": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-15"
+  },
+  "949fb38274": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-15"
+  },
+  "003da6a3bb": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-15"
+  },
+  "ef68bf6173": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-15"
+  },
+  "a32b32ef7d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-15"
+  },
+  "3fd35e3535": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-15"
+  },
+  "9a8fe0209b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-15"
+  },
+  "dae7f81d30": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-15"
+  },
+  "49729b361e": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-15"
+  },
+  "77681fc731": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-15"
+  },
+  "0f1b1dd32b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-15"
+  },
+  "206a8937d4": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-15"
+  },
+  "ffbb47e2c6": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-15"
+  },
+  "b4d67272fa": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-15"
+  },
+  "d1a26eb70f": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-15"
+  },
+  "1e5df1293a": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-15"
+  },
+  "3a161312f0": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-15"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 120
+   "sayi": 105
   },
   "iskur": {
    "ok": true,
-   "sayi": 12
+   "sayi": 11
   },
   "yerel": {
    "ok": true,
@@ -7446,11 +7639,11 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 165
+   "sayi": 147
   },
   "kariyer": {
    "ok": true,
-   "sayi": 45
+   "sayi": 43
   },
   "resmi": {
    "ok": true,
