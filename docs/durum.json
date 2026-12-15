@@ -251,16 +251,12 @@
   "f21932f5c3": "2026-12-15",
   "b9f137b589": "2026-12-15",
   "a48a81c976": "2026-12-15",
-  "ffbb47e2c6": "2026-12-15"
+  "ffbb47e2c6": "2026-12-15",
+  "009eb9d7cf": "2026-12-15"
  },
- "son_tarama": "15.12.2026 10:02",
+ "son_tarama": "15.12.2026 14:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "10.12.2026 14:00",
-   "toplam": 479,
-   "uyan": 17
-  },
   {
    "zaman": "10.12.2026 20:00",
    "toplam": 479,
@@ -329,6 +325,11 @@
   {
    "zaman": "15.12.2026 10:02",
    "toplam": 434,
+   "uyan": 13
+  },
+  {
+   "zaman": "15.12.2026 14:00",
+   "toplam": 443,
    "uyan": 13
   }
  ],
@@ -7622,28 +7623,47 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-15"
+  },
+  "009eb9d7cf": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-29T23:59:00+03:00",
+   "t": "2026-12-15"
+  },
+  "0c56b03ea5": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-15"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 105
+   "sayi": 107
   },
   "iskur": {
    "ok": true,
    "sayi": 11
   },
   "yerel": {
-   "ok": true,
-   "sayi": 0
+   "ok": false,
+   "sayi": 0,
+   "hata": "HTTP Error 500: Internal Server Error"
   },
   "ilangov": {
    "ok": true,
-   "sayi": 147
+   "sayi": 155
   },
   "kariyer": {
    "ok": true,
-   "sayi": 43
+   "sayi": 42
   },
   "resmi": {
    "ok": true,
