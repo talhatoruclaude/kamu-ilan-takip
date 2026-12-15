@@ -252,16 +252,16 @@
   "b9f137b589": "2026-12-15",
   "a48a81c976": "2026-12-15",
   "ffbb47e2c6": "2026-12-15",
-  "009eb9d7cf": "2026-12-15"
+  "009eb9d7cf": "2026-12-15",
+  "14f599bf4a": "2026-12-15",
+  "0723a75787": "2026-12-15",
+  "159077e2c5": "2026-12-15",
+  "f4e82c4181": "2026-12-15",
+  "72db6ffa02": "2026-12-15"
  },
- "son_tarama": "15.12.2026 14:00",
+ "son_tarama": "15.12.2026 20:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "10.12.2026 20:00",
-   "toplam": 479,
-   "uyan": 17
-  },
   {
    "zaman": "11.12.2026 08:00",
    "toplam": 471,
@@ -331,6 +331,11 @@
    "zaman": "15.12.2026 14:00",
    "toplam": 443,
    "uyan": 13
+  },
+  {
+   "zaman": "15.12.2026 20:00",
+   "toplam": 449,
+   "uyan": 18
   }
  ],
  "onbellek": {
@@ -7641,21 +7646,74 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-15"
+  },
+  "84110b625c": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-21T23:59:00+03:00",
+   "t": "2026-12-15"
+  },
+  "14f599bf4a": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "onel alımı, Kamu Kurum ve Kuruluşlarına İşçi Alınmasında Uygulanacak Usul ve Esaslar Hakkında Yönetmelik hükümleri uyarınca, KPSS ilgili Puan Türü ve belirlenen diğer şartlar dikkate alınarak gerçekleştirilecektir. 2. 23 Ön Lisans mezunu için başvurular Ankara İli düzeyinde, Türkiye İş Kurumunun ilgili İl/Şube Müdürlük",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-21T23:59:00+03:00",
+   "t": "2026-12-15"
+  },
+  "0723a75787": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "onel alımı, Kamu Kurum ve Kuruluşlarına İşçi Alınmasında Uygulanacak Usul ve Esaslar Hakkında Yönetmelik hükümleri uyarınca, KPSS ilgili Puan Türü ve belirlenen diğer şartlar dikkate alınarak gerçekleştirilecektir. 2. 3 Ön Lisans mezunu için başvurular Batman İli düzeyinde, Türkiye İş Kurumunun ilgili İl/Şube Müdürlükl",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-21T23:59:00+03:00",
+   "t": "2026-12-15"
+  },
+  "159077e2c5": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "i personel alımı, Kamu Kurum ve Kuruluşlarına İşçi Alınmasında Uygulanacak Usul ve Esaslar Hakkında Yönetmelik hükümleri uyarınca, KPSS ilgili Puan Türü ve belirlenen diğer şartlar dikkate alınarak gerçekleştirilecektir. 2. 5 Ön Lisans mezunu için başvurular Diyarbakır İli düzeyinde, Türkiye İş Kurumunun ilgili İl/Şube",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-21T23:59:00+03:00",
+   "t": "2026-12-15"
+  },
+  "f4e82c4181": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "onel alımı, Kamu Kurum ve Kuruluşlarına İşçi Alınmasında Uygulanacak Usul ve Esaslar Hakkında Yönetmelik hükümleri uyarınca, KPSS ilgili Puan Türü ve belirlenen diğer şartlar dikkate alınarak gerçekleştirilecektir. 2. 14 Ön Lisans mezunu için başvurular ise Şırnak İli düzeyinde, Türkiye İş Kurumunun ilgili İl/Şube Müdü",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-21T23:59:00+03:00",
+   "t": "2026-12-15"
+  },
+  "72db6ffa02": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "sonel alımı, Kamu Kurum ve Kuruluşlarına İşçi Alınmasında Uygulanacak Usul ve Esaslar Hakkında Yönetmelik hükümleri uyarınca, KPSS ilgili Puan Türü ve belirlenen diğer şartlar dikkate alınarak gerçekleştirilecektir. 2. 9 Ön Lisans mezunu için başvurular ise Kırklareli İli düzeyinde , Türkiye İş Kurumunun ilgili İl/Şube",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-21T23:59:00+03:00",
+   "t": "2026-12-15"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 107
+   "sayi": 113
   },
   "iskur": {
    "ok": true,
    "sayi": 11
   },
   "yerel": {
-   "ok": false,
-   "sayi": 0,
-   "hata": "HTTP Error 500: Internal Server Error"
+   "ok": true,
+   "sayi": 0
   },
   "ilangov": {
    "ok": true,
