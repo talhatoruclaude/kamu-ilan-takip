@@ -257,16 +257,17 @@
   "0723a75787": "2026-12-15",
   "159077e2c5": "2026-12-15",
   "f4e82c4181": "2026-12-15",
-  "72db6ffa02": "2026-12-15"
+  "72db6ffa02": "2026-12-15",
+  "bbabf1013a": "2026-12-16",
+  "0d2e2a143d": "2026-12-16",
+  "d988e49a23": "2026-12-16",
+  "9dfce3fdf7": "2026-12-16",
+  "d7f208929e": "2026-12-16",
+  "3565aae741": "2026-12-16"
  },
- "son_tarama": "16.12.2026 08:00",
+ "son_tarama": "16.12.2026 14:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "11.12.2026 14:00",
-   "toplam": 489,
-   "uyan": 17
-  },
   {
    "zaman": "11.12.2026 20:00",
    "toplam": 494,
@@ -336,6 +337,11 @@
    "zaman": "16.12.2026 08:00",
    "toplam": 461,
    "uyan": 16
+  },
+  {
+   "zaman": "16.12.2026 14:00",
+   "toplam": 482,
+   "uyan": 21
   }
  ],
  "onbellek": {
@@ -7862,12 +7868,93 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-16"
+  },
+  "3ef8d30edd": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-27T23:59:00+03:00",
+   "t": "2026-12-16"
+  },
+  "bbabf1013a": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "anı Hizmet Sınıfı Kadro Derecesi Kadro Adedi Niteliği Cinsiyeti KPSS Puan Türü KPSS Puanı 1 İtfaiye Eri GİH 10 40 - İtfaiyecilik ve Sivil Savunma, İtfaiyecilik ve Yangın Güvenliği, Sivil Savunma ve İtfaiyecilik önlisans programlarının birinden mezun olmak, -En az",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-02-19T23:59:00+03:00",
+   "t": "2026-12-16"
+  },
+  "3b92063fd9": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-22T23:59:00+03:00",
+   "t": "2026-12-16"
+  },
+  "f5ec0d7944": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-16"
+  },
+  "0d2e2a143d": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "onel alımı, Kamu Kurum ve Kuruluşlarına İşçi Alınmasında Uygulanacak Usul ve Esaslar Hakkında Yönetmelik hükümleri uyarınca, KPSS ilgili Puan Türü ve belirlenen diğer şartlar dikkate alınarak gerçekleştirilecektir. 2. 23 Ön Lisans mezunu için başvurular Ankara İli düzeyinde, Türkiye İş Kurumunun ilgili İl/Şube Müdürlük",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-16"
+  },
+  "d988e49a23": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "onel alımı, Kamu Kurum ve Kuruluşlarına İşçi Alınmasında Uygulanacak Usul ve Esaslar Hakkında Yönetmelik hükümleri uyarınca, KPSS ilgili Puan Türü ve belirlenen diğer şartlar dikkate alınarak gerçekleştirilecektir. 2. 3 Ön Lisans mezunu için başvurular Batman İli düzeyinde, Türkiye İş Kurumunun ilgili İl/Şube Müdürlükl",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-16"
+  },
+  "9dfce3fdf7": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "i personel alımı, Kamu Kurum ve Kuruluşlarına İşçi Alınmasında Uygulanacak Usul ve Esaslar Hakkında Yönetmelik hükümleri uyarınca, KPSS ilgili Puan Türü ve belirlenen diğer şartlar dikkate alınarak gerçekleştirilecektir. 2. 5 Ön Lisans mezunu için başvurular Diyarbakır İli düzeyinde, Türkiye İş Kurumunun ilgili İl/Şube",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-16"
+  },
+  "d7f208929e": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "onel alımı, Kamu Kurum ve Kuruluşlarına İşçi Alınmasında Uygulanacak Usul ve Esaslar Hakkında Yönetmelik hükümleri uyarınca, KPSS ilgili Puan Türü ve belirlenen diğer şartlar dikkate alınarak gerçekleştirilecektir. 2. 14 Ön Lisans mezunu için başvurular ise Şırnak İli düzeyinde, Türkiye İş Kurumunun ilgili İl/Şube Müdü",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-16"
+  },
+  "3565aae741": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "onel alımı, Kamu Kurum ve Kuruluşlarına İşçi Alınmasında Uygulanacak Usul ve Esaslar Hakkında Yönetmelik hükümleri uyarınca, KPSS ilgili Puan Türü ve belirlenen diğer şartlar dikkate alınarak gerçekleştirilecektir. 2. 9 Ön Lisans mezunu için başvurular ise Kırklareli İli düzeyinde, Türkiye İş Kurumunun ilgili İl/Şube M",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-16"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 115
+   "sayi": 120
   },
   "iskur": {
    "ok": true,
@@ -7879,11 +7966,11 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 151
+   "sayi": 166
   },
   "kariyer": {
    "ok": true,
-   "sayi": 42
+   "sayi": 43
   },
   "resmi": {
    "ok": true,
