@@ -263,16 +263,14 @@
   "d988e49a23": "2026-12-16",
   "9dfce3fdf7": "2026-12-16",
   "d7f208929e": "2026-12-16",
-  "3565aae741": "2026-12-16"
+  "3565aae741": "2026-12-16",
+  "298c629360": "2026-12-16",
+  "ff28a004d0": "2026-12-16",
+  "b90c64c846": "2026-12-16"
  },
- "son_tarama": "16.12.2026 14:00",
+ "son_tarama": "16.12.2026 20:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "11.12.2026 20:00",
-   "toplam": 494,
-   "uyan": 16
-  },
   {
    "zaman": "12.12.2026 11:19",
    "toplam": 469,
@@ -341,6 +339,11 @@
   {
    "zaman": "16.12.2026 14:00",
    "toplam": 482,
+   "uyan": 21
+  },
+  {
+   "zaman": "16.12.2026 20:00",
+   "toplam": 488,
    "uyan": 21
   }
  ],
@@ -7949,16 +7952,52 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-16"
+  },
+  "1f6417f96a": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-28T23:59:00+03:00",
+   "t": "2026-12-16"
+  },
+  "298c629360": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "zmet Sınıfı Kadro Derecesi Kadro Adedi Niteliği Cinsiyeti KPSS Puan Türü KPSS Taban Puanı 1 İtfaiye Eri GİH 10 91 -İtfaiyecilik ve Yangın Güvenliği, İtfaiyecilik ve Sivil Savunma, Sivil Savunma ve İtfaiyecilik ön lisans programlarının birinden mezun olmak. -En az",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-29T23:59:00+03:00",
+   "t": "2026-12-16"
+  },
+  "ff28a004d0": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "almış olmak, -En az (B) sınıfı sürücü belgesine sahip olmak. Kadın/Erkek P3 70 16 Tekniker TH 7 1 -Bilgisayar programcılığı, bilgisayar programlama, bilgisayar teknolojisi, bilgisayar teknolojisi ve programlama önlisans programlarının birinden mezun olmak, -En az",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-02-11T23:59:00+03:00",
+   "t": "2026-12-16"
+  },
+  "b90c64c846": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "lise mezunu, Halkla ilişkiler ve iletişim becerileri kuvvetli, diksiyonu ve telaffuz",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2026-12-20T23:59:00+03:00",
+   "t": "2026-12-16"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 120
+   "sayi": 125
   },
   "iskur": {
    "ok": true,
-   "sayi": 11
+   "sayi": 12
   },
   "yerel": {
    "ok": true,
