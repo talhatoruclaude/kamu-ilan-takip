@@ -271,16 +271,18 @@
   "2e74e2779a": "2026-12-17",
   "a5ca4d8f6f": "2026-12-17",
   "f7075d6c57": "2026-12-17",
-  "3c723ea630": "2026-12-17"
+  "3c723ea630": "2026-12-17",
+  "8c2ddedc9f": "2026-12-17",
+  "272905c1f0": "2026-12-17",
+  "a9638b3e04": "2026-12-17",
+  "22821451d9": "2026-12-17",
+  "b56b443e57": "2026-12-17",
+  "5206511d62": "2026-12-17",
+  "2d8cb243af": "2026-12-17"
  },
- "son_tarama": "17.12.2026 14:00",
+ "son_tarama": "17.12.2026 20:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "12.12.2026 20:00",
-   "toplam": 469,
-   "uyan": 14
-  },
   {
    "zaman": "13.12.2026 08:00",
    "toplam": 450,
@@ -349,6 +351,11 @@
   {
    "zaman": "17.12.2026 14:00",
    "toplam": 507,
+   "uyan": 21
+  },
+  {
+   "zaman": "17.12.2026 20:00",
+   "toplam": 517,
    "uyan": 21
   }
  ],
@@ -8191,20 +8198,110 @@
    "v": 6,
    "bit": "2026-12-24T23:59:00+03:00",
    "t": "2026-12-17"
+  },
+  "31abeb5dd3": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "2026-12-24T23:59:00+03:00",
+   "t": "2026-12-17"
+  },
+  "8c2ddedc9f": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "Ön Lisans Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar KPSS 2026",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-24T23:59:00+03:00",
+   "t": "2026-12-17"
+  },
+  "fa52a53d39": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "2026-12-22T23:59:00+03:00",
+   "t": "2026-12-17"
+  },
+  "272905c1f0": {
+   "kat": "elenen",
+   "gerekce": "Bölüm şartı olmayan önlisans / lise kadrosu var ama B ehliyet istiyor, sadece erkek alıyor.",
+   "ayrinti": "3 Zabıta Memuru GİH 9 8 -Herhangi bir önlisans programından mezun olmak. -En az (A2) sınıfı sürücü belgesine sahip olmak. Erkek P93 65",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-17"
+  },
+  "a9638b3e04": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-24T23:00:00+03:00",
+   "t": "2026-12-17"
+  },
+  "22821451d9": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-24T23:59:00+03:00",
+   "t": "2026-12-17"
+  },
+  "b56b443e57": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-24T23:59:00+03:00",
+   "t": "2026-12-17"
+  },
+  "5206511d62": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-24T23:59:00+03:00",
+   "t": "2026-12-17"
+  },
+  "2d8cb243af": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-24T23:59:00+03:00",
+   "t": "2026-12-17"
+  },
+  "64920ae658": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-24T23:59:00+03:00",
+   "t": "2026-12-17"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 130
+   "sayi": 132
   },
   "iskur": {
    "ok": true,
-   "sayi": 11
+   "sayi": 12
   },
   "yerel": {
    "ok": true,
-   "sayi": 0
+   "sayi": 1
   },
   "ilangov": {
    "ok": true,
@@ -8212,7 +8309,7 @@
   },
   "kariyer": {
    "ok": true,
-   "sayi": 50
+   "sayi": 56
   },
   "resmi": {
    "ok": true,
