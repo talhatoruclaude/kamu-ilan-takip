@@ -268,14 +268,9 @@
   "ff28a004d0": "2026-12-16",
   "b90c64c846": "2026-12-16"
  },
- "son_tarama": "16.12.2026 20:00",
+ "son_tarama": "17.12.2026 08:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "12.12.2026 11:19",
-   "toplam": 469,
-   "uyan": 14
-  },
   {
    "zaman": "12.12.2026 14:00",
    "toplam": 469,
@@ -344,6 +339,11 @@
   {
    "zaman": "16.12.2026 20:00",
    "toplam": 488,
+   "uyan": 21
+  },
+  {
+   "zaman": "17.12.2026 08:00",
+   "toplam": 486,
    "uyan": 21
   }
  ],
@@ -7988,16 +7988,124 @@
    "v": 6,
    "bit": "2026-12-20T23:59:00+03:00",
    "t": "2026-12-16"
+  },
+  "ae80c984d9": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-17"
+  },
+  "e77c6bd137": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-17"
+  },
+  "ebfb7cfd27": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-17"
+  },
+  "fc51e9e0eb": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-17"
+  },
+  "751512109a": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-17"
+  },
+  "0b863ac7d9": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-17"
+  },
+  "56a2718bec": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-17"
+  },
+  "234fe85ca3": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-17"
+  },
+  "e1650b660e": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-17"
+  },
+  "ff34472def": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-17"
+  },
+  "717478a549": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-17"
+  },
+  "e57aced40f": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-17"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 125
+   "sayi": 126
   },
   "iskur": {
    "ok": true,
-   "sayi": 12
+   "sayi": 11
   },
   "yerel": {
    "ok": true,
@@ -8005,7 +8113,7 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 166
+   "sayi": 159
   },
   "kariyer": {
    "ok": true,
@@ -8013,7 +8121,7 @@
   },
   "resmi": {
    "ok": true,
-   "sayi": 142
+   "sayi": 147
   }
  }
 }
