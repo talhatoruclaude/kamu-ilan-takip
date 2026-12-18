@@ -280,16 +280,14 @@
   "5206511d62": "2026-12-17",
   "2d8cb243af": "2026-12-17",
   "c2d6397ff4": "2026-12-18",
-  "eeed5bc8bd": "2026-12-18"
+  "eeed5bc8bd": "2026-12-18",
+  "b137b42132": "2026-12-18",
+  "f9019cb971": "2026-12-18",
+  "3ef2d0bdb6": "2026-12-18"
  },
- "son_tarama": "18.12.2026 08:00",
+ "son_tarama": "18.12.2026 14:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "13.12.2026 14:00",
-   "toplam": 450,
-   "uyan": 13
-  },
   {
    "zaman": "13.12.2026 20:00",
    "toplam": 450,
@@ -358,6 +356,11 @@
   {
    "zaman": "18.12.2026 08:00",
    "toplam": 484,
+   "uyan": 20
+  },
+  {
+   "zaman": "18.12.2026 14:00",
+   "toplam": 497,
    "uyan": 20
   }
  ],
@@ -8443,6 +8446,42 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-18"
+  },
+  "b137b42132": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "LİSESİ/MESLEK YÜKSEKOKULU MEZUNU OLMAK (TEKNİK BÖLÜMLER ELEKTRİK, ELEKTRONİK, MAKİNA",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "2026-12-24T23:59:00+03:00",
+   "t": "2026-12-18"
+  },
+  "9d75c65f1b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-18"
+  },
+  "f9019cb971": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "vanı Hizmet Sınıfı Kadro Derecesi Kadro Adedi Niteliği Cinsiyeti KPSS Puan Türü KPSS Puanı 1 İtfaiye Eri GİH 10 40 -İtfaiyecilik ve Sivil Savunma, İtfaiyecilik ve Yangın Güvenliği, Sivil Savunma ve İtfaiyecilik önlisans programlarının birinden mezun olmak, -En az",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-18"
+  },
+  "3ef2d0bdb6": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-24T23:59:00+03:00",
+   "t": "2026-12-18"
   }
  },
  "kaynaklar": {
@@ -8452,7 +8491,7 @@
   },
   "iskur": {
    "ok": true,
-   "sayi": 11
+   "sayi": 12
   },
   "yerel": {
    "ok": true,
@@ -8460,11 +8499,11 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 151
+   "sayi": 160
   },
   "kariyer": {
    "ok": true,
-   "sayi": 55
+   "sayi": 58
   },
   "resmi": {
    "ok": true,
