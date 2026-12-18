@@ -283,16 +283,12 @@
   "eeed5bc8bd": "2026-12-18",
   "b137b42132": "2026-12-18",
   "f9019cb971": "2026-12-18",
-  "3ef2d0bdb6": "2026-12-18"
+  "3ef2d0bdb6": "2026-12-18",
+  "b1d32d49bc": "2026-12-18"
  },
- "son_tarama": "18.12.2026 14:00",
+ "son_tarama": "18.12.2026 20:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "13.12.2026 20:00",
-   "toplam": 450,
-   "uyan": 13
-  },
   {
    "zaman": "14.12.2026 08:00",
    "toplam": 438,
@@ -361,6 +357,11 @@
   {
    "zaman": "18.12.2026 14:00",
    "toplam": 497,
+   "uyan": 20
+  },
+  {
+   "zaman": "18.12.2026 20:00",
+   "toplam": 499,
    "uyan": 20
   }
  ],
@@ -8482,16 +8483,52 @@
    "v": 6,
    "bit": "2026-12-24T23:59:00+03:00",
    "t": "2026-12-18"
+  },
+  "f4696d5ccf": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-27T23:59:00+03:00",
+   "t": "2026-12-18"
+  },
+  "267225571b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-24T23:59:00+03:00",
+   "t": "2026-12-18"
+  },
+  "b1d32d49bc": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "2026-12-24T23:59:00+03:00",
+   "t": "2026-12-18"
+  },
+  "cf770593ba": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-27T23:59:00+03:00",
+   "t": "2026-12-18"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 121
+   "sayi": 124
   },
   "iskur": {
    "ok": true,
-   "sayi": 12
+   "sayi": 11
   },
   "yerel": {
    "ok": true,
