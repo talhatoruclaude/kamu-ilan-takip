@@ -284,16 +284,12 @@
   "b137b42132": "2026-12-18",
   "f9019cb971": "2026-12-18",
   "3ef2d0bdb6": "2026-12-18",
-  "b1d32d49bc": "2026-12-18"
+  "b1d32d49bc": "2026-12-18",
+  "7be99932f7": "2026-12-19"
  },
- "son_tarama": "18.12.2026 20:00",
+ "son_tarama": "19.12.2026 08:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "14.12.2026 08:00",
-   "toplam": 438,
-   "uyan": 13
-  },
   {
    "zaman": "14.12.2026 14:00",
    "toplam": 468,
@@ -363,6 +359,11 @@
    "zaman": "18.12.2026 20:00",
    "toplam": 499,
    "uyan": 20
+  },
+  {
+   "zaman": "19.12.2026 08:00",
+   "toplam": 463,
+   "uyan": 19
   }
  ],
  "onbellek": {
@@ -8519,12 +8520,129 @@
    "v": 6,
    "bit": "2026-12-27T23:59:00+03:00",
    "t": "2026-12-18"
+  },
+  "2d30144559": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-19"
+  },
+  "4231ab0592": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-19"
+  },
+  "14e6c77144": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-19"
+  },
+  "6e0f54de25": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-19"
+  },
+  "b1b6cd590e": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-19"
+  },
+  "2c5762e459": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-19"
+  },
+  "56ebc594c2": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-19"
+  },
+  "dc7872ecdf": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-19"
+  },
+  "2a1e3252db": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-19"
+  },
+  "8b6b43ddcc": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-19"
+  },
+  "3c3faf58f8": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-19"
+  },
+  "7be99932f7": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "almış olmak, -En az (B) sınıfı sürücü belgesine sahip olmak. Kadın/Erkek P3 70 16 Tekniker TH 7 1 -Bilgisayar programcılığı, bilgisayar programlama, bilgisayar teknolojisi, bilgisayar teknolojisi ve programlama önlisans programlarının birinden mezun olmak, -En az",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-19"
+  },
+  "ddcc83bed4": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-19"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 124
+   "sayi": 110
   },
   "iskur": {
    "ok": true,
@@ -8536,15 +8654,15 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 160
+   "sayi": 142
   },
   "kariyer": {
    "ok": true,
-   "sayi": 58
+   "sayi": 53
   },
   "resmi": {
    "ok": true,
-   "sayi": 145
+   "sayi": 146
   }
  }
 }
