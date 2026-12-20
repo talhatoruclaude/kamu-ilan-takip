@@ -285,16 +285,12 @@
   "f9019cb971": "2026-12-18",
   "3ef2d0bdb6": "2026-12-18",
   "b1d32d49bc": "2026-12-18",
-  "7be99932f7": "2026-12-19"
+  "7be99932f7": "2026-12-19",
+  "5ad1502649": "2026-12-20"
  },
- "son_tarama": "19.12.2026 20:00",
+ "son_tarama": "20.12.2026 08:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "15.12.2026 10:02",
-   "toplam": 434,
-   "uyan": 13
-  },
   {
    "zaman": "15.12.2026 14:00",
    "toplam": 443,
@@ -364,6 +360,11 @@
    "zaman": "19.12.2026 20:00",
    "toplam": 463,
    "uyan": 19
+  },
+  {
+   "zaman": "20.12.2026 08:00",
+   "toplam": 446,
+   "uyan": 18
   }
  ],
  "onbellek": {
@@ -8637,12 +8638,48 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-19"
+  },
+  "ca930038be": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-20"
+  },
+  "5ad1502649": {
+   "kat": "elenen",
+   "gerekce": "Bölüm şartı olmayan önlisans / lise kadrosu var ama B ehliyet istiyor, sadece erkek alıyor.",
+   "ayrinti": "3 Zabıta Memuru GİH 9 8 -Herhangi bir önlisans programından mezun olmak. -En az (A2) sınıfı sürücü belgesine sahip olmak. Erkek P93 65",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-20"
+  },
+  "b1b7b91db6": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-20"
+  },
+  "57aa1e1627": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-20"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 110
+   "sayi": 111
   },
   "iskur": {
    "ok": true,
@@ -8662,7 +8699,7 @@
   },
   "resmi": {
    "ok": true,
-   "sayi": 146
+   "sayi": 128
   }
  }
 }
