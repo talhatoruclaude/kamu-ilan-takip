@@ -286,16 +286,23 @@
   "3ef2d0bdb6": "2026-12-18",
   "b1d32d49bc": "2026-12-18",
   "7be99932f7": "2026-12-19",
-  "5ad1502649": "2026-12-20"
+  "5ad1502649": "2026-12-20",
+  "ef4456d8eb": "2026-12-21",
+  "5ba79ea6e3": "2026-12-21",
+  "b2be46d3ba": "2026-12-21",
+  "270fb13187": "2026-12-21",
+  "4af2703774": "2026-12-21",
+  "1b362c7fd8": "2026-12-21",
+  "eeacfe79ac": "2026-12-21",
+  "b975d33894": "2026-12-21",
+  "2bc11bcdbc": "2026-12-21",
+  "6da8004c75": "2026-12-21",
+  "2b9f9ab3f1": "2026-12-21",
+  "afe738b3fc": "2026-12-21"
  },
- "son_tarama": "20.12.2026 20:00",
+ "son_tarama": "21.12.2026 08:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "16.12.2026 08:00",
-   "toplam": 461,
-   "uyan": 16
-  },
   {
    "zaman": "16.12.2026 14:00",
    "toplam": 482,
@@ -365,6 +372,11 @@
    "zaman": "20.12.2026 20:00",
    "toplam": 447,
    "uyan": 18
+  },
+  {
+   "zaman": "21.12.2026 08:00",
+   "toplam": 440,
+   "uyan": 22
   }
  ],
  "onbellek": {
@@ -8683,16 +8695,196 @@
    "v": 6,
    "bit": "2026-12-28T23:59:00+03:00",
    "t": "2026-12-20"
+  },
+  "ef4456d8eb": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "lisesi veya meslek yüksekokulu programlarının herhangi birinden mezun olması gerekme",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-25T23:59:00+03:00",
+   "t": "2026-12-21"
+  },
+  "5ba79ea6e3": {
+   "kat": "elenen",
+   "gerekce": "Bölüm şartı olmayan önlisans / lise kadrosu var ama sadece erkek alıyor, özel güvenlik kimlik kartı / sertifikası istiyor.",
+   "ayrinti": "olmamış özel güvenlik görevlisi kimlik kartına (silahlı ibareli) sahip olmak, c) 10/6/2004 tarihli ve 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun’un “Özel Güvenlik Görevlilerinde Aranacak Şartlar” başlıklı 10 uncu maddesinde yer alan şartları taşıyor olmak, d) Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2026-12-31T23:59:00+03:00",
+   "t": "2026-12-21"
+  },
+  "b2be46d3ba": {
+   "kat": "uyan",
+   "gerekce": "Lise mezunu kadrosu, bölüm şartı yok, ehliyet istemiyor. KPSS P94 (ortaöğretim) puanı isteyebilir, ilana bak.",
+   "ayrinti": "Ğ) ŞOFÖR: Bu pozisyona , KPSS puanı esas alınmak üzere sözlü sınav ile bir (1) personel alınacaktır. Bu pozisyona başvuracaklarda aranacak şartlar: 1-Lise ve dengi okul mezunu olmak, 2-Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından 202 6 yılında yapılan Kamu Personeli Seçme Sınavının KPSS (B) Grubu KPSS P94 puan",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-11T23:59:00+03:00",
+   "t": "2026-12-21"
+  },
+  "270fb13187": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-25T23:59:00+03:00",
+   "t": "2026-12-21"
+  },
+  "4af2703774": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-04T18:00:00+03:00",
+   "t": "2026-12-21"
+  },
+  "1b362c7fd8": {
+   "kat": "uyan",
+   "gerekce": "Lise mezunu kadrosu, bölüm şartı yok, ehliyet istemiyor. KPSS P94 (ortaöğretim) puanı isteyebilir, ilana bak.",
+   "ayrinti": "Ğ) ŞOFÖR: Bu pozisyona, KPSS puanı esas alınmak üzere sözlü sınav ile bir (1) personel alınacaktır. Bu pozisyona başvuracaklarda aranacak şartlar: 1- Lise ve dengi okul mezunu olmak, 2- Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından 2026 yılında yapılan Kamu Personeli Seçme Sınavının KPSS (B) Grubu KPSS P94 puan",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-11T23:59:00+03:00",
+   "t": "2026-12-21"
+  },
+  "eeacfe79ac": {
+   "kat": "elenen",
+   "gerekce": "Bölüm şartı olmayan önlisans / lise kadrosu var ama sadece erkek alıyor, özel güvenlik kimlik kartı / sertifikası istiyor.",
+   "ayrinti": "mış özel güvenlik görevlisi kimlik kartına (silahlı ibareli) sahip olmak, 10/6/2004 tarihli ve 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun'un \"Özel Güvenlik Görevlilerinde Aranacak Şartlar” başlıklı 10 uncu maddesinde yer alan şartları taşıyor olmak, Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Y",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-21"
+  },
+  "3fbd487a53": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-21"
+  },
+  "88bf5a9aeb": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-21"
+  },
+  "b975d33894": {
+   "kat": "uyan",
+   "gerekce": "Lise mezunu kadrosu, bölüm şartı yok, ehliyet istemiyor. KPSS P94 (ortaöğretim) puanı isteyebilir, ilana bak.",
+   "ayrinti": "Ğ) ŞOFÖR: Bu pozisyona, KPSS puanı esas alınmak üzere sözlü sınav ile bir (1) personel alınacaktır. Bu pozisyona başvuracaklarda aranacak şartlar: 1-Lise ve dengi okul mezunu olmak, 2-Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından 2026 yı lında yapılan Kamu Personeli Seçme Sınavının KPSS (B ) Grubu KPSS P94 puan",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-21"
+  },
+  "f748fc3dad": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-21"
+  },
+  "fd801b82b6": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-21"
+  },
+  "2d3cfd9e66": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-21"
+  },
+  "6ea00c6c1d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-21"
+  },
+  "2bc11bcdbc": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor. Ek şart var (yaş / sertifika / tecrübe gibi), ilandaki ilgili kısmı oku.",
+   "ayrinti": "ğcı gemiadamı yeterlilik belgelerinden birine sahip olmak. • En az 1 yıl deniz hizmeti tecrübesine sahip olmak ve bunu belgelemek. • Adayların yüzme yetenekleri uygulamalı olarak mülakat esnasında test edilecektir. • Yeterliliği ile alakalı her türlü güncel ve uluslararası kuralların gerektirdiği sertifikalara (stcw vb",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-21"
+  },
+  "6da8004c75": {
+   "kat": "elenen",
+   "gerekce": "Bölüm şartı olmayan önlisans / lise kadrosu var ama sadece erkek alıyor.",
+   "ayrinti": "2 “EBYS‐PDF’DEN ÇEVİRME” “ÇEŞİTLİ İlanlar” 2 DPT-1 Destek Personeli (Temizlik Görevlisi) Erkek Ortaöğretim (Lise ve Dengi) KPSSP94 Kayseri (1) -Lise ve dengi okul mezunu olmak, -Ölçme, Seçme ve Yerle ştirme Merkezi (ÖSYM) taraf ından 2026 y ılında yap ılan Kamu Personeli Seçme Sınavının KPSS (B) Grubu için KPSSP94 puan",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-21"
+  },
+  "727cbcffb5": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-21"
+  },
+  "2b9f9ab3f1": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "lisesi veya meslek yüksekokulu programlarının herhangi birinden mezun olma sı gerekm",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-21"
+  },
+  "afe738b3fc": {
+   "kat": "elenen",
+   "gerekce": "Bölüm şartı olmayan önlisans / lise kadrosu var ama sadece erkek alıyor.",
+   "ayrinti": "ş silahlı/silahsız özel güvenlik görevlisi kartına sahip olmak (Asıl listeye giıcn adayların atama İçin bu belgeyi İbraz edecekleri zaman belgenin geçerlilik süresinin dolmamış olması gerekir)_ -Nöbet usulü çalışmaya engel bir durumu bulunmamak. -İlk başvuru tarihi İtibarıyla 30 yaşını doldurmamış olmak. -2026 yılı KPS",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-21"
+  },
+  "75d1b7323d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-21"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 112
+   "sayi": 115
   },
   "iskur": {
    "ok": true,
-   "sayi": 11
+   "sayi": 10
   },
   "yerel": {
    "ok": true,
@@ -8700,15 +8892,15 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 142
+   "sayi": 139
   },
   "kariyer": {
    "ok": true,
-   "sayi": 53
+   "sayi": 55
   },
   "resmi": {
    "ok": true,
-   "sayi": 128
+   "sayi": 120
   }
  }
 }
