@@ -315,16 +315,14 @@
   "fcb1929964": "2026-12-21",
   "93281618ca": "2026-12-21",
   "950a7bca6d": "2026-12-21",
-  "a68c9e6b7c": "2026-12-22"
+  "a68c9e6b7c": "2026-12-22",
+  "81d420dd97": "2026-12-22",
+  "0bc17dcb8d": "2026-12-22",
+  "fb218405f9": "2026-12-22"
  },
- "son_tarama": "22.12.2026 08:00",
+ "son_tarama": "22.12.2026 14:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "17.12.2026 14:00",
-   "toplam": 507,
-   "uyan": 21
-  },
   {
    "zaman": "17.12.2026 20:00",
    "toplam": 517,
@@ -394,6 +392,11 @@
    "zaman": "22.12.2026 08:00",
    "toplam": 458,
    "uyan": 15
+  },
+  {
+   "zaman": "22.12.2026 14:00",
+   "toplam": 472,
+   "uyan": 14
   }
  ],
  "onbellek": {
@@ -9243,16 +9246,52 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-22"
+  },
+  "33b4b4b90a": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2026-12-26T23:59:00+03:00",
+   "t": "2026-12-22"
+  },
+  "81d420dd97": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "ortaöğretim/ön lisans/lisans) mezun olmak aday lehine kurada bir öncelik teşkil etmeyecekti",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-22"
+  },
+  "0bc17dcb8d": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-24T23:59:00+03:00",
+   "t": "2026-12-22"
+  },
+  "fb218405f9": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-28T18:00:00+03:00",
+   "t": "2026-12-22"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 120
+   "sayi": 124
   },
   "iskur": {
    "ok": true,
-   "sayi": 9
+   "sayi": 10
   },
   "yerel": {
    "ok": true,
@@ -9260,11 +9299,11 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 143
+   "sayi": 153
   },
   "kariyer": {
    "ok": true,
-   "sayi": 56
+   "sayi": 55
   },
   "resmi": {
    "ok": true,
