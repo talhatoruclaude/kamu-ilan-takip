@@ -314,16 +314,12 @@
   "d260b967c8": "2026-12-21",
   "fcb1929964": "2026-12-21",
   "93281618ca": "2026-12-21",
-  "950a7bca6d": "2026-12-21"
+  "950a7bca6d": "2026-12-21",
+  "a68c9e6b7c": "2026-12-22"
  },
- "son_tarama": "21.12.2026 20:00",
+ "son_tarama": "22.12.2026 08:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "17.12.2026 08:00",
-   "toplam": 486,
-   "uyan": 21
-  },
   {
    "zaman": "17.12.2026 14:00",
    "toplam": 507,
@@ -393,6 +389,11 @@
    "zaman": "21.12.2026 20:00",
    "toplam": 472,
    "uyan": 25
+  },
+  {
+   "zaman": "22.12.2026 08:00",
+   "toplam": 458,
+   "uyan": 15
   }
  ],
  "onbellek": {
@@ -9071,16 +9072,187 @@
    "v": 6,
    "bit": "2026-12-25T23:59:00+03:00",
    "t": "2026-12-21"
+  },
+  "a68c9e6b7c": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "ortaöğretim/ön lisans/lisans) mezun olmak aday lehine kurada bir öncelik teşkil etmeyecekti",
+   "sehir": "",
+   "v": 6,
+   "bit": "2026-12-28T23:59:00+03:00",
+   "t": "2026-12-22"
+  },
+  "6817fe4130": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-22"
+  },
+  "60c63f4edc": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-22"
+  },
+  "8fac579603": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-22"
+  },
+  "98fe198cd9": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-22"
+  },
+  "0b3eb4db13": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-22"
+  },
+  "1909a9de84": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-22"
+  },
+  "7631f118fa": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-22"
+  },
+  "d8fa89f78f": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-22"
+  },
+  "7753c4c13c": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-22"
+  },
+  "b27539320e": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-22"
+  },
+  "e3a9bc8ec1": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-22"
+  },
+  "7d8ae325b1": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-22"
+  },
+  "a38f17fddc": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-22"
+  },
+  "5ef3bcbd42": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-22"
+  },
+  "1a202ccd96": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-22"
+  },
+  "1fd670cddf": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-22"
+  },
+  "d6bc9477c1": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-22"
+  },
+  "e0476236ed": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-22"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 123
+   "sayi": 120
   },
   "iskur": {
    "ok": true,
-   "sayi": 10
+   "sayi": 9
   },
   "yerel": {
    "ok": true,
@@ -9088,15 +9260,15 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 160
+   "sayi": 143
   },
   "kariyer": {
    "ok": true,
-   "sayi": 58
+   "sayi": 56
   },
   "resmi": {
    "ok": true,
-   "sayi": 120
+   "sayi": 129
   }
  }
 }
