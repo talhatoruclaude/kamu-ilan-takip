@@ -318,16 +318,13 @@
   "a68c9e6b7c": "2026-12-22",
   "81d420dd97": "2026-12-22",
   "0bc17dcb8d": "2026-12-22",
-  "fb218405f9": "2026-12-22"
+  "fb218405f9": "2026-12-22",
+  "2bbe522588": "2026-12-23",
+  "ca0019e346": "2026-12-23"
  },
- "son_tarama": "22.12.2026 20:00",
+ "son_tarama": "23.12.2026 08:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "18.12.2026 08:00",
-   "toplam": 484,
-   "uyan": 20
-  },
   {
    "zaman": "18.12.2026 14:00",
    "toplam": 497,
@@ -397,6 +394,11 @@
    "zaman": "22.12.2026 20:00",
    "toplam": 473,
    "uyan": 14
+  },
+  {
+   "zaman": "23.12.2026 08:00",
+   "toplam": 411,
+   "uyan": 13
   }
  ],
  "onbellek": {
@@ -9291,16 +9293,124 @@
    "v": 6,
    "bit": "2026-12-28T23:59:00+03:00",
    "t": "2026-12-22"
+  },
+  "2bbe522588": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "masına İlişkin Esaslarda yer alan Ek 2. maddenin (b) fıkrasına göre 2026 KPSS (B) grubu puan sıralaması esas alınmak suretiyle aşağıda belirtilen pozisyona 2 ADET sözleşmeli personel alınacaktır. BAŞVURACAK ADAYLARDA ARANACAK ŞARTLAR: Genel Şartlar: * Herhangi bir önlisans programından mezun olmak. * 2026 KPSS/P93 puan",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-06T23:59:00+03:00",
+   "t": "2026-12-23"
+  },
+  "5ae5c5c1cc": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-23"
+  },
+  "f49d020541": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-23"
+  },
+  "f31a7a095a": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-23"
+  },
+  "b86562b635": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-23"
+  },
+  "6644b22875": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-23"
+  },
+  "3d0625f5b8": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-23"
+  },
+  "9aca2f865a": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-23"
+  },
+  "3a84b2da81": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-23"
+  },
+  "da50d58624": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-23"
+  },
+  "ca0019e346": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "de nin (b) fıkrasına göre 2026 KPSS (B) grubu puan sıralaması esas alınmak suretiyle aşağıda belirt ilen pozisyona 2 ADET sözleşmeli personel alınacaktır. ÜNVAN KODU ÜNVANI ADET NİTELİKLER CİNSİYETİ BÜTÇE BİRİMİ KGG-01 Koruma ve Güvenlik Görevlisi 2 * Herhangi bir önlisans programından mezun olmak. * 2026 KPSS/P93 puan",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-23"
+  },
+  "f90753e0af": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-23"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 124
+   "sayi": 118
   },
   "iskur": {
    "ok": true,
-   "sayi": 11
+   "sayi": 10
   },
   "yerel": {
    "ok": true,
@@ -9308,15 +9418,16 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 153
+   "sayi": 145
   },
   "kariyer": {
-   "ok": true,
-   "sayi": 55
+   "ok": false,
+   "sayi": 0,
+   "hata": "<urlopen error [Errno 11002] getaddrinfo failed>"
   },
   "resmi": {
    "ok": true,
-   "sayi": 129
+   "sayi": 137
   }
  }
 }
