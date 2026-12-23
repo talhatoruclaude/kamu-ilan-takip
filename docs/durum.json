@@ -320,16 +320,13 @@
   "0bc17dcb8d": "2026-12-22",
   "fb218405f9": "2026-12-22",
   "2bbe522588": "2026-12-23",
-  "ca0019e346": "2026-12-23"
+  "ca0019e346": "2026-12-23",
+  "43d229effa": "2026-12-23",
+  "cb8b3bfae4": "2026-12-23"
  },
- "son_tarama": "23.12.2026 08:00",
+ "son_tarama": "23.12.2026 14:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "18.12.2026 14:00",
-   "toplam": 497,
-   "uyan": 20
-  },
   {
    "zaman": "18.12.2026 20:00",
    "toplam": 499,
@@ -399,6 +396,11 @@
    "zaman": "23.12.2026 08:00",
    "toplam": 411,
    "uyan": 13
+  },
+  {
+   "zaman": "23.12.2026 14:00",
+   "toplam": 477,
+   "uyan": 15
   }
  ],
  "onbellek": {
@@ -9401,29 +9403,82 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-23"
+  },
+  "cb27ea2c17": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-02-05T23:59:00+03:00",
+   "t": "2026-12-23"
+  },
+  "7c394327ca": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2026-12-31T23:59:00+03:00",
+   "t": "2026-12-23"
+  },
+  "5644c82259": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "2027-01-07T23:59:00+03:00",
+   "t": "2026-12-23"
+  },
+  "6a7fe314f4": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-23"
+  },
+  "43d229effa": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "addenin (b) fıkrasına göre 2026 KPSS (B) grubu puan sıralaması esas alınmak suretiyle aşağıda belirtilen pozisyona 2 ADET sözleşmeli personel alınacaktır. ÜNVAN KODU ÜNVANI ADET NİTELİKLER CİNSİYETİ BÜTÇE BİRİMİ KGG-01 Koruma ve Güvenlik Görevlisi 2 * Herhangi bir önlisans programından mezun olmak. * 2026 KPSS/P93 puan",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-23"
+  },
+  "cb8b3bfae4": {
+   "kat": "elenen",
+   "gerekce": "Bölüm şartı olmayan önlisans / lise kadrosu var ama özel güvenlik kimlik kartı / sertifikası istiyor.",
+   "ayrinti": "nunun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile; 1) Kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına mahkûm olmamak. 2) Affa uğramış olsa bile Devletin güvenliğine, Anayasal düzene ve bu düzenin işleyişine, özel hayata ve hayatın gizli alanına ve cinsel dokunulmazlığa karşı s",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-06T13:00:00+03:00",
+   "t": "2026-12-23"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 118
+   "sayi": 120
   },
   "iskur": {
    "ok": true,
-   "sayi": 10
+   "sayi": 12
   },
   "yerel": {
    "ok": true,
-   "sayi": 1
+   "sayi": 2
   },
   "ilangov": {
    "ok": true,
-   "sayi": 145
+   "sayi": 151
   },
   "kariyer": {
-   "ok": false,
-   "sayi": 0,
-   "hata": "<urlopen error [Errno 11002] getaddrinfo failed>"
+   "ok": true,
+   "sayi": 55
   },
   "resmi": {
    "ok": true,
