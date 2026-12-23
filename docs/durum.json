@@ -322,16 +322,12 @@
   "2bbe522588": "2026-12-23",
   "ca0019e346": "2026-12-23",
   "43d229effa": "2026-12-23",
-  "cb8b3bfae4": "2026-12-23"
+  "cb8b3bfae4": "2026-12-23",
+  "d7a41b6ff2": "2026-12-23"
  },
- "son_tarama": "23.12.2026 14:00",
+ "son_tarama": "23.12.2026 20:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "18.12.2026 20:00",
-   "toplam": 499,
-   "uyan": 20
-  },
   {
    "zaman": "19.12.2026 08:00",
    "toplam": 463,
@@ -400,6 +396,11 @@
   {
    "zaman": "23.12.2026 14:00",
    "toplam": 477,
+   "uyan": 15
+  },
+  {
+   "zaman": "23.12.2026 20:00",
+   "toplam": 482,
    "uyan": 15
   }
  ],
@@ -9457,12 +9458,57 @@
    "v": 6,
    "bit": "2027-01-06T13:00:00+03:00",
    "t": "2026-12-23"
+  },
+  "be8a8ab8b4": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-02-03T23:59:00+03:00",
+   "t": "2026-12-23"
+  },
+  "4178a848b1": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "2027-02-10T23:59:00+03:00",
+   "t": "2026-12-23"
+  },
+  "6cc351f1db": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-29T23:59:00+03:00",
+   "t": "2026-12-23"
+  },
+  "84e397ef9c": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-02-17T23:59:00+03:00",
+   "t": "2026-12-23"
+  },
+  "d7a41b6ff2": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "programından mezun olmak. -En az (B) sınıfı sürücü belgesine sahip olmak. Erkek P3 55 2 İtfaiye Eri GİH 10 3 - Ön lisans düzeyinde eğitim veren fakültelerin harita ve kadastro, adalet veya sivil savunma ve itfaiyecilik programlarının birinden mezun olmak. -En az",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-02-03T23:59:00+03:00",
+   "t": "2026-12-23"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 120
+   "sayi": 125
   },
   "iskur": {
    "ok": true,
