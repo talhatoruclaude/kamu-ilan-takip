@@ -330,16 +330,13 @@
   "8f72c77028": "2026-12-24",
   "5f85694a7b": "2026-12-24",
   "6882a660f2": "2026-12-24",
-  "fa6aba7db7": "2026-12-24"
+  "fa6aba7db7": "2026-12-24",
+  "a3ec31bf1d": "2026-12-24",
+  "ee1ab1f90e": "2026-12-24"
  },
- "son_tarama": "24.12.2026 14:00",
+ "son_tarama": "24.12.2026 20:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "19.12.2026 20:00",
-   "toplam": 463,
-   "uyan": 19
-  },
   {
    "zaman": "20.12.2026 08:00",
    "toplam": 446,
@@ -408,6 +405,11 @@
   {
    "zaman": "24.12.2026 14:00",
    "toplam": 482,
+   "uyan": 17
+  },
+  {
+   "zaman": "24.12.2026 20:00",
+   "toplam": 483,
    "uyan": 17
   }
  ],
@@ -9717,6 +9719,24 @@
    "v": 6,
    "bit": "2027-01-07T13:00:00+03:00",
    "t": "2026-12-24"
+  },
+  "a3ec31bf1d": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "lise mezunu olmak, 6- Windows XP, MS Ofis programlarını kullanabilmek, 7- Veri giriş",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2026-12-28T23:59:00+03:00",
+   "t": "2026-12-24"
+  },
+  "ee1ab1f90e": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "Lise mezunu olmak. Tercihen 3294 sayılı kanun kapsamında olması - Alınacak personel ",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "2026-12-31T23:59:00+03:00",
+   "t": "2026-12-24"
   }
  },
  "kaynaklar": {
@@ -9726,7 +9746,7 @@
   },
   "iskur": {
    "ok": true,
-   "sayi": 13
+   "sayi": 14
   },
   "yerel": {
    "ok": true,
