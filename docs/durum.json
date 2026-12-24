@@ -323,16 +323,15 @@
   "ca0019e346": "2026-12-23",
   "43d229effa": "2026-12-23",
   "cb8b3bfae4": "2026-12-23",
-  "d7a41b6ff2": "2026-12-23"
+  "d7a41b6ff2": "2026-12-23",
+  "4214527a51": "2026-12-24",
+  "2db9a56599": "2026-12-24",
+  "253aba849b": "2026-12-24",
+  "8f72c77028": "2026-12-24"
  },
- "son_tarama": "23.12.2026 20:00",
+ "son_tarama": "24.12.2026 08:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "19.12.2026 08:00",
-   "toplam": 463,
-   "uyan": 19
-  },
   {
    "zaman": "19.12.2026 14:00",
    "toplam": 463,
@@ -402,6 +401,11 @@
    "zaman": "23.12.2026 20:00",
    "toplam": 482,
    "uyan": 15
+  },
+  {
+   "zaman": "24.12.2026 08:00",
+   "toplam": 469,
+   "uyan": 16
   }
  ],
  "onbellek": {
@@ -9503,12 +9507,183 @@
    "v": 6,
    "bit": "2027-02-03T23:59:00+03:00",
    "t": "2026-12-23"
+  },
+  "4214527a51": {
+   "kat": "uyan",
+   "gerekce": "Lise mezunu kadrosu, bölüm şartı yok, ehliyet istemiyor. KPSS P94 (ortaöğretim) puanı isteyebilir, ilana bak. Ek şart var (yaş / sertifika / tecrübe gibi), ilandaki ilgili kısmı oku.",
+   "ayrinti": " kaydı bulunmamak, temizlik alanında en az 1 (bir) yıl mesleki tecrübeye sahip olmak ve bu durumu e-Devlet üzerinden alınacak barkodlu SGK Tescil ve Hizmet Dökümü ile belgelendirmek. Temizlik işini yapmalarına engel herhangi bir sağlık sorunu bulunmamak. İlgililer Rektörlük ve bağlı birimlerinde temizlik işleri (sınıf,",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-07T23:59:00+03:00",
+   "t": "2026-12-24"
+  },
+  "2db9a56599": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "A 2026-2/01 Büro Personeli 1 2026 KPSS(P93) Ön lisans Büro Yönetimi, Büro Yönetimi ve Sekreterlik, Büro Yönetimi ve Yönetici Asistanlığı, Büro Hizmetleri ve Sekreterlik, Büro Hizmetleri ve Yönetici Asistanlığı ön lisans programlarının birinden mezun olmak. BAŞVUR",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-07T23:59:00+03:00",
+   "t": "2026-12-24"
+  },
+  "43f6f51afc": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-07T17:00:00+03:00",
+   "t": "2026-12-24"
+  },
+  "8f3a9f2639": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-24"
+  },
+  "ebf50ae6b0": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-24"
+  },
+  "90670a1aaa": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-24"
+  },
+  "f81487cea4": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-24"
+  },
+  "29349eee11": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-24"
+  },
+  "db2f8ce838": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-24"
+  },
+  "cd9345277a": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-24"
+  },
+  "4061d74eee": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-24"
+  },
+  "cd38847b9d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-24"
+  },
+  "9763cde61b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-24"
+  },
+  "26ea5b6ff9": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-24"
+  },
+  "253aba849b": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "2026-2/01 Büro Personeli 1 2026 KPSS (P93) Ön lisans Büro Yönetimi, Büro Yönetimi ve Sekreterlik, Büro Yönetimi ve Yönetici Asistanl ığı, Büro Hizmetleri ve Sekreterlik, Büro Hizmetleri ve Yönetici Asistanlığı ön lisans programlarının birinden mezun olmak. BAŞVUR",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-24"
+  },
+  "b1cae1c171": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-24"
+  },
+  "8f72c77028": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-24"
+  },
+  "6e1808cf8f": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-24"
+  },
+  "0cf7d551b0": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-24"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 125
+   "sayi": 121
   },
   "iskur": {
    "ok": true,
@@ -9520,15 +9695,15 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 151
+   "sayi": 138
   },
   "kariyer": {
    "ok": true,
-   "sayi": 55
+   "sayi": 54
   },
   "resmi": {
    "ok": true,
-   "sayi": 137
+   "sayi": 142
   }
  }
 }
