@@ -337,16 +337,18 @@
   "f75e089fbf": "2026-12-25",
   "bd4ddad223": "2026-12-25",
   "f48e270c88": "2026-12-25",
-  "58186036e3": "2026-12-25"
+  "58186036e3": "2026-12-25",
+  "f505b16033": "2026-12-25",
+  "376182315d": "2026-12-25",
+  "5dbfbcd92f": "2026-12-25",
+  "513538a43f": "2026-12-25",
+  "04867557be": "2026-12-25",
+  "844e37d789": "2026-12-25",
+  "64ae685c72": "2026-12-25"
  },
- "son_tarama": "25.12.2026 08:00",
+ "son_tarama": "25.12.2026 14:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "20.12.2026 14:00",
-   "toplam": 447,
-   "uyan": 18
-  },
   {
    "zaman": "20.12.2026 20:00",
    "toplam": 447,
@@ -416,6 +418,11 @@
    "zaman": "25.12.2026 08:00",
    "toplam": 467,
    "uyan": 20
+  },
+  {
+   "zaman": "25.12.2026 14:00",
+   "toplam": 491,
+   "uyan": 21
   }
  ],
  "onbellek": {
@@ -10012,16 +10019,133 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-25"
+  },
+  "f505b16033": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "Hakkında Genel Yönetmeliğin 11 i nci maddesi uyarınca KPSS P93 puan türünden yetmiş ve üzeri puan almış olmak, e) İtfaiyecilik ve Yangın Güvenliği, İtfaiyecilik ve Sivil Savunma, Sivil Savunma ve İtfaiyecilik ön lisans programlarından mezun olmak, f) Tartılma",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-06T23:59:00+03:00",
+   "t": "2026-12-25"
+  },
+  "34395ba9c9": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-06T23:59:00+03:00",
+   "t": "2026-12-25"
+  },
+  "376182315d": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "amak, Görevini devamlı engel olabilecek hastalık veya engeli bulunmamak. I Ocak 2000 önccşl do lu olmak. Ortaöğretim Kurumlarının Elcktrİk-Elcktronik Teknolojisi Alanı vc Dallarından, Endüstriyel Otomasyon Teknolojileri Alanı mezun olmak. - 2026 yıll",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-11T23:59:00+03:00",
+   "t": "2026-12-25"
+  },
+  "5dbfbcd92f": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "On Lisans mezunu olmak Kamu haklarından mahrum bulunmamak Erkek adaylar için Askerlik Gör",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "2026-12-29T23:59:00+03:00",
+   "t": "2026-12-25"
+  },
+  "513538a43f": {
+   "kat": "elenen",
+   "gerekce": "Bölüm şartı olmayan önlisans / lise kadrosu var ama sadece erkek alıyor.",
+   "ayrinti": "almış olmak. KG-1 KORUMA VE GÜVENLİK GÖREVLİSİ ERKEK 3 ÖNLİSANS KPSS P93 -Herhangi bir önlisans proğramından mezun olmak. -2026 KPSS P93 puan",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "aa95c1a470": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "04867557be": {
+   "kat": "uyan",
+   "gerekce": "Lise mezunu kadrosu, bölüm şartı yok, ehliyet istemiyor. KPSS P94 (ortaöğretim) puanı isteyebilir, ilana bak.",
+   "ayrinti": ") DESTEK PERSONELİ ŞOFÖR (DEST-ŞFR) Bu pozisyonda istihdam edilmek üzere 1 sözleşmeli personel alınacaktır. Başvuracaklarda aranacak şartlar: 1. Lise ve dengi okul mezunu olmak, 2. Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından 2026 yılında yapılan, Kamu Personeli Seçme Sınavının KPSS (B) Grubu için KPSSP94 puan",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "5e999c8217": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "844e37d789": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "r Hakkında Genel Yönetmeliğin 11 inci maddesi uyarınca KPSS P93 puan türünden yetmiş ve üzeri puan almış olmak, e) İtfaiyecilik ve Yangın Güvenliği, İtfaiyecilik ve Sivil Savunma, Sivil Savunma ve İtfaiyecilik ön lisans programlarından mezun olmak, f) Tartılma",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "1e0d43ac46": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "3e48ca23b8": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "64ae685c72": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-11T13:00:00+03:00",
+   "t": "2026-12-25"
+  },
+  "fff573aa3e": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-02-05T17:00:00+03:00",
+   "t": "2026-12-25"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 124
+   "sayi": 129
   },
   "iskur": {
    "ok": true,
-   "sayi": 12
+   "sayi": 13
   },
   "yerel": {
    "ok": true,
@@ -10029,7 +10153,7 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 136
+   "sayi": 154
   },
   "kariyer": {
    "ok": true,
