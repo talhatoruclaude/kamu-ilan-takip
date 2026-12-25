@@ -332,16 +332,16 @@
   "6882a660f2": "2026-12-24",
   "fa6aba7db7": "2026-12-24",
   "a3ec31bf1d": "2026-12-24",
-  "ee1ab1f90e": "2026-12-24"
+  "ee1ab1f90e": "2026-12-24",
+  "bd3236051a": "2026-12-25",
+  "f75e089fbf": "2026-12-25",
+  "bd4ddad223": "2026-12-25",
+  "f48e270c88": "2026-12-25",
+  "58186036e3": "2026-12-25"
  },
- "son_tarama": "24.12.2026 20:00",
+ "son_tarama": "25.12.2026 08:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "20.12.2026 08:00",
-   "toplam": 446,
-   "uyan": 18
-  },
   {
    "zaman": "20.12.2026 14:00",
    "toplam": 447,
@@ -411,6 +411,11 @@
    "zaman": "24.12.2026 20:00",
    "toplam": 483,
    "uyan": 17
+  },
+  {
+   "zaman": "25.12.2026 08:00",
+   "toplam": 467,
+   "uyan": 20
   }
  ],
  "onbellek": {
@@ -9737,16 +9742,286 @@
    "v": 6,
    "bit": "2026-12-31T23:59:00+03:00",
    "t": "2026-12-24"
+  },
+  "1d1b5a50c4": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-04-02T23:59:00+03:00",
+   "t": "2026-12-25"
+  },
+  "33bfd23c80": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-03-26T23:59:00+03:00",
+   "t": "2026-12-25"
+  },
+  "bd3236051a": {
+   "kat": "uyan",
+   "gerekce": "Lise mezunu kadrosu, bölüm şartı yok, ehliyet istemiyor. KPSS P94 (ortaöğretim) puanı isteyebilir, ilana bak.",
+   "ayrinti": ") DESTEK PERSONELİ ŞOFÖR (DEST-ŞFR) Bu pozisyonda istihdam edilmek üzere 1 sözleşmeli personel alınacaktır. Başvuracaklarda aranacak şartlar: 1. Lise ve dengi okul mezunu olmak, 2. ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından 2026 yılında yapılan, Kamu Personeli Seçme Sınavının KPSS (B) Grubu için KPSSP94 puan",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-08T23:59:00+03:00",
+   "t": "2026-12-25"
+  },
+  "f75e089fbf": {
+   "kat": "uyan",
+   "gerekce": "Lise mezunu kadrosu, bölüm şartı yok, ehliyet istemiyor. KPSS P94 (ortaöğretim) puanı isteyebilir, ilana bak.",
+   "ayrinti": ") DESTEK PERSONELİ ŞOFÖR (DEST-ŞFR) Bu pozisyonda istihdam edilmek üzere 1 sözleşmeli personel alınacaktır. Başvuracaklarda aranacak şartlar: 1. Lise ve dengi okul mezunu olmak, 2. Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından 2026 yılında yapılan, Kamu Personeli Seçme Sınavının KPSS (B) Grubu için KPSSP94 puan",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-08T18:00:00+03:00",
+   "t": "2026-12-25"
+  },
+  "1353b8a553": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "b21e597e2e": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "822c16773e": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "7e6f1459dd": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "3e0e876a26": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "2426686841": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "5f2558bb85": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "d33eb07939": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "1b4cea5ecd": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "bd4ddad223": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "r Hakkında Genel Yönetmeliğin II inci maddesi uyarınca KPSS 993 puan türünden yetmiş ve üzeri puan almış olmak, e) İtfaiyecilik ve Yangın Güvenliği, İtfaiyecilik ve Sivil Savunma, Sivil Savunma ve İtfaiyecilik ön lisans programlarından mezun olmak, f) Tartılma",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "f48e270c88": {
+   "kat": "uyan",
+   "gerekce": "Lise mezunu kadrosu, bölüm şartı yok, ehliyet istemiyor. KPSS P94 (ortaöğretim) puanı isteyebilir, ilana bak.",
+   "ayrinti": ") DESTEK PERSONELİ ŞOFÖR (DEST-ŞFR) Bu pozisyonda istihdam edilmek üzere I sözleşmeli personel alınacaktır. Başvuracaklarda aranacak şartlar: I. Lise ve dengi okul mezunu olmak, 2. Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından 2026 yılında yapılan, Kamu Personeli Seçme Sınavının KPSS (B) Grubu için KPSSP94 puan",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "ac313282d7": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "58186036e3": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "amak, Görevini devamlı engel olabilecek hastalık veya engeli bulunmamak. I Ocak 2000 önccşl do lu olmak. Ortaöğretim Kurumlarının Elcktrİk-Elcktronik Teknolojisi Alanı vc Dallarından, Endüstriyel Otomasyon Teknolojileri Alanı mezun olmak. - 2026 yıll",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "7b415c4714": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "7e24b4844c": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "26939bbe57": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "e32a5c9607": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "09b4c49e17": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "523b311577": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "cdb4dffb78": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "375d83f645": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "88d840d16c": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "05bbb68f09": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "45471a5d6e": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "e00cb3a087": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
+  },
+  "3e968f4619": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-25"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 123
+   "sayi": 124
   },
   "iskur": {
    "ok": true,
-   "sayi": 14
+   "sayi": 12
   },
   "yerel": {
    "ok": true,
@@ -9754,15 +10029,15 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 146
+   "sayi": 136
   },
   "kariyer": {
    "ok": true,
-   "sayi": 56
+   "sayi": 43
   },
   "resmi": {
    "ok": true,
-   "sayi": 142
+   "sayi": 150
   }
  }
 }
