@@ -346,14 +346,9 @@
   "844e37d789": "2026-12-25",
   "64ae685c72": "2026-12-25"
  },
- "son_tarama": "25.12.2026 14:00",
+ "son_tarama": "25.12.2026 20:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "20.12.2026 20:00",
-   "toplam": 447,
-   "uyan": 18
-  },
   {
    "zaman": "21.12.2026 08:00",
    "toplam": 440,
@@ -423,6 +418,11 @@
    "zaman": "25.12.2026 14:00",
    "toplam": 491,
    "uyan": 21
+  },
+  {
+   "zaman": "25.12.2026 20:00",
+   "toplam": 448,
+   "uyan": 19
   }
  ],
  "onbellek": {
@@ -10156,8 +10156,9 @@
    "sayi": 154
   },
   "kariyer": {
-   "ok": true,
-   "sayi": 43
+   "ok": false,
+   "sayi": 0,
+   "hata": "<urlopen error [Errno 11002] getaddrinfo failed>"
   },
   "resmi": {
    "ok": true,
