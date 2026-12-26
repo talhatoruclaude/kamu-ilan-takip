@@ -344,16 +344,12 @@
   "513538a43f": "2026-12-25",
   "04867557be": "2026-12-25",
   "844e37d789": "2026-12-25",
-  "64ae685c72": "2026-12-25"
+  "64ae685c72": "2026-12-25",
+  "4a23bbc7a7": "2026-12-26"
  },
- "son_tarama": "25.12.2026 20:00",
+ "son_tarama": "26.12.2026 08:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "21.12.2026 08:00",
-   "toplam": 440,
-   "uyan": 22
-  },
   {
    "zaman": "21.12.2026 14:00",
    "toplam": 471,
@@ -422,6 +418,11 @@
   {
    "zaman": "25.12.2026 20:00",
    "toplam": 448,
+   "uyan": 19
+  },
+  {
+   "zaman": "26.12.2026 08:00",
+   "toplam": 465,
    "uyan": 19
   }
  ],
@@ -10136,16 +10137,178 @@
    "v": 6,
    "bit": "2027-02-05T17:00:00+03:00",
    "t": "2026-12-25"
+  },
+  "17ffefbe29": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-06T17:00:00+03:00",
+   "t": "2026-12-26"
+  },
+  "4a23bbc7a7": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "r Hakkında Genel Yönetmeliğin 11 inci maddesi uyarınca KPSS P93 puan türünden yetmiş ve üzeri puan almış olmak, e) İtfaiyecilik ve Yangın Güvenliği, İtfaiyecilik ve Sivil Savunma, Sivil Savunma ve İtfaiyecilik ön lisans programlarından mezun olmak, f) Tartılma",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-06T17:00:00+03:00",
+   "t": "2026-12-26"
+  },
+  "211dba5cb0": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-26"
+  },
+  "9bf73e5ea6": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-26"
+  },
+  "6431d9717a": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-26"
+  },
+  "22c8416ed9": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-26"
+  },
+  "a53dc44951": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-26"
+  },
+  "8736979d51": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-26"
+  },
+  "912eac408e": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-26"
+  },
+  "930426e5b1": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-26"
+  },
+  "ab98124732": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-26"
+  },
+  "133b71c76b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-26"
+  },
+  "6e854dcbf2": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-26"
+  },
+  "44cdba7554": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-26"
+  },
+  "28df5379e8": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-26"
+  },
+  "b54128ae8d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-26"
+  },
+  "0a9b54bd89": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-26"
+  },
+  "8801c59edb": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-26"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 129
+   "sayi": 119
   },
   "iskur": {
    "ok": true,
-   "sayi": 13
+   "sayi": 12
   },
   "yerel": {
    "ok": true,
@@ -10153,16 +10316,15 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 154
+   "sayi": 144
   },
   "kariyer": {
-   "ok": false,
-   "sayi": 0,
-   "hata": "<urlopen error [Errno 11002] getaddrinfo failed>"
+   "ok": true,
+   "sayi": 40
   },
   "resmi": {
    "ok": true,
-   "sayi": 150
+   "sayi": 148
   }
  }
 }
