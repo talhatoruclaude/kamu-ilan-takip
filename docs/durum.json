@@ -346,16 +346,19 @@
   "844e37d789": "2026-12-25",
   "64ae685c72": "2026-12-25",
   "4a23bbc7a7": "2026-12-26",
-  "81baea8261": "2026-12-27"
+  "81baea8261": "2026-12-27",
+  "e13a310bb4": "2026-12-28",
+  "ac86e5f5d1": "2026-12-28",
+  "67b0765c02": "2026-12-28",
+  "00c68bca19": "2026-12-28",
+  "caa9c191e3": "2026-12-28",
+  "782fa0844a": "2026-12-28",
+  "983d6e2eb4": "2026-12-28",
+  "6e7093df85": "2026-12-28"
  },
- "son_tarama": "27.12.2026 20:00",
+ "son_tarama": "28.12.2026 08:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "23.12.2026 08:00",
-   "toplam": 411,
-   "uyan": 13
-  },
   {
    "zaman": "23.12.2026 14:00",
    "toplam": 477,
@@ -425,6 +428,11 @@
    "zaman": "27.12.2026 20:00",
    "toplam": 453,
    "uyan": 19
+  },
+  {
+   "zaman": "28.12.2026 08:00",
+   "toplam": 448,
+   "uyan": 20
   }
  ],
  "onbellek": {
@@ -10381,16 +10389,133 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-27"
+  },
+  "e13a310bb4": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "LİSE VE DENGİ 1-Lise ve dengi okul mezunu olmak, 2-Köprülü Vinç Operatörü MYK onaylı",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-04T23:59:00+03:00",
+   "t": "2026-12-28"
+  },
+  "ac86e5f5d1": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "LİSE VE DENGİ 1- Lise ve dengi okul mezunu olmak. 2- MEB Onaylı Bilgisayarlı İşletme",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-04T23:59:00+03:00",
+   "t": "2026-12-28"
+  },
+  "67b0765c02": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "LİSE VE DENGİ İL GENELİ KURA 4 1 8 3 2 2 20 2 Elektrik Teknisyeni Mezuniyet Belgesi ",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-04T23:59:00+03:00",
+   "t": "2026-12-28"
+  },
+  "00c68bca19": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "ngi) Sözlü 2 -Ortaöğretim (lise ve dengi) mezunu olmak; ilanımızın son başvuru tarihi itibarıyla yükseköğretim kurumlarının ön lisans, lisans veya lisansüstü programlarından mezun olmamak ve herhangi bir yükseköğretim kurumunda kayıtlı öğrenci olmamak, -2026 yılı Kamu Personeli Seçme Sınavından (KPSS-P94) en az 60 puan",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-13T23:59:00+03:00",
+   "t": "2026-12-28"
+  },
+  "caa9c191e3": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "026 KPSS P3 (en az 70 puan) 3 -Yükseköğretim kurumlarının herhangi bir lisans programından mezun olmak. SP2026-6 Destek Personeli Ortaöğretim 2026 KPSS P94 (en az 70 puan) 1 -Ortaöğretim (Lise) kurumlarının herhangi bir alanından mezun olmak. -3308 sayılı",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "2027-01-11T23:59:00+03:00",
+   "t": "2026-12-28"
+  },
+  "2befc6df51": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-28"
+  },
+  "c776c82edf": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-28"
+  },
+  "782fa0844a": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "P3 en az 70 uan Ortaöğretim 2026 KPSS P94 (en az 70 puan) Ortaöğretim 2026 KPSS P94 (en az 70 puan) Ön Lisans 2026 KPSS P93 (en az 70 puan) ADET 3 1 5 ARANILAN NİTELİKLER -Yükseköğretim kurumlarının herhangi bir lisans programından mezun olmak. -Ortaöğretim",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-28"
+  },
+  "983d6e2eb4": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "ortaöğretim (lise ve dengi) mezunu olmak. 3) Herhangi bir Sosyal Güvenlik Kurumundan emekli",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-28"
+  },
+  "1fa6c45638": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-28"
+  },
+  "6214d95355": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-28"
+  },
+  "3d9d8a5003": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-28"
+  },
+  "6e7093df85": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "lise ve dengi En az lise ve dengi okul mezunu olmak. Noter Aracılığı ile Aday Tespit",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-28"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 116
+   "sayi": 124
   },
   "iskur": {
    "ok": true,
-   "sayi": 9
+   "sayi": 6
   },
   "yerel": {
    "ok": true,
@@ -10402,11 +10527,11 @@
   },
   "kariyer": {
    "ok": true,
-   "sayi": 40
+   "sayi": 38
   },
   "resmi": {
    "ok": true,
-   "sayi": 145
+   "sayi": 137
   }
  }
 }
