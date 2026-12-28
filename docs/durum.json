@@ -354,16 +354,20 @@
   "caa9c191e3": "2026-12-28",
   "782fa0844a": "2026-12-28",
   "983d6e2eb4": "2026-12-28",
-  "6e7093df85": "2026-12-28"
+  "6e7093df85": "2026-12-28",
+  "233df282b1": "2026-12-28",
+  "75def39415": "2026-12-28",
+  "ba58ad60c4": "2026-12-28",
+  "870e62627b": "2026-12-28",
+  "935635e7b2": "2026-12-28",
+  "0822f41839": "2026-12-28",
+  "93ac924c0c": "2026-12-28",
+  "8ca653c1af": "2026-12-28",
+  "e6c023ccad": "2026-12-28"
  },
- "son_tarama": "28.12.2026 08:00",
+ "son_tarama": "28.12.2026 14:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "23.12.2026 14:00",
-   "toplam": 477,
-   "uyan": 15
-  },
   {
    "zaman": "23.12.2026 20:00",
    "toplam": 482,
@@ -433,6 +437,11 @@
    "zaman": "28.12.2026 08:00",
    "toplam": 448,
    "uyan": 20
+  },
+  {
+   "zaman": "28.12.2026 14:00",
+   "toplam": 482,
+   "uyan": 21
   }
  ],
  "onbellek": {
@@ -10506,12 +10515,183 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-28"
+  },
+  "233df282b1": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "ortaöğretim (lise ve dengi) mezunu olmak. 3) Herhangi bir Sosyal Güvenlik Kurumundan emekli",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-11T23:59:00+03:00",
+   "t": "2026-12-28"
+  },
+  "4a9731c97b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-04T23:59:00+03:00",
+   "t": "2026-12-28"
+  },
+  "33da18f4ca": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-02-12T23:59:00+03:00",
+   "t": "2026-12-28"
+  },
+  "432ae9f966": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-02-04T23:59:00+03:00",
+   "t": "2026-12-28"
+  },
+  "06fc3de434": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "2027-01-07T23:59:00+03:00",
+   "t": "2026-12-28"
+  },
+  "2c9923ab4a": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-28"
+  },
+  "61cb38a006": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-28"
+  },
+  "315ccfe6c0": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-28"
+  },
+  "75def39415": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "lise ve dengi En az lise ve dengi okul mezunu olmak. Noter Aracılığı ile Aday Tespit",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-28"
+  },
+  "ba58ad60c4": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "ortaöğretim (lise ve dengi) mezunu olmak. 3) Herhangi bir Sosyal Güvenlik Kurumundan emekli",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-28"
+  },
+  "870e62627b": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "ngi) Sözlü 2 -Ortaöğretim (lise ve dengi) mezunu olmak; ilanımızın son başvuru tarihi itibarıyla yükseköğretim kurumlarının ön lisans, lisans veya lisansüstü programlarından mezun olmamak ve herhangi bir yükseköğretim kurumunda kayıtlı öğrenci olmamak, -2026 yılı Kamu Personeli Seçme Sınavından (KPSS-P94) en az 60 puan",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-28"
+  },
+  "935635e7b2": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "026 KPSS P3 (en az 70 puan) 3 -Yükseköğretim kurumlarının herhangi bir lisans programından mezun olmak. SP2026-6 Destek Personeli Ortaöğretim 2026 KPSS P94 (en az 70 puan) 1 -Ortaöğretim (Lise) kurumlarının herhangi bir alanından mezun olmak. -3308 sayılı",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-28"
+  },
+  "0822f41839": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "programından mezun olmak. -En az (B) sınıfı sürücü belgesine sahip olmak. Erkek P3 55 2 İtfaiye Eri GİH 10 3 - Ön lisans düzeyinde eğitim veren fakültelerin harita ve kadastro, adalet veya sivil savunma ve itfaiyecilik programlarının birinden mezun olmak. -En az",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-28"
+  },
+  "af6cb62966": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-28"
+  },
+  "b612c7d074": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-28"
+  },
+  "b32452175a": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-28"
+  },
+  "93ac924c0c": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-04T23:59:00+03:00",
+   "t": "2026-12-28"
+  },
+  "8ca653c1af": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "ersoneli Seçme Sınavından P3 puan türünde en az 70 puan almış olmak. ÜNVAN KODU : SP2026-6 ÜNVANI : DESTEK PERSONELİ KPSS PUAN TÜRÜ : KPSS P94 ADET : 1 ARANILAN NİTELİKLER: - Ortaöğretim (Lise) kurumlarının herhangi bir alanından mezun olmak. - 3308 sayıl",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-11T13:00:00+03:00",
+   "t": "2026-12-28"
+  },
+  "e6c023ccad": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-13T13:00:00+03:00",
+   "t": "2026-12-28"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 124
+   "sayi": 130
   },
   "iskur": {
    "ok": true,
@@ -10523,11 +10703,11 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 141
+   "sayi": 167
   },
   "kariyer": {
    "ok": true,
-   "sayi": 38
+   "sayi": 40
   },
   "resmi": {
    "ok": true,
