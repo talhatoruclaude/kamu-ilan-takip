@@ -363,16 +363,12 @@
   "0822f41839": "2026-12-28",
   "93ac924c0c": "2026-12-28",
   "8ca653c1af": "2026-12-28",
-  "e6c023ccad": "2026-12-28"
+  "e6c023ccad": "2026-12-28",
+  "1018e9ee68": "2026-12-28"
  },
- "son_tarama": "28.12.2026 14:00",
+ "son_tarama": "28.12.2026 20:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "23.12.2026 20:00",
-   "toplam": 482,
-   "uyan": 15
-  },
   {
    "zaman": "24.12.2026 08:00",
    "toplam": 469,
@@ -440,6 +436,11 @@
   },
   {
    "zaman": "28.12.2026 14:00",
+   "toplam": 482,
+   "uyan": 21
+  },
+  {
+   "zaman": "28.12.2026 20:00",
    "toplam": 482,
    "uyan": 21
   }
@@ -10685,6 +10686,15 @@
    "sehir": "",
    "v": 6,
    "bit": "2027-01-13T13:00:00+03:00",
+   "t": "2026-12-28"
+  },
+  "1018e9ee68": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "ön lisans mezuniyetinin yanı sıra lisans mezuniyeti de bulunanların ayrıca lisans mezuniy",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-12T23:59:00+03:00",
    "t": "2026-12-28"
   }
  },
