@@ -368,14 +368,9 @@
   "a2358a563b": "2026-12-29",
   "bb74bf2a2d": "2026-12-29"
  },
- "son_tarama": "29.12.2026 08:00",
+ "son_tarama": "29.12.2026 14:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "24.12.2026 14:00",
-   "toplam": 482,
-   "uyan": 17
-  },
   {
    "zaman": "24.12.2026 20:00",
    "toplam": 483,
@@ -444,6 +439,11 @@
   {
    "zaman": "29.12.2026 08:00",
    "toplam": 470,
+   "uyan": 19
+  },
+  {
+   "zaman": "29.12.2026 14:00",
+   "toplam": 504,
    "uyan": 19
   }
  ],
@@ -10905,16 +10905,61 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-29"
+  },
+  "f3be7e0788": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-12T23:59:00+03:00",
+   "t": "2026-12-29"
+  },
+  "d1f82cf94b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "2027-01-08T23:59:00+03:00",
+   "t": "2026-12-29"
+  },
+  "717d08167b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-29"
+  },
+  "f212202daf": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-29"
+  },
+  "0e78182e00": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-12T13:00:00+03:00",
+   "t": "2026-12-29"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 128
+   "sayi": 137
   },
   "iskur": {
    "ok": true,
-   "sayi": 6
+   "sayi": 7
   },
   "yerel": {
    "ok": true,
@@ -10922,7 +10967,7 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 149
+   "sayi": 173
   },
   "kariyer": {
    "ok": true,
