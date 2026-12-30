@@ -376,16 +376,15 @@
   "3b7c16ea75": "2026-12-30",
   "4c9759af7e": "2026-12-30",
   "1a5637ce4c": "2026-12-30",
-  "60790d1a8a": "2026-12-30"
+  "60790d1a8a": "2026-12-30",
+  "3a778285f9": "2026-12-30",
+  "d79019c107": "2026-12-30",
+  "4d5f8eb1df": "2026-12-30",
+  "a2a0c9e4a3": "2026-12-30"
  },
- "son_tarama": "30.12.2026 14:00",
+ "son_tarama": "30.12.2026 20:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "25.12.2026 20:00",
-   "toplam": 448,
-   "uyan": 19
-  },
   {
    "zaman": "26.12.2026 08:00",
    "toplam": 465,
@@ -454,6 +453,11 @@
   {
    "zaman": "30.12.2026 14:00",
    "toplam": 689,
+   "uyan": 21
+  },
+  {
+   "zaman": "30.12.2026 20:00",
+   "toplam": 714,
    "uyan": 21
   }
  ],
@@ -11599,28 +11603,100 @@
    "v": 6,
    "bit": "2027-01-22T17:00:00+03:00",
    "t": "2026-12-30"
+  },
+  "f609767988": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-02-24T23:59:00+03:00",
+   "t": "2026-12-30"
+  },
+  "afca065a0d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "2027-01-04T23:59:00+03:00",
+   "t": "2026-12-30"
+  },
+  "3a778285f9": {
+   "kat": "elenen",
+   "gerekce": "Bölüm şartı olmayan önlisans / lise kadrosu var ama sadece erkek alıyor.",
+   "ayrinti": " çalışma usulüne göre çalıştırılacaktır. • Bu pozisyona ilişkin diğer koşullar, Aranan Özel Şartlar kısmında belirtilmiştir. BAŞVURU TAKVİMİ İlan Yayım Tarihi 30.12.2026 Başvuru Başlangıç Tarihi 30.12.2026 Son Başvuru Tarihi 13.01.2027 Mesai Bitimi (Saat 17.00) Ön Değerlendirme Sonuç İlan Tarihi 25.01.2027 Nihai Değerl",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "d79019c107": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-17T23:59:00+03:00",
+   "t": "2026-12-30"
+  },
+  "e5fded154b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-17T23:59:00+03:00",
+   "t": "2026-12-30"
+  },
+  "6c614401fa": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-17T23:59:00+03:00",
+   "t": "2026-12-30"
+  },
+  "4d5f8eb1df": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-17T23:59:00+03:00",
+   "t": "2026-12-30"
+  },
+  "a2a0c9e4a3": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "ilgileri Kariyer Kapısı üzerinden görüntüleyebilecektir. 1.2 Özel Şartlar Aranan Nitelikler • Üniversitelerin Elektronik Haberleşme Teknolojisi, Elektronik ve Haberleşme, Haberleşme veya mevzuatta denk sayılan ön lisans programlarından mezun olmak. • İletişim b",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-17T23:59:00+03:00",
+   "t": "2026-12-30"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 213
+   "sayi": 214
   },
   "iskur": {
    "ok": true,
-   "sayi": 8
+   "sayi": 9
   },
   "yerel": {
    "ok": true,
-   "sayi": 2
+   "sayi": 1
   },
   "ilangov": {
    "ok": true,
-   "sayi": 229
+   "sayi": 247
   },
   "kariyer": {
    "ok": true,
-   "sayi": 38
+   "sayi": 44
   },
   "resmi": {
    "ok": true,
