@@ -366,16 +366,17 @@
   "e6c023ccad": "2026-12-28",
   "1018e9ee68": "2026-12-28",
   "a2358a563b": "2026-12-29",
-  "bb74bf2a2d": "2026-12-29"
+  "bb74bf2a2d": "2026-12-29",
+  "147833f173": "2026-12-30",
+  "c57f4b9c1c": "2026-12-30",
+  "499798035d": "2026-12-30",
+  "456dc217dd": "2026-12-30",
+  "08308539c3": "2026-12-30",
+  "47945a04a8": "2026-12-30"
  },
- "son_tarama": "29.12.2026 20:00",
+ "son_tarama": "30.12.2026 08:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "25.12.2026 08:00",
-   "toplam": 467,
-   "uyan": 20
-  },
   {
    "zaman": "25.12.2026 14:00",
    "toplam": 491,
@@ -445,6 +446,11 @@
    "zaman": "29.12.2026 20:00",
    "toplam": 505,
    "uyan": 19
+  },
+  {
+   "zaman": "30.12.2026 08:00",
+   "toplam": 589,
+   "uyan": 20
   }
  ],
  "onbellek": {
@@ -10959,12 +10965,552 @@
    "v": 6,
    "bit": "2027-02-10T23:59:00+03:00",
    "t": "2026-12-29"
+  },
+  "147833f173": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "ecektir.). SÖZLEŞMELİ SÖZLEŞMELİ DESTEK PERSONELİ (TEMİZLİK, BASİT BAKIM ONARIM-ERKEK) MERKEZ KPSS puan üstünlüğü esas alınmak suretiyle ANKARA 25 ORTAÖĞRETİM P94 a) Ortaöğretim (Lise ve dengi) kurumlarının herhangi bir alanından mezun olmak, b)Yerleştirm",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-22T23:59:00+03:00",
+   "t": "2026-12-30"
+  },
+  "097c62b8cf": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-14T23:59:00+03:00",
+   "t": "2026-12-30"
+  },
+  "c57f4b9c1c": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-02-19T23:59:00+03:00",
+   "t": "2026-12-30"
+  },
+  "b9e45cca84": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-18T23:59:00+03:00",
+   "t": "2026-12-30"
+  },
+  "499798035d": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-13T17:00:00+03:00",
+   "t": "2026-12-30"
+  },
+  "d6edec1b93": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "3891735c07": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "456dc217dd": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "areli sağlık kurulu raporu almak (Söz konusu rapor atanmaya hak kazanan adaylardan evrak teslim sürecinde İstenilecek Olup başvuru aşamasında İstenilmeyecektir.)- a) Ortaöğretim (Lise ve dengi) kurumlarının herhangi bir alanından mezun olmak, b)YerIeştİrm",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "2778f2a803": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "1653e2b8a8": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "c807a8a717": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "a285e751cf": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "20939fc595": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "82597c2e54": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "394833a001": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "fdfd3fe961": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "cced7775b5": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "8681388bae": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "429696ac8c": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "9dea57125d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "7b7383f833": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "08308539c3": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "66c4b9f44c": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "24bc4f5c6d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "07ba8a1587": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "dae281a437": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "8f8c306d81": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "80c1c276af": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "d22f9aa08c": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "85e928d1c7": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "11171e9deb": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "facce513f7": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "fcc8ec0c0d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "8d994ed3b8": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "0233787767": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "ccdeb0d8e5": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "06cdbb2151": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "f12e20b626": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "85d9ec7905": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "71c4d7df7c": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "3a8449e204": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "4654a3bc92": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "ce7402633e": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "bdd309585c": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "47945a04a8": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "alışma usulüne göre çalıştırılacaktır. Bu pozisyona İlişkin diğer koşullar, Aranan Ozcl Şartlar kısmında belirtilmiştir. BAŞVURU TAKVİMİ İlan Yayım Tarihi Başvuru Başlangıç 'Varilli Son Başvuru 'l'arİhİ On Dcğcrlcndirmc Sonuç İlan Tarihi Nihai Dcğcrlcndirmc Sonuç İlan Tarihi Sonuçlarm İlan Edileceği İnternet Sitesi 13.",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "568c0660d9": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "dc6f753a80": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "45a0d83500": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "fe5d12aa8a": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "1225592fc3": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "49b0a4e174": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "bdb6f93145": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "c67e5bd066": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "5a6004bd88": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "3f5073dce3": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "898bbfeaa1": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "63bb5bb6f4": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "62642bed32": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "beba0bbdd0": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "e3535b47ec": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 138
+   "sayi": 188
   },
   "iskur": {
    "ok": true,
@@ -10976,15 +11522,15 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 173
+   "sayi": 158
   },
   "kariyer": {
    "ok": true,
-   "sayi": 38
+   "sayi": 35
   },
   "resmi": {
    "ok": true,
-   "sayi": 147
+   "sayi": 199
   }
  }
 }
