@@ -372,16 +372,15 @@
   "499798035d": "2026-12-30",
   "456dc217dd": "2026-12-30",
   "08308539c3": "2026-12-30",
-  "47945a04a8": "2026-12-30"
+  "47945a04a8": "2026-12-30",
+  "3b7c16ea75": "2026-12-30",
+  "4c9759af7e": "2026-12-30",
+  "1a5637ce4c": "2026-12-30",
+  "60790d1a8a": "2026-12-30"
  },
- "son_tarama": "30.12.2026 08:00",
+ "son_tarama": "30.12.2026 14:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "25.12.2026 14:00",
-   "toplam": 491,
-   "uyan": 21
-  },
   {
    "zaman": "25.12.2026 20:00",
    "toplam": 448,
@@ -451,6 +450,11 @@
    "zaman": "30.12.2026 08:00",
    "toplam": 589,
    "uyan": 20
+  },
+  {
+   "zaman": "30.12.2026 14:00",
+   "toplam": 689,
+   "uyan": 21
   }
  ],
  "onbellek": {
@@ -11505,16 +11509,106 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-30"
+  },
+  "3b7c16ea75": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "alışma usulüne göre çalıştırılacaktır. Bu pozisyona İlişkin diğer koşullar, Aranan Ozcl Şartlar kısmında belirtilmiştir. BAŞVURU TAKVİMİ İlan Yayım Tarihi Başvuru Başlangıç 'Varilli Son Başvuru 'l'arİhİ On Dcğcrlcndirmc Sonuç İlan Tarihi Nihai Dcğcrlcndirmc Sonuç İlan Tarihi Sonuçlarm İlan Edileceği İnternet Sitesi 13.",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-13T23:59:00+03:00",
+   "t": "2026-12-30"
+  },
+  "92b1c16e1f": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-07T23:59:00+03:00",
+   "t": "2026-12-30"
+  },
+  "d5890b654c": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-13T23:59:00+03:00",
+   "t": "2026-12-30"
+  },
+  "48705d6cf5": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "2027-01-08T23:59:00+03:00",
+   "t": "2026-12-30"
+  },
+  "d4de3a777e": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "4c9759af7e": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "ecektir.). SÖZLEŞMELİ SÖZLEŞMELİ DESTEK PERSONELİ (TEMİZLİK, BASİT BAKIM ONARIM-ERKEK) MERKEZ KPSS puan üstünlüğü esas alınmak suretiyle ANKARA 25 ORTAÖĞRETİM P94 a) Ortaöğretim (Lise ve dengi) kurumlarının herhangi bir alanından mezun olmak, b)Yerleştirm",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "898fdb18c5": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-30"
+  },
+  "1a5637ce4c": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-02-19T23:59:00+03:00",
+   "t": "2026-12-30"
+  },
+  "60790d1a8a": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-07T21:02:00+03:00",
+   "t": "2026-12-30"
+  },
+  "dada610590": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-22T17:00:00+03:00",
+   "t": "2026-12-30"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 188
+   "sayi": 213
   },
   "iskur": {
    "ok": true,
-   "sayi": 7
+   "sayi": 8
   },
   "yerel": {
    "ok": true,
@@ -11522,11 +11616,11 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 158
+   "sayi": 229
   },
   "kariyer": {
    "ok": true,
-   "sayi": 35
+   "sayi": 38
   },
   "resmi": {
    "ok": true,
