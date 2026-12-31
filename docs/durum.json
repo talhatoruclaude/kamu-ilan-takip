@@ -380,16 +380,26 @@
   "3a778285f9": "2026-12-30",
   "d79019c107": "2026-12-30",
   "4d5f8eb1df": "2026-12-30",
-  "a2a0c9e4a3": "2026-12-30"
+  "a2a0c9e4a3": "2026-12-30",
+  "013666d53d": "2026-12-31",
+  "f9f3533ca7": "2026-12-31",
+  "3d22490568": "2026-12-31",
+  "d8bd750497": "2026-12-31",
+  "3bcf751f63": "2026-12-31",
+  "68a8715e58": "2026-12-31",
+  "744be5f3b0": "2026-12-31",
+  "396c4de844": "2026-12-31",
+  "8cfe403271": "2026-12-31",
+  "6962bd30dd": "2026-12-31",
+  "3f5c6f6ad6": "2026-12-31",
+  "d5aa50d765": "2026-12-31",
+  "ab13c0de6e": "2026-12-31",
+  "625f6c1c94": "2026-12-31",
+  "230b0e1a06": "2026-12-31"
  },
- "son_tarama": "30.12.2026 20:00",
+ "son_tarama": "31.12.2026 08:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "26.12.2026 08:00",
-   "toplam": 465,
-   "uyan": 19
-  },
   {
    "zaman": "26.12.2026 14:00",
    "toplam": 465,
@@ -459,1971 +469,14 @@
    "zaman": "30.12.2026 20:00",
    "toplam": 714,
    "uyan": 21
+  },
+  {
+   "zaman": "31.12.2026 08:00",
+   "toplam": 895,
+   "uyan": 23
   }
  ],
  "onbellek": {
-  "db209351cc": {
-   "kat": "elenen",
-   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
-   "ayrinti": "ne sahip olmak. Erkek/ Kadın P3 En az 65 puan 3 Zabıta Memuru GİH 10 13 - Mahalli idareler, mahalli idareler (zabıta), yerel yönetimler, halkla ilişkiler, adalet, acil durum ve afet yönetimi, ilk ve acil yardım önlisans programlarının birinden mezun olmak. -En az",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "2026-12-11T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "c8e7a00029": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İzmir",
-   "v": 6,
-   "bit": "2026-12-02T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "0880c1d9dd": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İzmir",
-   "v": 6,
-   "bit": "2026-12-04T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "6c2b1fb3bb": {
-   "kat": "elenen",
-   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
-   "ayrinti": "arının birinden mezun olmak, En az (B) sınıfı sürücü belgesine sahip olmak. Kadın P3 En az 65 Puan 5 Zabıta Memuru GİH 10 24 Ön lisans düzeyinden eğitim veren kurumların adalet, yerel yönetimler, özel güvenlik ve koruma programlarının birinden mezun olmak, En az",
-   "sehir": "İzmir",
-   "v": 6,
-   "bit": "2026-12-04T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "056c7d8866": {
-   "kat": "elenen",
-   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
-   "ayrinti": "ne sahip olmak. Erkek/ Kadın P3 En az 65 puan 3 Zabıta Memuru GİH 10 13 - Mahalli idareler, mahalli idareler (zabıta), yerel yönetimler, halkla ilişkiler, adalet, acil durum ve afet yönetimi, ilk ve acil yardım önlisans programlarının birinden mezun olmak. -En az",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "19e036dd06": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İzmir",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "7e30fda048": {
-   "kat": "kontrol",
-   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-11-27T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "e7888058a1": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "971dae324c": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "5f5f92c349": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "74bb9e9278": {
-   "kat": "elenen",
-   "gerekce": "Bölüm şartı olmayan önlisans / lise kadrosu var ama B ehliyet istiyor.",
-   "ayrinti": "çıktan atama yoluyla zabıta memuru alımı yapılacaktır. Sıra No Kadro Ünvanı Hizmet Sınıfı Kadro Derecesi Kadro Adedi Niteliği Cinsiyeti KPSS Puan Türü KPSS Taban Puanı 1 Zabıta Memuru GİH 11 4 -Herhangi bir önlisans programından mezun olmak. -En az (B) sınıfı sürücü belgesine sahip olmak. Erkek/ Kadın P93 En az 70 puan",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "ddc605be1b": {
-   "kat": "elenen",
-   "gerekce": "Bölüm şartı olmayan önlisans / lise kadrosu var ama özel güvenlik kimlik kartı / sertifikası istiyor, B ehliyet istiyor, sadece erkek alıyor.",
-   "ayrinti": "ataması yapılanların atamaları iptal edilecektir.) 4- Başkanlığımızın tüm hizmet birimlerinde, gece ve gündüz, iç ve dış mekânlarında 24 saat esasına göre vardiyalı sistemde çalışmaya engel durumu bulunmamak, 5- Son başvuru tarihi itibarıyla 45 yaşını doldurmamış olmak. 6- Herhangi bir ön lisans bölümünden mezun olmak.",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "89a19e47ff": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "2921468103": {
-   "kat": "elenen",
-   "gerekce": "Bölüm şartı olmayan önlisans / lise kadrosu var ama B ehliyet istiyor.",
-   "ayrinti": "lirtilen boş kadroya açıktan atama yoluyla memur alınacaktır. Sıra No Kadro Ünvanı Hizmet Sınıfı Kadro Derecesi Kadro Adedi Niteliği Cinsiyeti KPSS Puan Türü KPSS Taban Puanı 1 Memur GİH 9 1 - Herhangi bir önlisans programından mezun olmak, - En az (B) sınıfı sürücü belgesine sahip olmak, Erkek/ Kadın P93 En az 60 puan",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "c71ffd2ab0": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "b85f867959": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "d5dfcd79ee": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "33e665f40c": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "fbe3f3ca5a": {
-   "kat": "elenen",
-   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
-   "ayrinti": "on başvuru tarihi itibariyle 30 yaşını doldurmamış olmak. 3-Yükseköğretim kurumlarında örgün (Lisans) eğitim öğrencisi kaydı bulunmamak. T01 Tekniker 3 ÖNLİSANS KADIN/ERKEK 1-Elektrik veya Elektrik Teknolojisi ön lisans programından mezun olmak. 2-Son başvur",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "254b279c5d": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "7cf8413d47": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "1f084f8abf": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "ee812fb89c": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İzmir",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "1980a4ada3": {
-   "kat": "elenen",
-   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
-   "ayrinti": "ne sahip olmak. Erkek/ Kadın P3 En az 65 puan 3 Zabıta Memuru GİH 10 13 - Mahalli idareler, mahalli idareler (zabıta), yerel yönetimler, halkla ilişkiler, adalet, acil durum ve afet yönetimi, ilk ve acil yardım önlisans programlarının birinden mezun olmak. -En az",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "9b29960854": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "6d3b39cd56": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "0c07b7c452": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "a3ee568a77": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "fff23ba23e": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "db53ead267": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "787a9f4307": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "f699743d18": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "ea2c66b52f": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "30227105f4": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "0cb87fd83a": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-11-16T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "1c73ee3047": {
-   "kat": "elenen",
-   "gerekce": "Bölüm şartı olmayan önlisans / lise kadrosu var ama özel güvenlik kimlik kartı / sertifikası istiyor, B ehliyet istiyor, sadece erkek alıyor.",
-   "ayrinti": "ataması yapılanların atamaları iptal edilecektir.) 4- Başkanlığımızın tüm hizmet birimlerinde, gece ve gündüz, iç ve dış mekânlarında 24 saat esasına göre vardiyalı sistemde çalışmaya engel durumu bulunmamak, 5- Son başvuru tarihi itibarıyla 45 yaşını doldurmamış olmak. 6- Herhangi bir ön lisans bölümünden mezun olmak.",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-11-17T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "cdfb8f71df": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İzmir",
-   "v": 6,
-   "bit": "2026-11-19T13:00:00+03:00",
-   "t": "2026-11-15"
-  },
-  "8f3ed4e820": {
-   "kat": "kontrol",
-   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "2026-11-20T13:00:00+03:00",
-   "t": "2026-11-15"
-  },
-  "2403411cfa": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-11-20T18:00:00+03:00",
-   "t": "2026-11-15"
-  },
-  "d3e02e0016": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-11-22T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "f55a9f567f": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-11-27T13:00:00+03:00",
-   "t": "2026-11-15"
-  },
-  "b3937abb00": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-12-04T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "3b549b5dff": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-12-21T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "789c3e68b0": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "d1089271ac": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "9812e7ec98": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "2acfbb14c9": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "785bf2d0d2": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "8ea480831f": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "dbffe16462": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "6c91079204": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "0468e3ac47": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "eb75ad57c6": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "f4a5f1433d": {
-   "kat": "kontrol",
-   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "596d2ec6d8": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "d36c9c5bf5": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "f68e17ad6a": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "612ad61c8b": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "b4a3cb2fa4": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "c659889211": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "f10ecf4591": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "066e8d7665": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "c7095f7a0f": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "d61b6421ef": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "b4639d23c4": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "60866d8a41": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "64bc1da54c": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İzmir",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "d3197c66f3": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "3ddea5caf1": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "f4c636a028": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "1fa4952625": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "3591bc0a0b": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "5d0e6d8725": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "cf7b4964cd": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "b91f275b0e": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "2c491e70ae": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "9f3df6d246": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "b4dc57c44e": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "8f68db9d11": {
-   "kat": "kontrol",
-   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "33aa7a56e5": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "adedf591d7": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "eed3e7c2dc": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "79965a1bb4": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "92c0cbaa32": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "4f9a939ce5": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "eab761092a": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İzmir",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "fe1cdec879": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "dc8742c446": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "bdca058a82": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "ef896bd879": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "0c38833f5a": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "e5e248c336": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "e65965f015": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "f281c2fd5f": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "6ea517c77d": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "f58ed2f388": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "88fd1280e2": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "fe3a9a879e": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "b4d5fab907": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "246bdb5d3e": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "1825a6c069": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İzmir",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "a384587988": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "c23ee3b181": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "f5048ae8de": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "38d39669c5": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "16d115b685": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İzmir",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "e38538fec8": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "b81b2cfcaa": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "787278bbef": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "5191f7a42a": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "7c289e4890": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "d81e81c143": {
-   "kat": "elenen",
-   "gerekce": "Bölüm şartı olmayan önlisans / lise kadrosu var ama B ehliyet istiyor.",
-   "ayrinti": "belirtilen boş kadroya açıktan atama yoluyla memur alınacaktır. Sıra No Kadro Ünvanı Hizmet Sınıfı Kadro Derecesi Kadro Adedi Niteliği Cinsiyeti KPSS Puan Türü KPSS Taban Puanı 1 Memur GİH 9 1 -Herhangi bir önlisans programından mezun olmak, -En az (B) sınıfı sürücü belgesine sahip olmak, Erkek/ Kadın P93 En az 60 puan",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "2443f7a707": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "b6d49792b1": {
-   "kat": "elenen",
-   "gerekce": "Bölüm şartı olmayan önlisans / lise kadrosu var ama özel güvenlik kimlik kartı / sertifikası istiyor, B ehliyet istiyor, sadece erkek alıyor.",
-   "ayrinti": "ataması yapılanların atamaları iptal edilecektir.) 4- Başkanlığımızın tüm hizmet birimlerinde, gece ve gündüz, iç ve dış mekânlarında 24 saat esasına göre vardiyalı sistemde çalışmaya engel durumu bulunmamak, 5- Son başvuru tarihi itibarıyla 45 yaşını doldurmamış olmak. 6- Herhangi bir ön lisans bölümünden mezun olmak.",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "d5f3292a67": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "884eed3c1a": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "441b5c74d9": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "9ceefe2edf": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "dd9f7a0deb": {
-   "kat": "elenen",
-   "gerekce": "Bölüm şartı olmayan önlisans / lise kadrosu var ama B ehliyet istiyor.",
-   "ayrinti": "çıktan atama yoluyla zabıta memuru alımı yapılacaktır. Sıra No Kadro Ünvanı Hizmet Sınıfı Kadro Derecesi Kadro Adedi Niteliği Cinsiyeti KPSS Puan Türü KPSS Taban Puanı 1 Zabıta Memuru GİH 11 4 -Herhangi bir önlisans programından mezun olmak. -En az (B) sınıfı sürücü belgesine sahip olmak. Erkek/ Kadın P93 En az 70 puan",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "37ae9f607b": {
-   "kat": "kontrol",
-   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
-   "ayrinti": "",
-   "sehir": "İzmir",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "8684195c2d": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "add0d210f7": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "a99d2b9065": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "50baa97def": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "2e01ccb4c2": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İzmir",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "cd1faef209": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "d0413e78ed": {
-   "kat": "elenen",
-   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
-   "ayrinti": "Son başvuru tarihi itibariyle 30 yaşını doldurmamış olmak. 3-Yükseköğretim kurumlarında örgün (Lisans) eğitim öğrencisi kaydı bulunmamak. T01 Tekniker 3 ÖNLİSANS KADIN/ERKEK 1-Elektrik veya Elektrik Teknolojisi önlisans programından mezun olmak. 2-Son başvur",
-   "sehir": "İzmir",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "9668ac59f9": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "9e6ff4fdea": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "e3371d4e64": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "374e79a300": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "554979c3c4": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "2b71909970": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "2cca83e3c1": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "3f1f475cef": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "85f0130ce3": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "2026-11-19T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "570ebbe343": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "2026-11-20T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "8f4c442efd": {
-   "kat": "kontrol",
-   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
-   "ayrinti": "Lise Mezunu Fabrika ortamında ekip çalışmasına yatkın, Vardiyalı çalışmaya engeli bu",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "2026-11-30T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "8b572c0353": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "2026-11-30T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "a04833c9de": {
-   "kat": "kontrol",
-   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
-   "ayrinti": "ön lisans bölümlerinden mezun, Çalışma Saatleri: 07:30-16:00 Muhasebe uygulamaları konusu",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "2026-12-01T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "945d6b1ecb": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "2026-12-06T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "a7da469ad1": {
-   "kat": "kontrol",
-   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-11-16T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "8f42e677b1": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "696b5b745d": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "5be996d699": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "713b28d570": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "374d12f6f9": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "29100702bb": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "581943d06b": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İzmir",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "7fb28cb70b": {
-   "kat": "kontrol",
-   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "92076c36c4": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "f7d9601bb6": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "75aa440563": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İzmir",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "1cbc0115dc": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "2dc80d5495": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "00c8b0ab23": {
-   "kat": "kontrol",
-   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "4f12c65ae1": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "accb28ef4f": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "772cc61e6d": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "400f2579ad": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "3c1e38d251": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İzmir",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "64828fabf1": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İzmir",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "1d3b217454": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "a4b07990aa": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "b1fcadf673": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "f3564cd933": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "51085e673e": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "3d52a8c5c3": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "5dd4878cd3": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "59e74311de": {
-   "kat": "kontrol",
-   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "55a210830b": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "2939fb92d7": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "e27d80052f": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "4617e86764": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "005178b351": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "368cf1d7a8": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "b42ba5300f": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "a8662f1950": {
-   "kat": "kontrol",
-   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "8e9c4152fe": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "3d0350f8a8": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "59930430cb": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "e65a30675b": {
-   "kat": "kontrol",
-   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "c3da2fbdab": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "",
-   "t": "2026-11-15"
-  },
-  "1e34dbde8a": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-12-04T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "f6bca7dc53": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-11-27T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "1abceaf919": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-11-27T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "6fb875d6bc": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-12-21T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "75fa39b33f": {
-   "kat": "kontrol",
-   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-11-25T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "cbabf77e7f": {
-   "kat": "elenen",
-   "gerekce": "Bölüm şartı olmayan önlisans / lise kadrosu var ama özel güvenlik kimlik kartı / sertifikası istiyor, B ehliyet istiyor, sadece erkek alıyor.",
-   "ayrinti": "ataması yapılanların atamaları iptal edilecektir.) 4- Başkanlığımızın tüm hizmet birimlerinde, gece ve gündüz, iç ve dış mekânlarında 24 saat esasına göre vardiyalı sistemde çalışmaya engel durumu bulunmamak, 5- Son başvuru tarihi itibarıyla 45 yaşını doldurmamış olmak. 6- Herhangi bir ön lisans bölümünden mezun olmak.",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-11-17T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "7fe5dc984a": {
-   "kat": "kontrol",
-   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
-   "ayrinti": "",
-   "sehir": "İzmir",
-   "v": 6,
-   "bit": "2026-11-20T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "298db1110e": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-11-22T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "b61c6f558b": {
-   "kat": "elenen",
-   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
-   "ayrinti": "on başvuru tarihi itibariyle 30 yaşını doldurmamış olmak. 3- Yükseköğretim kurumlarında örgün (Lisans) eğitim öğrencisi kaydı bulunmamak. T01 Tekniker 3 ÖNLİSANS KADIN/ERKEK 1-Elektrik veya Elektrik Teknolojisi önlisans programından mezun olmak. 2- Son başvu",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "2026-11-20T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "18636d1818": {
-   "kat": "elenen",
-   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
-   "ayrinti": "telerin Ziraat Fakültelerinin veya muadili yerli ve yabancı Ziraat Mühendisi diploması veren fakültelerin; Tarla Bitkileri, Bahçe Bitkileri bölümlerinin birinden mezun olmak. 2 P3 70 Ankara (2) Yapı Ressamlığı ön lisans programından mezun olmak. 1 2026 KPSSP",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-11-15T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "22016669d4": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İzmir",
-   "v": 6,
-   "bit": "2026-11-19T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "40c3244073": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-11-16T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "d856e2730f": {
-   "kat": "kontrol",
-   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-11-23T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "dddeb7abfd": {
-   "kat": "kontrol",
-   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-11-23T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "c89c8e8b44": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-11-16T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "c1a61f3b68": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-12-23T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "bcef3d321a": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-12-25T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "d0382284cb": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2027-01-05T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "8112edd3fc": {
-   "kat": "elenen",
-   "gerekce": "Bölüm şartı olmayan önlisans / lise kadrosu var ama B ehliyet istiyor.",
-   "ayrinti": "çıktan atama yoluyla zabıta memuru alımı yapılacaktır. Sıra No Kadro Unvanı Hizmet Sınıfı Kadro Derecesi Kadro Adedi Niteliği Cinsiyeti KPSS Puan Türü KPSS Taban Puanı 1 Zabıta Memuru GİH 11 4 -Herhangi bir önlisans programından mezun olmak. -En az (B) sınıfı sürücü belgesine sahip olmak. Erkek/ Kadın P93 En az 70 puan",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-12-23T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "5cf3b323d6": {
-   "kat": "elenen",
-   "gerekce": "Bölüm şartı olmayan önlisans / lise kadrosu var ama B ehliyet istiyor.",
-   "ayrinti": "elirtilen boş kadro ya açıktan atama yoluyla memur alınacaktır. Sıra No Kadro Unvanı Hizmet Sınıfı Kadro Derecesi Kadro Adedi Niteliği Cinsiyeti KPSS Puan Türü KPSS Taban Puanı 1 Memur GİH 9 1 -Herhangi bir önlisans programından mezun olmak, -En az (B) sınıfı sürücü belgesine sahip olmak, Erkek/ Kadın P93 En az 60 puan",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-12-18T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "28589982ae": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-12-11T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "5ce7729131": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-11-17T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "90da34da95": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-12-09T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "ad91a26b4a": {
-   "kat": "elenen",
-   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
-   "ayrinti": "ne sahip olmak. Erkek/ Kadın P3 En az 65 puan 3 Zabıta Memuru GİH 10 13 - Mahalli idareler, mahalli idareler (zabıta), yerel yönetimler, halkla ilişkiler, adalet, acil durum ve afet yönetimi, ilk ve acil yardım önlisans programlarının birinden mezun olmak. -En az",
-   "sehir": "İstanbul",
-   "v": 6,
-   "bit": "2026-12-11T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "09c7f27a71": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-12-10T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "e5062de310": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İzmir",
-   "v": 6,
-   "bit": "2026-12-02T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "d1f2aa249b": {
-   "kat": "elenen",
-   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
-   "ayrinti": "dedi Niteliği Cinsiyeti KPSS Puan Türü KPSS Taban Puanı 1 Zabıta Memuru GİH 7-8 9 -Mahalli İdareler, Mahalli İdareler (Zabıta), Yerel Yönetimler, Pazarlama, Pazarlama ve Satış, Piyasa Araştırmaları ve Pazarlama önlisans programlarının birinden mezun olmak. -En az",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-12-18T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "5032445c80": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-12-03T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "2d923c473c": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İzmir",
-   "v": 6,
-   "bit": "2026-12-11T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "916a52d1d3": {
-   "kat": "elenen",
-   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
-   "ayrinti": "arının birinden mezun olmak, En az (B) sınıfı sürücü belgesine sahip olmak. Kadın P3 En az 65 puan 5 Zabıta Memuru GİH 10 24 Ön lisans düzeyinden eğitim veren kurumların Adalet, Yerel Yönetimler, Özel Güvenlik ve Koruma programlarının birinden mezun olmak, En az",
-   "sehir": "İzmir",
-   "v": 6,
-   "bit": "2026-12-04T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "6449d6d4e7": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "İzmir",
-   "v": 6,
-   "bit": "2026-12-04T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "5c8659be50": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-12-11T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "f4b21921ef": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-12-04T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "39bfebb7f4": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-11-19T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
-  "d02fb5655e": {
-   "kat": "kapali",
-   "gerekce": "",
-   "ayrinti": "",
-   "sehir": "",
-   "v": 6,
-   "bit": "2026-11-20T23:59:00+03:00",
-   "t": "2026-11-15"
-  },
   "756d048de7": {
    "kat": "kapali",
    "gerekce": "",
@@ -11675,12 +9728,1074 @@
    "v": 6,
    "bit": "2027-01-17T23:59:00+03:00",
    "t": "2026-12-30"
+  },
+  "86eee918c0": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-04T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "c03df78d33": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-04T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "013666d53d": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "zunu olmamak. B. ONLİNE BAŞVURU İŞLEMLERİ VE ONLİNE BAŞVURUDA SİSTEM E EKLENMESİ GEREKEN BELGELER 1. Her aday tek bir pozisyona başvuru yapabilecektir. 2. Adayların başvuru işlemi tamamlandıktan sonra “Başvurularım” ekranından başvurularının tamamlanıp tamamlanmadığını kontrol etmeleri gerekmektedir. “Başvurularım” ekr",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "2027-01-14T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "f9f3533ca7": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "PSS P 3) 60 ve Üzeri Puan almış olmak. 3-Başvuru bitimi tarihi itibarıyla 35 (otuz beş) yaşını bitirmemiş olmak. TK4 Tekniker (Erkek) Önlisans KPSS P93) 1 1- Yükseköğretim kurumlarının Bilgisayar Programcılığı ön lisans programından mezun olmak. 2- 2026 Kamu",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-14T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "dcd9d161bb": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-17T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "3d22490568": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-17T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "d8bd750497": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "ilgileri Kariyer Kapısı üzerinden görüntüleyebilecektir. 1.2 Özel Şartlar Aranan Nitelikler  Üniversitelerin Elektronik Haberleşme Teknolojisi, Elektronik ve Haberleşme, Haberleşme veya mevzuatta denk sayılan ön lisans programlarından mezun olmak.  İletişim b",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-17T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "3bcf751f63": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-17T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "fca45d267c": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-17T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "04f47370c1": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-17T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "971fe80a45": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "2027-01-14T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "4f906aedf8": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "2027-01-14T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "7e0152d627": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-14T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "4c041f8236": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2027-01-14T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "f7c1ba50dc": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "2027-01-15T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "68a8715e58": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-04T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "744be5f3b0": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-04T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "396c4de844": {
+   "kat": "uyan",
+   "gerekce": "Lise mezunu kadrosu, bölüm şartı yok, ehliyet istemiyor. KPSS P94 (ortaöğretim) puanı isteyebilir, ilana bak.",
+   "ayrinti": "yıtlı öğrenci olmamak. c) Hizmetli için başvuran adaylardan en az altı ay süreyle sigortalı olarak çalışmış olduğunu gösterir belge. (e-Devlet SGK Tescil ve Hizmet Dökümü sayfasından doğrulanabilir barkodlu sigorta hizmet dökümü ve işe giriş bildirgesini ibraz etmeleri gerekmektedir. Ekran görüntüsü kabul edilmeyecekti",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-15T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "8cfe403271": {
+   "kat": "uyan",
+   "gerekce": "Lise mezunu kadrosu, bölüm şartı yok, ehliyet istemiyor. KPSS P94 (ortaöğretim) puanı isteyebilir, ilana bak.",
+   "ayrinti": "ayıtlı öğrenci olmamak. c) Hizmetli için başvuran adaylardan en az altı ay süreyle sigo rtalı olarak çalışmış olduğunu gösterir belge. (e-Devlet SGK Tescil ve Hizmet Dökümü sayfasından doğrulanabilir barkodlu sigorta hizmet dökümü ve işe giriş bildirgesini ibraz etmeleri gerekmektedir. Ekran görüntüsü kabul edilmeyecek",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "cb6a644c12": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "26bc260b9a": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "d881f78cd6": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "bd136e05dd": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "703509e275": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "89ca5c61e5": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "c61fecf2c2": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "de7a43d643": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "5c35ee9b64": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "02a4be54ba": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "f8fcc56d06": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "ea02dd3c21": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "1114f6ea02": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "463128a714": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "5fc42a5ec0": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "d755f4d03a": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "6af1808c87": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "f34900d872": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "8ac0779e15": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "6962bd30dd": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "30257ffbde": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "5a33eff906": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "a31571d8e1": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "3765f21388": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "fc95646b25": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "0e3510d5a1": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "9bbdf9dfc8": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "c6de2d00e8": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "647b4b5af0": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "3f5c6f6ad6": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "önlisans programından mezun olmak, İlk ve Acil Yardım alanında tezli yüksek lisans yapmı",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "3bf8f0d1d6": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "39a5a7bc97": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "1b2b71825c": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "4e4d0e6b2f": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "42ad96ad67": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "d49637155b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "73ab4c1a14": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "aa5a8212ee": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "f5ad4981e3": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "4afcd30672": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "40b03bdab3": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "ce3c628052": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "2703c58b07": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "d5aa50d765": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "ç) Son başvuru tarihi itibarıyla yükseköğretim kurumlarının ön lisans ve lisans programlarında örgün öğrenci olmamak. 2026 KPSS P94 3 Destek Personeli (Hizmetli) 1 İdari Birimler a) Ortaöğretim kurumlarının herhangi bir alanından mezun olmak. b) Üniversit",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "ab13c0de6e": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "zunu olmamak. B. ONLİNE BAŞVURU İŞLEMLERİ VE ONLİNE BAŞVURUDA SİSTEME EKLENMESİ GEREKEN BELGELER 2. 3. 4. 5, Her aday tek bir pozisyona başvuru yapabilecektir. Adayların başvuru İşlemi tamamlandıktan sonra \"Başvurularım” ekranından başvurularının tamamlanıp tamamlanmadığını kontrol etmeleri gerekmektedir. \"Başvurularım",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "1fbd37d0db": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "ca91cac160": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "994e19f091": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "e46b874232": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "7b2d28e8db": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "f9f409e83c": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "df385bd03a": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "35889ac165": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "697192c912": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "7de6fabe85": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "1614aa219c": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "4b5ab1305b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "81d74bf398": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "404ff98202": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "4b1e8fec6f": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "f31ec5b4e0": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "5eb9356005": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "1e0f14b2b1": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "e847b6aa40": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "6d32f438e1": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "c6a9286685": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "625f6c1c94": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "1c66435e99": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "240dd7e08d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "c05c3ffce2": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "8e6b927881": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "d7ac669942": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "9861564fb5": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "230b0e1a06": {
+   "kat": "kontrol",
+   "gerekce": "İlan metni otomatik okunamadı (resim PDF ya da ek dosya). Açıp gözle bakılmalı.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "214e8fe860": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "cc52993e32": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "8819af4a54": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "77dfafbe72": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "3611833ffc": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "47c8c5ad9b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "8c088182fd": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "c5a2db999a": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "96703fc13c": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "b49232e755": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "af56c0d363": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "93a8d1f85c": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "8b57ca2d0b": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "fd50bacd02": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "6f7fd745a8": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "0266128038": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "5f15ee35c8": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "02253ffb4a": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "6795c5439c": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "dedecc7643": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "8e6d52ffa7": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "c70616b01f": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "9e4e1a95c7": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "47bcc7278d": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "047115ce75": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 214
+   "sayi": 314
   },
   "iskur": {
    "ok": true,
@@ -11692,15 +10807,15 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 247
+   "sayi": 234
   },
   "kariyer": {
    "ok": true,
-   "sayi": 44
+   "sayi": 47
   },
   "resmi": {
    "ok": true,
-   "sayi": 199
+   "sayi": 290
   }
  }
 }
