@@ -395,16 +395,18 @@
   "d5aa50d765": "2026-12-31",
   "ab13c0de6e": "2026-12-31",
   "625f6c1c94": "2026-12-31",
-  "230b0e1a06": "2026-12-31"
+  "230b0e1a06": "2026-12-31",
+  "2db110ceb4": "2026-12-31",
+  "4c33a0c65b": "2026-12-31",
+  "fd1dd5a67a": "2026-12-31",
+  "f31600862f": "2026-12-31",
+  "9f78424ff2": "2026-12-31",
+  "ac210d3b03": "2026-12-31",
+  "4e7fa6a9f5": "2026-12-31"
  },
- "son_tarama": "31.12.2026 08:00",
+ "son_tarama": "31.12.2026 14:00",
  "osym_tercih": false,
  "gecmis": [
-  {
-   "zaman": "26.12.2026 14:00",
-   "toplam": 465,
-   "uyan": 19
-  },
   {
    "zaman": "26.12.2026 20:00",
    "toplam": 465,
@@ -474,6 +476,11 @@
    "zaman": "31.12.2026 08:00",
    "toplam": 895,
    "uyan": 23
+  },
+  {
+   "zaman": "31.12.2026 14:00",
+   "toplam": 752,
+   "uyan": 18
   }
  ],
  "onbellek": {
@@ -10790,16 +10797,178 @@
    "v": 6,
    "bit": "",
    "t": "2026-12-31"
+  },
+  "2db110ceb4": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise mezunu geçiyor ama KPSS tablosu yok (işçi alımı olabilir). Şartları açıp bakmak lazım.",
+   "ayrinti": "lise mezunu olmak -K PSS şartı aranmamaktadır, adaylar mülakat sonucuna göre belirle",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-14T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "4c33a0c65b": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "ç) Son başvuru tarihi itibarıyla yükseköğretim kurumlarının ön lisans ve lisans programlarında örgün öğrenci olmamak. 2026 KPSS P94 3 Destek Personeli (Hizmetli) 1 İdari Birimler a) Ortaöğretim kurumlarının herhangi bir alanından mezun olmak. b) Üniversit",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-14T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "45d39ee30a": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "2027-01-14T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "e08b731fce": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2027-01-15T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "9f2eae4e55": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-02-01T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "c389793b39": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-14T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "fd1dd5a67a": {
+   "kat": "elenen",
+   "gerekce": "Bölüm şartı olmayan önlisans / lise kadrosu var ama B ehliyet istiyor.",
+   "ayrinti": "ilen boş pozisyonlara tam zamanlı sözleşmeli personel alınacaktır. Sıra No Pozisyon Unvanı Hizmet Sınıfı Pozisyon Derecesi Pozisyon Adedi Niteliği Cinsiyeti KPSS Puan Türü KPSS Taban Puanı 1 Eğitmen GİH 7 1 Herhangi bir önlisans programından mezunu olmak En az (B) sınıfı sürücü belgesine sahip olmak. Kadın/Erkek P93 70",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-02-17T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "f31600862f": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "tır. Sıra No Kadro Unvanı Hizmet Sınıfı Kadro Derecesi Kadro Adedi Niteliği Cinsiyeti KPSS Puan Türü KPSS Taban Puanı 1 Şoför GİH 11 1 Otobüs kaptanlığı, ulaştırma ve trafik hizmetleri, lojistik veya ulaştırma ön lisans programlarından mezun olmak. -En az (C) s",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-02-10T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "d0382284cb": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-05T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "fd9479e13c": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "İstanbul",
+   "v": 6,
+   "bit": "2027-01-04T23:59:00+03:00",
+   "t": "2026-12-31"
+  },
+  "9f78424ff2": {
+   "kat": "elenen",
+   "gerekce": "Önlisans / lise kadroları belirli bölümlerden mezun istiyor, bölümsüz kadro yok.",
+   "ayrinti": "ıra Ünvan/Bölüm Adet Görev Yeri Aranan Nitelik Puan Türü 1 Sağlık Teknikeri (Ağız ve Diş Sağlığı) 3 Diş Hekimliği Fakültesi -Ağız Diş Sağlığı, Ağız ve Diş Sağlığı, Diş Hekimliği-Hijyen, Diş Teknik Sekreterliği ön lisans programlarının birinden mezun olmak. 2026 K",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "2685abd630": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "ac210d3b03": {
+   "kat": "kontrol",
+   "gerekce": "Önlisans / lise kadrosu var ama bölüm şartı metinden çıkarılamadı. Açıp bakmak lazım.",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-14T13:00:00+03:00",
+   "t": "2026-12-31"
+  },
+  "3bf8fc3932": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "2027-01-14T13:00:00+03:00",
+   "t": "2026-12-31"
+  },
+  "4e7fa6a9f5": {
+   "kat": "uyan",
+   "gerekce": "Önlisans kadrosu, bölüm şartı yok, ehliyet istemiyor.",
+   "ayrinti": "zunu olmamak. B. ONLİNE BAŞVURU İŞLEMLERİ VE ONLİNE BAŞVURUDA SİSTEME EKLENMESİ GEREKEN BELGELER 1. Her aday tek bir pozisyona başvuru yapabilecektir. 2. Adayların başvuru işlemi tamamlandıktan sonra “Başvurularım” ekranından başvurularının tamamlanıp tamamlanmadığını kontrol etmeleri gerekmektedir. “Başvurularım” ekra",
+   "sehir": "İzmir",
+   "v": 6,
+   "bit": "2027-01-14T13:00:00+03:00",
+   "t": "2026-12-31"
+  },
+  "ddbd84bfd9": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "10f0999cde": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
+  },
+  "5d5aa125bf": {
+   "kat": "kapali",
+   "gerekce": "",
+   "ayrinti": "",
+   "sehir": "",
+   "v": 6,
+   "bit": "",
+   "t": "2026-12-31"
   }
  },
  "kaynaklar": {
   "kamuilan": {
    "ok": true,
-   "sayi": 314
+   "sayi": 379
   },
   "iskur": {
    "ok": true,
-   "sayi": 9
+   "sayi": 10
   },
   "yerel": {
    "ok": true,
@@ -10807,11 +10976,11 @@
   },
   "ilangov": {
    "ok": true,
-   "sayi": 234
+   "sayi": 20
   },
   "kariyer": {
    "ok": true,
-   "sayi": 47
+   "sayi": 52
   },
   "resmi": {
    "ok": true,
